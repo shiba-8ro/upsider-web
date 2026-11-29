@@ -104,8 +104,17 @@ const stillUnconfirmed = [
   "tx-20261126-0340-monotaro-5498",
   "tx-20261126-0753-amazon-6990",
   "tx-20261127-1652-rakutentravel-88647",
+  "tx-20261128-2137-adam-8156",
+  "tx-20261128-2138-adam-8156",
+  "tx-20261129-0003-adam-7347",
+  "tx-20261129-0029-adam-7400",
+  "tx-20261129-0124-adam-7367",
+  "tx-20261129-0344-nejikuru-9171",
+  "tx-20261129-0453-monotaro-2189",
+  "tx-20261129-0503-amazon-1022",
+  "tx-20261129-0552-amazon-8442",
 ];
-check(unconfirmed.length === 43, `unconfirmed memo ${unconfirmed.length}`);
+check(unconfirmed.length === 52, `unconfirmed memo ${unconfirmed.length}`);
 check(JSON.stringify(unconfirmed.map((tx) => tx.id)) === JSON.stringify([...priorUnconfirmed, github22Id, ...stillUnconfirmed]), "unconfirmed threads have no memo completion");
 check(unconfirmed.every((tx) => tx.memoPresent !== true && (tx.memoEvidence == null || (tx.id === "tx-20261120-1655-seeed-691525" && tx.memoEvidence.every((item) => item.notice !== "決済メモを追加しました！")))), "unconfirmed rows have no invented notice");
 check(priorUnconfirmed.every((id) => ledger.transactions.find((tx) => tx.id === id)?.status === "本人以外の課金（シバタさん回答 2026-11-10）"), "prior github rows stay not-owner");
