@@ -2,7 +2,7 @@
   "asOf": "2026-12-01T09:40:00+09:00",
   "title": "UPSIDERモニター",
   "summary": "AIハンド決済用カードのUPSIDERチェック結果ダッシュボード。チェック実行のたびに更新します。",
-  "lead": "最新データ確認 2026-12-01 09:40 JST（ブラウザで#bo_upsiderを読んだ時刻）。メモ登録はしていない。この実行で証憑を2件、本文なしで添付した。AMAZON CO JP ¥8,442（台帳TX-20261129-AMZ-001、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JSTごろ添付し、UPSIDER「領収証を添付しました」を09:38 JSTごろ確認した（適格請求書 JP6CZBTQSAJGKI、Polymaker HT-PLA Black ×3、https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）。納入済（11/30配達）。「決済メモを追加しました！」はない。AMAZON CO JP ¥1,022（台帳TX-20261129-AMZ-002、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795896195167619）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_1022JPY_Amazon_適格請求書.pdfを2026-12-01 09:39 JSTに添付し、UPSIDER「領収証を添付しました」を09:39 JSTに確認した（適格請求書 JP6CYREIMAJGKI、エレコム USB3-AMB10BK ×1、https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）。納入済（11/30配達）。「決済メモを追加しました！」はない。新規の対象取引は2件。いずれもAIハンド決済用（柴田 善広）。スレッドtsは未取得で、リンクはチャンネル https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY 。RAKUTENTRAVELKOKUNAISH ¥18,180（決済2026-11-30 10:46 JST、台帳TX-20261130-RKT-001）はメモなし。2026-11-30 10:51 JSTにIwasaki_BOが楽天トラベルの領収書PDFを添付し、UPSIDER「領収証を添付しました」を10:51 JSTに確認した。証憑あり。内容は楽天トラベル 国内宿泊（詳細未確認）。返信3件のうち1件は未確認で、「決済メモを追加しました！」は観測していない。Drive証憑URLはない。JRC SHINKANSEN ¥14,320（決済2026-11-30 17:38 JST、台帳TX-20261130-JRC-001）は返信0件でメモ・証憑なし。内容は新幹線 スマートEX予約（12/1 のぞみ243号と推定、領収額¥14,320）。対象外（行は追加しない）：AMAZON CO JP ¥1,384（11/30 19:42、吉野 哲仁／イベント事業決済用、メモ追加済み）、RUNPOD.IO ¥8,156（USD 50.00、12/1 01:03、SaaS決済用）、AMAZON CO JP ¥3,519（12/1 05:21、吉野 哲仁／イベント事業決済用）。DP5*MISUMI ¥18,491の最終返信は2026-11-30 05:41 JSTのまま。DP12*MONOTARO.COM ¥5,716と¥4,396は返信ゼロ。台帳83件。登録完了22件。除外6件（返金2件、本人以外の課金4件）。確認決済（¥0）3件。メモなし28件。証憑なし2件。証憑保存済・Slack未添付0件。メモ・証憑なし22件。要処理55件（¥0確認決済3件を含む）。メモあり25件。新しい返金はない。メモ作成は行っていない。",
+  "lead": "最新データ確認 2026-12-01 09:40 JST（9時チェック）。スレッドのパーマリンク・楽天の全返信・スマートEXの内容は2026-12-01 09:55 JSTにブラウザで#bo_upsiderのチャンネル最下部まで読み直して確定した。メモ登録はしていない。この実行で証憑を2件、本文なしで添付した。AMAZON CO JP ¥8,442（台帳TX-20261129-AMZ-001、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JST添付し、UPSIDER「領収証を添付しました」を09:38 JST確認した（適格請求書 JP6CZBTQSAJGKI、Polymaker HT-PLA Black ×3、https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）。納入済（11/30配達）。「決済メモを追加しました！」はない。AMAZON CO JP ¥1,022（台帳TX-20261129-AMZ-002、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795896195167619）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_1022JPY_Amazon_適格請求書.pdfを2026-12-01 09:39 JSTに添付し、UPSIDER「領収証を添付しました」を09:39 JSTに確認した（適格請求書 JP6CYREIMAJGKI、エレコム USB3-AMB10BK ×1、https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）。納入済（11/30配達）。「決済メモを追加しました！」はない。新規の対象取引は2件。いずれもAIハンド決済用（柴田 善広）。パーマリンクは2026-12-01 09:55 JSTにチャンネル最下部まで読み直して確定した。RAKUTENTRAVELKOKUNAISH ¥18,180（決済2026-11-30 10:46 JST、台帳TX-20261130-RKT-001、支払ID b7e47fc0-d664-4109-8b43-5552b6bd731d、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429）はメモなし。2026-11-30 10:51 JSTにIwasaki_BOが【楽天トラベル】国内宿泊領収書.pdfを本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を同刻確認した（楽天グループ株式会社、登録番号T9010701020592）。返信3件を全件確認し、「決済メモを追加しました！」はない。内容は国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）。ホテル名はPDF本文未読。Drive証憑URLはない。JRC SHINKANSEN ¥14,320（決済2026-11-30 17:38 JST、台帳TX-20261130-JRC-001、支払ID 710824cf-0d0e-4225-8008-3995fa460aa5、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739）は返信0件でメモ・証憑なし。内容は仕事用GmailのスマートEX予約メールで確定（お預かり番号2004、12/1 東京09:00発のぞみ243号、新大阪11:30着、普通車指定席 5号車8番D席、おとな1名、領収額14,320円）。対象外（行は追加しない）：AMAZON CO JP ¥1,384（11/30 19:42、吉野 哲仁／イベント事業決済用、メモ追加済み）、RUNPOD.IO ¥8,156（USD 50.00、12/1 01:03、SaaS決済用）、AMAZON CO JP ¥3,519（12/1 05:21、吉野 哲仁／イベント事業決済用）。DP5*MISUMI ¥18,491の最終返信は2026-11-30 05:41 JSTのまま。DP12*MONOTARO.COM ¥5,716と¥4,396は返信ゼロ。台帳83件。登録完了22件。除外6件（返金2件、本人以外の課金4件）。確認決済（¥0）3件。メモなし28件。証憑なし2件。証憑保存済・Slack未添付0件。メモ・証憑なし22件。要処理55件（¥0確認決済3件を含む）。メモあり25件。新しい返金はない。メモ作成は行っていない。",
   "callouts": [
     {
       "tone": "info",
@@ -12,7 +12,7 @@
     {
       "tone": "info",
       "lead": "今回のチェック（12/01 09:40）",
-      "body": "ブラウザで#bo_upsiderを2026-12-01 09:40 JSTに確認。メモ登録はしていない。この実行で証憑を2件、本文なしで添付した。AMAZON CO JP ¥8,442（決済2026-11-29 05:52 JST、台帳TX-20261129-AMZ-001、UPSIDER決済ID f5720b26-55c8-4a02-86ce-054993333670、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JSTごろ本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JSTごろ確認した。内容はPolymaker HT-PLA Black ×3（適格請求書 JP6CZBTQSAJGKI）。Driveは https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view 。「決済メモを追加しました！」はない。納入済（11/30配達）。登録完了にはしていない。AMAZON CO JP ¥1,022（決済2026-11-29 05:03 JST、台帳TX-20261129-AMZ-002、UPSIDER決済ID aa4d55b6-6922-407a-a226-6a4c3c2b5194、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795896195167619）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_1022JPY_Amazon_適格請求書.pdfを2026-12-01 09:39 JSTに本文なしで添付し、UPSIDER「領収証を添付しました」を09:39 JSTに確認した。内容はエレコム USB3-AMB10BK ×1（適格請求書 JP6CYREIMAJGKI）。Driveは https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view 。「決済メモを追加しました！」はない。納入済（11/30配達）。登録完了にはしていない。新規の対象取引は2件。いずれもAIハンド決済用（柴田 善広）。Slackのスレッドtsは取れていないため、リンクはチャンネル https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY 。RAKUTENTRAVELKOKUNAISH ¥18,180（決済2026-11-30 10:46 JST、台帳TX-20261130-RKT-001）はステータス「メモなし」。2026-11-30 10:51 JSTにIwasaki_BOが楽天トラベルの領収書PDFを添付し、UPSIDER「領収証を添付しました」を10:51 JSTに確認した。証憑あり。内容は楽天トラベル 国内宿泊（詳細未確認）。返信は3件で、そのうち1件は未確認。「決済メモを追加しました！」は観測していない。人間の投稿はメモ完了に数えない。Drive証憑URLはない（Slack添付のみ）。登録完了にはしていない。JRC SHINKANSEN ¥14,320（決済2026-11-30 17:38 JST、台帳TX-20261130-JRC-001）は返信0件、「決済メモを追加しました！」も「領収証を添付しました」もなく、Drive証憑はない。ステータスはメモ・証憑なし。内容は新幹線 スマートEX予約（12/1 のぞみ243号と推定、領収額¥14,320）。登録完了にはしていない。対象外（行は追加しない）：AMAZON CO JP ¥1,384（2026-11-30 19:42 JST、イベント事業決済用、吉野 哲仁、決済メモ追加済み）。RUNPOD.IO ¥8,156（USD 50.00、2026-12-01 01:03 JST、SaaS決済用）。AMAZON CO JP ¥3,519（2026-12-01 05:21 JST、イベント事業決済用、吉野 哲仁）。DP5*MISUMI ¥18,491（tx-20261129-2313-misumi-18491、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795961621246919）の最終返信は2026-11-30 05:41 JSTのまま（決済メモ追加済み・「領収証を添付しました」はない）。DP12*MONOTARO.COM ¥5,716（https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795976510511809、台帳TX-20261130-MNT-001）とDP12*MONOTARO.COM ¥4,396（https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795977143196279、台帳TX-20261130-MNT-002）は返信ゼロ。新しい返金はない。メモ作成は行っていない。台帳83件。登録完了22件。除外6件（返金2件、本人以外の課金4件）。確認決済（¥0）3件。メモなし28件。証憑なし2件。証憑保存済・Slack未添付0件。メモ・証憑なし22件。要処理55件（¥0確認決済3件を含む）。メモあり25件。新しい返金はない。メモ作成は行っていない。"
+      "body": "ブラウザで#bo_upsiderを2026-12-01 09:40 JSTに確認。メモ登録はしていない。この実行で証憑を2件、本文なしで添付した。AMAZON CO JP ¥8,442（決済2026-11-29 05:52 JST、台帳TX-20261129-AMZ-001、UPSIDER決済ID f5720b26-55c8-4a02-86ce-054993333670、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JST本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JST確認した。内容はPolymaker HT-PLA Black ×3（適格請求書 JP6CZBTQSAJGKI）。Driveは https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view 。「決済メモを追加しました！」はない。納入済（11/30配達）。登録完了にはしていない。AMAZON CO JP ¥1,022（決済2026-11-29 05:03 JST、台帳TX-20261129-AMZ-002、UPSIDER決済ID aa4d55b6-6922-407a-a226-6a4c3c2b5194、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795896195167619）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_1022JPY_Amazon_適格請求書.pdfを2026-12-01 09:39 JSTに本文なしで添付し、UPSIDER「領収証を添付しました」を09:39 JSTに確認した。内容はエレコム USB3-AMB10BK ×1（適格請求書 JP6CYREIMAJGKI）。Driveは https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view 。「決済メモを追加しました！」はない。納入済（11/30配達）。登録完了にはしていない。新規の対象取引は2件。いずれもAIハンド決済用（柴田 善広）。パーマリンクは2026-12-01 09:55 JSTにチャンネル最下部まで読み直して確定した。RAKUTENTRAVELKOKUNAISH ¥18,180（決済2026-11-30 10:46 JST、台帳TX-20261130-RKT-001、支払ID b7e47fc0-d664-4109-8b43-5552b6bd731d、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429）はステータス「メモなし」。2026-11-30 10:51 JSTにIwasaki_BOが【楽天トラベル】国内宿泊領収書.pdfを本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を同刻確認した（楽天グループ株式会社、登録番号T9010701020592）。返信3件を全件確認し、「決済メモを追加しました！」はない。人間の投稿はメモ完了に数えない。内容は国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）。ホテル名はPDF本文未読。Drive証憑URLはない（Slack添付のみ）。登録完了にはしていない。JRC SHINKANSEN ¥14,320（決済2026-11-30 17:38 JST、台帳TX-20261130-JRC-001、支払ID 710824cf-0d0e-4225-8008-3995fa460aa5、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739）は返信0件、「決済メモを追加しました！」も「領収証を添付しました」もなく、Drive証憑はない。ステータスはメモ・証憑なし。内容は仕事用GmailのスマートEX予約メールで確定（お預かり番号2004、12/1 東京09:00発のぞみ243号、新大阪11:30着、普通車指定席 5号車8番D席、おとな1名、領収額14,320円）。登録完了にはしていない。対象外（行は追加しない）：AMAZON CO JP ¥1,384（2026-11-30 19:42 JST、イベント事業決済用、吉野 哲仁、決済メモ追加済み）。RUNPOD.IO ¥8,156（USD 50.00、2026-12-01 01:03 JST、SaaS決済用）。AMAZON CO JP ¥3,519（2026-12-01 05:21 JST、イベント事業決済用、吉野 哲仁）。DP5*MISUMI ¥18,491（tx-20261129-2313-misumi-18491、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795961621246919）の最終返信は2026-11-30 05:41 JSTのまま（決済メモ追加済み・「領収証を添付しました」はない）。DP12*MONOTARO.COM ¥5,716（https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795976510511809、台帳TX-20261130-MNT-001）とDP12*MONOTARO.COM ¥4,396（https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795977143196279、台帳TX-20261130-MNT-002）は返信ゼロ。新しい返金はない。メモ作成は行っていない。台帳83件。登録完了22件。除外6件（返金2件、本人以外の課金4件）。確認決済（¥0）3件。メモなし28件。証憑なし2件。証憑保存済・Slack未添付0件。メモ・証憑なし22件。要処理55件（¥0確認決済3件を含む）。メモあり25件。新しい返金はない。メモ作成は行っていない。"
     },
     {
       "tone": "info",
@@ -3904,7 +3904,7 @@
       "invoiceNumber": "JP6CYREIMAJGKI",
       "accountingAmountYen": 1022,
       "evidenceStorageStatus": "取得・Drive保存済",
-      "accountingPdfAcquiredAt": "2026-12-01 09:39 JST",
+      "accountingPdfAcquiredAt": "2026-11-30 13:15 JST",
       "slackAttachmentStatus": "添付済（Yoshihiro Shibata 2026-12-01 09:39 JST、本文なし、UPSIDER「領収証を添付しました」2026-12-01 09:39 JST）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-12-01 09:39 JST確認）",
       "slackReceiptFile": "20261129_1022JPY_Amazon_適格請求書.pdf",
@@ -3940,7 +3940,7 @@
         "category": "製造用資材",
         "content": "Polymaker HT-PLA Black 1.75mm 1kg ×3（注文249-9833194-4575002）"
       },
-      "memoBasis": "注文番号249-9833194-4575002。Polymaker HT-PLA Black 1.75mm 1kg ×3。既存のPolymaker HT-PLA（Amazon ¥49,704、TX-20261115-AMZ-001：YUBI製造用3Dプリンター材料購入／プロダクト販売／製造用資材）の書き方を手本に推定。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939 。2026-12-01のチェックで、Yoshihiro Shibataが20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JSTごろ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-01 09:38 JSTごろ確認した。適格請求書 JP6CZBTQSAJGKI。Driveは https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view 。「決済メモを追加しました！」はない。納入済（2026-11-30 配達完了）。メモ初期値は変えていない。",
+      "memoBasis": "注文番号249-9833194-4575002。Polymaker HT-PLA Black 1.75mm 1kg ×3。既存のPolymaker HT-PLA（Amazon ¥49,704、TX-20261115-AMZ-001：YUBI製造用3Dプリンター材料購入／プロダクト販売／製造用資材）の書き方を手本に推定。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939 。2026-12-01のチェックで、Yoshihiro Shibataが20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JST本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-01 09:38 JST確認した。適格請求書 JP6CZBTQSAJGKI。Driveは https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view 。「決済メモを追加しました！」はない。納入済（2026-11-30 配達完了）。メモ初期値は変えていない。",
       "paidAt": "2026-11-29 05:52 JST",
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
@@ -3948,7 +3948,7 @@
       "deliveryStatus": "納入済（2026-11-30 配達完了）",
       "statusUpdatedAt": "2026-12-01 09:40 JST",
       "ledgerId": "TX-20261129-AMZ-001",
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JSTごろスレッドへ本文なしで添付し（投稿者 Yoshihiro Shibata）、UPSIDER「領収証を添付しました」を2026-12-01 09:38 JSTごろ確認した。適格請求書 JP6CZBTQSAJGKI。内容はPolymaker HT-PLA Black ×3。Driveは https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view 。「決済メモを追加しました！」はない。決済メモの完了通知はまだないため登録完了にはしていない。注文249-9833194-4575002。納入済（2026-11-30 配達完了）。メモ初期値は変えていない。",
+      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JSTスレッドへ本文なしで添付し（投稿者 Yoshihiro Shibata）、UPSIDER「領収証を添付しました」を2026-12-01 09:38 JST確認した。適格請求書 JP6CZBTQSAJGKI。内容はPolymaker HT-PLA Black ×3。Driveは https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view 。「決済メモを追加しました！」はない。決済メモの完了通知はまだないため登録完了にはしていない。注文249-9833194-4575002。納入済（2026-11-30 配達完了）。メモ初期値は変えていない。",
       "orderNumber": "249-9833194-4575002",
       "items": [
         "Polymaker HT-PLA Black 1.75mm 1kg ×3"
@@ -3960,18 +3960,18 @@
       "invoiceNumber": "JP6CZBTQSAJGKI",
       "accountingAmountYen": 8442,
       "evidenceStorageStatus": "取得・Drive保存済",
-      "accountingPdfAcquiredAt": "2026-12-01 09:38 JSTごろ",
-      "slackAttachmentStatus": "添付済（Yoshihiro Shibata 2026-12-01 09:38 JSTごろ、本文なし、UPSIDER「領収証を添付しました」2026-12-01 09:38 JSTごろ）",
-      "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-12-01 09:38 JSTごろ確認）",
+      "accountingPdfAcquiredAt": "2026-11-30 13:15 JST",
+      "slackAttachmentStatus": "添付済（Yoshihiro Shibata 2026-12-01 09:38 JST、本文なし、UPSIDER「領収証を添付しました」2026-12-01 09:38 JST）",
+      "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-12-01 09:38 JST確認）",
       "slackReceiptFile": "20261129_8442JPY_Amazon_適格請求書.pdf",
-      "slackReceiptPostedAt": "2026-12-01 09:38 JSTごろ",
+      "slackReceiptPostedAt": "2026-12-01 09:38 JST",
       "slackReceiptPostedBy": "Yoshihiro Shibata",
       "slackReceiptBody": "",
       "slackReceiptNotice": "領収証を添付しました",
-      "slackReceiptNoticeAt": "2026-12-01 09:38 JSTごろ",
+      "slackReceiptNoticeAt": "2026-12-01 09:38 JST",
       "slackReceiptPoster": "UPSIDER",
       "slackReceiptObservedAt": "2026-12-01 09:40 JST",
-      "evidenceCheck": "適格請求書 JP6CZBTQSAJGKI。20261129_8442JPY_Amazon_適格請求書.pdf。内容はPolymaker HT-PLA Black ×3。税込¥8,442。2026-12-01 09:38 JSTごろにYoshihiro ShibataがDrive証憑（https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-01 09:38 JSTごろ確認した（投稿者UPSIDER）。「決済メモを追加しました！」はない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。メモ初期値は変えていない。納入済（2026-11-30 配達完了）。"
+      "evidenceCheck": "適格請求書 JP6CZBTQSAJGKI。20261129_8442JPY_Amazon_適格請求書.pdf。内容はPolymaker HT-PLA Black ×3。税込¥8,442。2026-12-01 09:38 JSTにYoshihiro ShibataがDrive証憑（https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-01 09:38 JST確認した（投稿者UPSIDER）。「決済メモを追加しました！」はない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。メモ初期値は変えていない。納入済（2026-11-30 配達完了）。"
     },
     {
       "id": "tx-20261129-2113-misumi-836",
@@ -4154,22 +4154,22 @@
       "slackMerchant": "RAKUTENTRAVELKOKUNAISH",
       "amount": "¥18,180",
       "amountYen": 18180,
-      "content": "楽天トラベル 国内宿泊（詳細未確認）",
+      "content": "国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）",
       "status": "メモなし",
-      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY",
+      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1796003197.469429",
       "drive": "なし",
       "memoKey": null,
       "detailSection": false,
       "memoStatus": "未確認",
       "memoPresent": false,
       "memoDefault": {
-        "purpose": "出張宿泊費",
+        "purpose": "出張宿泊費（大阪 SICE SI2026、池滝さん 12/8～12/10）",
         "seg1": "AIハンド",
-        "seg2": "その他",
+        "seg2": "研究開発",
         "category": "旅費交通費",
-        "content": "楽天トラベル 国内宿泊（詳細未確認）"
+        "content": "楽天トラベル 国内宿泊 池滝さん 大阪 SICE SI2026 12/8～12/10"
       },
-      "memoBasis": "カード表示 RAKUTENTRAVELKOKUNAISH、税込¥18,180。内容は楽天トラベル 国内宿泊（詳細未確認）。前回の楽天トラベル ¥88,647（国内宿泊、分類は旅費交通費）に合わせ、用途は出張宿泊費、分類は旅費交通費と推定した。宿泊の詳細は未確認のためセグメント2はその他。2026-11-30 10:51 JSTにIwasaki_BOが楽天トラベルの領収書PDFを添付し、UPSIDER「領収証を添付しました」を10:51 JSTに確認した。返信は3件で、そのうち1件は未確認。「決済メモを追加しました！」は観測していない。人間の投稿はメモ完了に数えない。Drive証憑URLはない（Slack添付のみ）。Slackのスレッドtsは取れていないため、リンクはチャンネル https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY 。",
+      "memoBasis": "カード表示 RAKUTENTRAVELKOKUNAISH、税込¥18,180。AIハンド決済用、カード利用者は柴田 善広。UPSIDER支払ID b7e47fc0-d664-4109-8b43-5552b6bd731d。2026-12-01 09:55 JSTにブラウザで#bo_upsiderのチャンネル最下部まで読み、11/30 10:46のカードとスレッドを確認した。返信3件を全件読んだ。1件目は2026-11-30 10:51 JSTのIwasaki_BOで、本文は「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」、ファイルは【楽天トラベル】国内宿泊領収書.pdf。2件目は同時刻のUPSIDER「領収証を提出しています」。3件目は同時刻のUPSIDER「領収証を添付しました」（ファイル名【楽天トラベル】国内宿泊領収書.pdf、発行事業者 楽天グループ株式会社、登録番号 T9010701020592）。「決済メモを追加しました！」はない。Iwasaki_BOの本文は人間の投稿なので登録済みメモには数えない。PDFはインラインプレビューのみ確認した。宛名は株式会社Algomatic Dynamics、金額はおよそ18,180円、日付はおよそ2026/11/30。ホテル名・宿泊者・チェックイン／チェックアウト・泊数はPDF本文からは読んでいない。宿泊の中身はIwasaki_BO本文に従い、池滝さん・大阪SI・12/8～12/10とした。既存の楽天トラベル ¥88,647（TX-20261127-RKT-001、柴田さん宿泊費用 RoboNext 12/1～12/4・大阪 SICE SI2026 12/8～12/10）および同じSI2026の参加費行がセグメント2を研究開発にしているため、用途は出張宿泊費、分類は旅費交通費、セグメント1はAIハンド、セグメント2は研究開発にした。Iwasaki_BO本文の「共通」「その他」は登録済みメモではないため、メモ初期値のセグメントには使っていない。11/27の¥88,647（予約 RYa0nsbpk8 アパホテル〈淀屋橋 北浜駅前〉）とは別の決済。Drive証憑はない（Slack添付のみ）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429 。",
       "paidAt": "2026-11-30 10:46 JST",
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
@@ -4177,21 +4177,31 @@
       "statusUpdatedAt": "2026-12-01 09:40 JST",
       "ledgerId": "TX-20261130-RKT-001",
       "items": [
-        "楽天トラベル 国内宿泊（詳細未確認）"
+        "国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）"
       ],
       "slackReplyCount": 3,
-      "slackReplyNote": "返信3件。うち1件は未確認。2026-11-30 10:51 JSTにIwasaki_BOが楽天トラベルの領収書PDFを添付し、UPSIDERが10:51 JSTに「領収証を添付しました」と通知した。「決済メモを追加しました！」は観測していない。",
+      "slackReplyNote": "返信3件を2026-12-01 09:55 JSTに全件確認。Iwasaki_BO 2026-11-30 10:51 JST「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」＋【楽天トラベル】国内宿泊領収書.pdf。UPSIDER 10:51 JST「領収証を提出しています」。UPSIDER 10:51 JST「領収証を添付しました」（楽天グループ株式会社、T9010701020592）。「決済メモを追加しました！」はない。カードに👀1と✅1。",
       "evidenceType": "領収書",
       "evidenceStorageStatus": "Slack添付済・Drive未保存",
-      "slackAttachmentStatus": "添付済（Iwasaki_BO 2026-11-30 10:51 JST、UPSIDER「領収証を添付しました」2026-11-30 10:51 JST）",
-      "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-30 10:51 JST確認。Driveコピーはない）",
+      "slackAttachmentStatus": "添付済（Iwasaki_BO 2026-11-30 10:51 JST、本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」、UPSIDER「領収証を添付しました」2026-11-30 10:51 JST）",
+      "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-30 10:51 JST確認。楽天グループ株式会社、登録番号T9010701020592。Driveコピーはない）",
       "slackReceiptPostedAt": "2026-11-30 10:51 JST",
       "slackReceiptPostedBy": "Iwasaki_BO",
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-30 10:51 JST",
-      "slackReceiptObservedAt": "2026-12-01 09:40 JST",
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。2026-11-30 10:51 JSTにIwasaki_BOが楽天トラベルの領収書PDFを添付し、UPSIDER「領収証を添付しました」を2026-11-30 10:51 JSTに確認した。内容は楽天トラベル 国内宿泊（詳細未確認）。返信は3件で、そのうち1件は未確認。「決済メモを追加しました！」は観測していない。人間の投稿はメモ完了に数えないため登録完了にはしていない。Drive証憑URLはない（Slack添付のみ）。カード表示 RAKUTENTRAVELKOKUNAISH。決済2026-11-30 10:46 JST。カードはAIハンド決済用、カード利用者は柴田 善広。台帳TX-20261130-RKT-001。Slackのスレッドtsは未取得。",
-      "evidenceCheck": "楽天トラベルの領収書PDF。Iwasaki_BOが2026-11-30 10:51 JSTに添付し、UPSIDER「領収証を添付しました」を2026-11-30 10:51 JSTに確認した。ファイル名は未確認。内容は楽天トラベル 国内宿泊（詳細未確認）。Driveコピーはない。登録完了にはしていない。返信3件のうち1件は未確認で、「決済メモを追加しました！」は観測していない。人間の投稿はメモ完了に数えない。"
+      "slackReceiptObservedAt": "2026-12-01 09:55 JST",
+      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。2026-11-30 10:51 JSTにIwasaki_BOが【楽天トラベル】国内宿泊領収書.pdfを本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を同刻確認した（楽天グループ株式会社、登録番号T9010701020592）。返信3件を2026-12-01 09:55 JSTに全件確認し、「決済メモを追加しました！」はない。人間の投稿はメモ完了に数えないため登録完了にはしていない。内容は国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）。ホテル名はPDF本文未読のため記していない。Drive証憑URLはない。カード表示 RAKUTENTRAVELKOKUNAISH。決済2026-11-30 10:46 JST。カードはAIハンド決済用、カード利用者は柴田 善広。支払ID b7e47fc0-d664-4109-8b43-5552b6bd731d。台帳TX-20261130-RKT-001。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429 。",
+      "evidenceCheck": "【楽天トラベル】国内宿泊領収書.pdf。Iwasaki_BOが2026-11-30 10:51 JSTに添付し、UPSIDER「領収証を提出しています」「領収証を添付しました」を同刻確認した。発行事業者 楽天グループ株式会社、登録番号 T9010701020592。インラインプレビューで宛名 株式会社Algomatic Dynamics、金額およそ18,180円、日付およそ2026/11/30を確認。ホテル名・宿泊者・泊数はPDFを拡大できず本文からは未確認。Driveコピーはない。登録完了にはしていない。",
+      "slackPermalink": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429",
+      "upSiderTransactionId": "b7e47fc0-d664-4109-8b43-5552b6bd731d",
+      "eventDate": "SICE SI2026 大阪 2026-12-08〜2026-12-10（Iwasaki_BO本文。PDFの宿泊日は未読）",
+      "slackThreadTs": "1796003197.469429",
+      "issuer": "楽天グループ株式会社",
+      "qualifiedInvoiceNumber": "T9010701020592",
+      "accountingAmountYen": 18180,
+      "slackReceiptFile": "【楽天トラベル】国内宿泊領収書.pdf",
+      "slackReceiptBody": "共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）",
+      "slackReceiptThreadTs": "1796003197.469429"
     },
     {
       "id": "tx-20261130-1738-jrc-14320",
@@ -4200,9 +4210,9 @@
       "slackMerchant": "JRC SHINKANSEN",
       "amount": "¥14,320",
       "amountYen": 14320,
-      "content": "新幹線 スマートEX予約（12/1 のぞみ243号と推定、領収額¥14,320）",
+      "content": "新幹線 スマートEX 東京→新大阪 のぞみ243号 12/1 普通車指定席 おとな1名",
       "status": "メモ・証憑なし",
-      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY",
+      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1796027895.531739",
       "drive": "なし",
       "memoKey": null,
       "detailSection": false,
@@ -4211,11 +4221,11 @@
       "memoDefault": {
         "purpose": "出張交通費",
         "seg1": "AIハンド",
-        "seg2": "その他",
+        "seg2": "研究開発",
         "category": "旅費交通費",
-        "content": "新幹線 スマートEX予約（12/1 のぞみ243号と推定）"
+        "content": "スマートEX 東京→新大阪 のぞみ243号 12/1 普通車指定席 おとな1名"
       },
-      "memoBasis": "カード表示 JRC SHINKANSEN、税込¥14,320。内容は新幹線 スマートEX予約（12/1 のぞみ243号と推定、領収額¥14,320）。列車番号は推定。用途の詳細は未確認のため、用途は出張交通費、分類は旅費交通費、セグメント2はその他と推定した。返信は0件。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。Slackのスレッドtsは取れていないため、リンクはチャンネル https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY 。",
+      "memoBasis": "カード表示 JRC SHINKANSEN、税込¥14,320。AIハンド決済用、カード利用者は柴田 善広。UPSIDER支払ID 710824cf-0d0e-4225-8008-3995fa460aa5。2026-12-01 09:55 JSTにブラウザで#bo_upsiderのチャンネル最下部まで読み、11/30 17:38のカードを確認した。返信は0件。「決済メモを追加しました！」も「領収証を添付しました」もない。内容は仕事用Gmailの転送メール「【スマートEX】新幹線予約内容」（元メール 2026-11-30 17:38、決済時刻と一致）で確定した。お預かり番号2004、乗車日2026-12-01、東京09:00発のぞみ243号、新大阪11:30着、普通車指定席 5号車8番D席、おとな1名、領収額14,320円。用途は出張交通費、分類は旅費交通費。セグメント1はAIハンド。セグメント2は、同じ大阪の出張に当たる楽天トラベル ¥88,647（RoboNext 12/1～12/4、SICE SI2026 大阪 12/8～12/10、研究開発）に合わせ研究開発にした。Drive証憑はない。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739 。",
       "paidAt": "2026-11-30 17:38 JST",
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
@@ -4223,10 +4233,14 @@
       "statusUpdatedAt": "2026-12-01 09:40 JST",
       "ledgerId": "TX-20261130-JRC-001",
       "items": [
-        "新幹線 スマートEX予約（12/1 のぞみ243号と推定、領収額¥14,320）"
+        "新幹線 スマートEX 東京→新大阪 のぞみ243号 12/1 普通車指定席 おとな1名"
       ],
       "slackReplyCount": 0,
-      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。内容は新幹線 スマートEX予約（12/1 のぞみ243号と推定、領収額¥14,320）。カード表示 JRC SHINKANSEN。決済2026-11-30 17:38 JST。カードはAIハンド決済用、カード利用者は柴田 善広。台帳TX-20261130-JRC-001。Slackのスレッドtsは未取得。登録完了にはしていない。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。2026-12-01 09:55 JSTにスレッドを確認し、返信は0件。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。内容は仕事用GmailのスマートEX予約メールで確定（お預かり番号2004、12/1 東京09:00発のぞみ243号、新大阪11:30着、普通車指定席 5号車8番D席、おとな1名、領収額14,320円）。カード表示 JRC SHINKANSEN。決済2026-11-30 17:38 JST。カードはAIハンド決済用、カード利用者は柴田 善広。支払ID 710824cf-0d0e-4225-8008-3995fa460aa5。台帳TX-20261130-JRC-001。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739 。登録完了にはしていない。",
+      "slackPermalink": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739",
+      "upSiderTransactionId": "710824cf-0d0e-4225-8008-3995fa460aa5",
+      "eventDate": "2026-12-01 のぞみ243号 東京09:00→新大阪11:30",
+      "slackThreadTs": "1796027895.531739"
     }
   ],
   "details": [],
@@ -4489,7 +4503,7 @@
     "previousLastSuccessfulAcquisitionAt": "2026-11-28 09:12 JST"
   },
   "dataAcquiredAt": "2026-12-01T09:40:00+09:00",
-  "dataAcquiredAtLabel": "ブラウザで#bo_upsiderを読み取り確認した時刻（2026-12-01 09:40 JST）。画面を更新した時刻やページを開いた時刻ではない。この実行でAmazon ¥8,442と¥1,022の適格請求書PDFを本文なしで添付した。メモ登録はしていない。",
+  "dataAcquiredAtLabel": "ブラウザで#bo_upsiderを読み取り確認した時刻（9時チェック 2026-12-01 09:40 JST。パーマリンクと新規2件の返信・内容は 2026-12-01 09:55 JST にチャンネル最下部まで再読して確定）。画面を更新した時刻やページを開いた時刻ではない。この実行でAmazon ¥8,442と¥1,022の適格請求書PDFを本文なしで添付した。メモ登録はしていない。",
   "previousDataAcquiredAt": "2026-11-30T09:10:00+09:00",
   "earlierDataAcquiredAt": "2026-11-30T05:43:00+09:00",
   "slackReceiptAttachment": {
@@ -5082,7 +5096,7 @@
     "memosCreated": 0,
     "attachmentsAttempted": 2,
     "attachmentsConfirmed": 2,
-    "note": "ブラウザで#bo_upsiderを2026-12-01 09:40 JSTに確認。メモ登録はしていない。この実行で証憑を2件、本文なしで添付した。AMAZON CO JP ¥8,442（決済2026-11-29 05:52 JST、台帳TX-20261129-AMZ-001、UPSIDER決済ID f5720b26-55c8-4a02-86ce-054993333670、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JSTごろ本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JSTごろ確認した。内容はPolymaker HT-PLA Black ×3（適格請求書 JP6CZBTQSAJGKI）。Driveは https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view 。「決済メモを追加しました！」はない。納入済（11/30配達）。登録完了にはしていない。AMAZON CO JP ¥1,022（決済2026-11-29 05:03 JST、台帳TX-20261129-AMZ-002、UPSIDER決済ID aa4d55b6-6922-407a-a226-6a4c3c2b5194、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795896195167619）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_1022JPY_Amazon_適格請求書.pdfを2026-12-01 09:39 JSTに本文なしで添付し、UPSIDER「領収証を添付しました」を09:39 JSTに確認した。内容はエレコム USB3-AMB10BK ×1（適格請求書 JP6CYREIMAJGKI）。Driveは https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view 。「決済メモを追加しました！」はない。納入済（11/30配達）。登録完了にはしていない。新規の対象取引は2件。いずれもAIハンド決済用（柴田 善広）。Slackのスレッドtsは取れていないため、リンクはチャンネル https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY 。RAKUTENTRAVELKOKUNAISH ¥18,180（決済2026-11-30 10:46 JST、台帳TX-20261130-RKT-001）はステータス「メモなし」。2026-11-30 10:51 JSTにIwasaki_BOが楽天トラベルの領収書PDFを添付し、UPSIDER「領収証を添付しました」を10:51 JSTに確認した。証憑あり。内容は楽天トラベル 国内宿泊（詳細未確認）。返信は3件で、そのうち1件は未確認。「決済メモを追加しました！」は観測していない。人間の投稿はメモ完了に数えない。Drive証憑URLはない（Slack添付のみ）。登録完了にはしていない。JRC SHINKANSEN ¥14,320（決済2026-11-30 17:38 JST、台帳TX-20261130-JRC-001）は返信0件、「決済メモを追加しました！」も「領収証を添付しました」もなく、Drive証憑はない。ステータスはメモ・証憑なし。内容は新幹線 スマートEX予約（12/1 のぞみ243号と推定、領収額¥14,320）。登録完了にはしていない。対象外（行は追加しない）：AMAZON CO JP ¥1,384（2026-11-30 19:42 JST、イベント事業決済用、吉野 哲仁、決済メモ追加済み）。RUNPOD.IO ¥8,156（USD 50.00、2026-12-01 01:03 JST、SaaS決済用）。AMAZON CO JP ¥3,519（2026-12-01 05:21 JST、イベント事業決済用、吉野 哲仁）。DP5*MISUMI ¥18,491（tx-20261129-2313-misumi-18491、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795961621246919）の最終返信は2026-11-30 05:41 JSTのまま（決済メモ追加済み・「領収証を添付しました」はない）。DP12*MONOTARO.COM ¥5,716（https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795976510511809、台帳TX-20261130-MNT-001）とDP12*MONOTARO.COM ¥4,396（https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795977143196279、台帳TX-20261130-MNT-002）は返信ゼロ。新しい返金はない。メモ作成は行っていない。台帳83件。登録完了22件。除外6件（返金2件、本人以外の課金4件）。確認決済（¥0）3件。メモなし28件。証憑なし2件。証憑保存済・Slack未添付0件。メモ・証憑なし22件。要処理55件（¥0確認決済3件を含む）。メモあり25件。新しい返金はない。メモ作成は行っていない。",
+    "note": "ブラウザで#bo_upsiderを2026-12-01 09:40 JSTに確認。メモ登録はしていない。この実行で証憑を2件、本文なしで添付した。AMAZON CO JP ¥8,442（決済2026-11-29 05:52 JST、台帳TX-20261129-AMZ-001、UPSIDER決済ID f5720b26-55c8-4a02-86ce-054993333670、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_8442JPY_Amazon_適格請求書.pdfを2026-12-01 09:38 JST本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JST確認した。内容はPolymaker HT-PLA Black ×3（適格請求書 JP6CZBTQSAJGKI）。Driveは https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view 。「決済メモを追加しました！」はない。納入済（11/30配達）。登録完了にはしていない。AMAZON CO JP ¥1,022（決済2026-11-29 05:03 JST、台帳TX-20261129-AMZ-002、UPSIDER決済ID aa4d55b6-6922-407a-a226-6a4c3c2b5194、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795896195167619）はメモ・証憑なしからメモなし。Yoshihiro Shibataが20261129_1022JPY_Amazon_適格請求書.pdfを2026-12-01 09:39 JSTに本文なしで添付し、UPSIDER「領収証を添付しました」を09:39 JSTに確認した。内容はエレコム USB3-AMB10BK ×1（適格請求書 JP6CYREIMAJGKI）。Driveは https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view 。「決済メモを追加しました！」はない。納入済（11/30配達）。登録完了にはしていない。新規の対象取引は2件。いずれもAIハンド決済用（柴田 善広）。パーマリンクは2026-12-01 09:55 JSTにチャンネル最下部まで読み直して確定した。RAKUTENTRAVELKOKUNAISH ¥18,180（決済2026-11-30 10:46 JST、台帳TX-20261130-RKT-001、支払ID b7e47fc0-d664-4109-8b43-5552b6bd731d、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429）はステータス「メモなし」。2026-11-30 10:51 JSTにIwasaki_BOが【楽天トラベル】国内宿泊領収書.pdfを本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を同刻確認した（楽天グループ株式会社、登録番号T9010701020592）。返信3件を全件確認し、「決済メモを追加しました！」はない。人間の投稿はメモ完了に数えない。内容は国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）。ホテル名はPDF本文未読。Drive証憑URLはない（Slack添付のみ）。登録完了にはしていない。JRC SHINKANSEN ¥14,320（決済2026-11-30 17:38 JST、台帳TX-20261130-JRC-001、支払ID 710824cf-0d0e-4225-8008-3995fa460aa5、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739）は返信0件、「決済メモを追加しました！」も「領収証を添付しました」もなく、Drive証憑はない。ステータスはメモ・証憑なし。内容は仕事用GmailのスマートEX予約メールで確定（お預かり番号2004、12/1 東京09:00発のぞみ243号、新大阪11:30着、普通車指定席 5号車8番D席、おとな1名、領収額14,320円）。登録完了にはしていない。対象外（行は追加しない）：AMAZON CO JP ¥1,384（2026-11-30 19:42 JST、イベント事業決済用、吉野 哲仁、決済メモ追加済み）。RUNPOD.IO ¥8,156（USD 50.00、2026-12-01 01:03 JST、SaaS決済用）。AMAZON CO JP ¥3,519（2026-12-01 05:21 JST、イベント事業決済用、吉野 哲仁）。DP5*MISUMI ¥18,491（tx-20261129-2313-misumi-18491、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795961621246919）の最終返信は2026-11-30 05:41 JSTのまま（決済メモ追加済み・「領収証を添付しました」はない）。DP12*MONOTARO.COM ¥5,716（https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795976510511809、台帳TX-20261130-MNT-001）とDP12*MONOTARO.COM ¥4,396（https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795977143196279、台帳TX-20261130-MNT-002）は返信ゼロ。新しい返金はない。メモ作成は行っていない。台帳83件。登録完了22件。除外6件（返金2件、本人以外の課金4件）。確認決済（¥0）3件。メモなし28件。証憑なし2件。証憑保存済・Slack未添付0件。メモ・証憑なし22件。要処理55件（¥0確認決済3件を含む）。メモあり25件。新しい返金はない。メモ作成は行っていない。",
     "previous": {
       "refundExcluded": 2,
       "refundExcludedIds": [
