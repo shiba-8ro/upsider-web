@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-03T00:45:00+09:00",
+  "asOf": "2026-12-03T01:10:00+09:00",
   "title": "UPSIDERモニター",
   "summary": "AIハンド決済用カードのUPSIDERチェック結果ダッシュボード。Slackスレッドのメモ・証憑4区分と、Driveの証憑ゲット状況2区分の組み合わせで見ます。チェック実行のたびに更新します。",
-  "lead": "最新データ確認 2026-12-03 00:45 JST（ブラウザで#bo_upsiderの対象74スレッドを全件、読み取りのみ）。ステータスを「Slackのメモ・証憑4区分 × Driveの証憑ゲット済・未ゲット2区分」に切り替えた。Slack：メモあり・証憑あり30件、メモなし・証憑あり25件、メモあり・証憑なし12件、メモなし・証憑なし7件。Drive：証憑ゲット済53件、証憑未ゲット21件。人が書いたメモ（Seeed ¥691,525、楽天トラベル ¥88,647・¥18,180）もメモありに数える（UPSIDER未反映の可能性を注記）。台帳83件（対象74件、除外9件：返金2、本人以外の課金4、確認決済¥0 3）。",
+  "lead": "最新データ確認 2026-12-03 01:10 JST（Driveの振り分けとSlack証憑3件の保存。Slackの74スレッドは2026-12-03 00:39〜00:45 JSTの読み取りを継続使用し、この更新では再読していない）。Slack：メモあり・証憑あり30件、メモなし・証憑あり25件、メモあり・証憑なし12件、メモなし・証憑なし7件（前回と同じ）。Drive：証憑ゲット済56件、証憑未ゲット18件。_inboxにあった対象12件は証憑/2026-11へ移動した（ファイルIDは同じ）。楽天トラベル¥88,647・¥18,180とSeeed Studio¥691,525はSlack添付済みのPDFを証憑/2026-11へ保存し、メモあり・証憑あり／証憑ゲット済になった（3件とも人のメモのみで、UPSIDER未反映の可能性を注記）。台帳83件（対象74件、除外9件：返金2、本人以外の課金4、確認決済¥0 3）。",
   "callouts": [
     {
       "tone": "info",
@@ -11,7 +11,12 @@
     },
     {
       "tone": "info",
-      "lead": "今回のチェック（12/03 00:45）",
+      "lead": "今回のチェック（12/03 01:10）",
+      "body": "Slackの74スレッドは2026-12-03 00:39〜00:45 JSTの読み取りを継続使用し、この更新では再読していない。Driveは2026-12-03 01:07〜01:10 JSTに仕事用Googleで実施。_inboxにあった対象12件（¥1,318・¥3,560・¥17,151・¥7,878・¥10,890・¥5,984・¥8,745・¥27,779・¥6,741・¥6,990・¥1,022・¥8,442）を証憑/2026-11へ移動した。ファイル名は既定どおりで、改名していない。2026-11に同一内容の複製はなく、ゴミ箱へは移していない。ファイルIDは同じなので、証憑台帳W列の12件は書き換えていない。Slackに添付済みだった楽天トラベル¥18,180（発行日2026/11/30、アパホテル〈淀屋橋 北浜駅前〉、いけたき しゅんた、12/8〜12/10）、楽天トラベル¥88,647（発行日2026/11/27、同施設、しばた よしひろ、12/1〜12/10）、Seeed Studio¥691,525（Invoice Date 2026/11/20、Order #5000005852）のPDFを証憑/2026-11へ保存し、台帳W99・W112・W127にDriveリンクを書いた。組み合わせ：メモあり・証憑あり／証憑ゲット済 30件、メモあり・証憑あり／証憑未ゲット 0件、メモなし・証憑あり／証憑ゲット済 25件、メモなし・証憑あり／証憑未ゲット 0件、メモあり・証憑なし／証憑ゲット済 1件、メモあり・証憑なし／証憑未ゲット 11件、メモなし・証憑なし／証憑ゲット済 0件、メモなし・証憑なし／証憑未ゲット 7件。Slackの「証憑なし」19件のやることリストは変えていない。メモ登録・Slack投稿はしていない。スイッチサイエンス¥3,560の領収書PDF（1yKslf3LUxpgeexCx5JifOxfFN6BTtwxg）は_inboxに残している（モニターと移動対象は納品書兼適格請求書）。"
+    },
+    {
+      "tone": "info",
+      "lead": "前回のチェック（12/03 00:45）",
       "body": "ブラウザで#bo_upsiderの対象74スレッドを2026-12-03 00:39〜00:45 JSTに全件読み直した（読み取りのみ）。シバタさんの指示で、ステータスを「Slack 4区分 × Drive 2区分」に変更。メモの数え方を改め、UPSIDERの「決済メモを追加しました！」か人が書いたメモ本文があればメモありとした（旧ルールの「人のメモはメモなし扱い」は廃止）。組み合わせ：メモあり・証憑あり／証憑ゲット済 27件、メモあり・証憑あり／証憑未ゲット 3件、メモなし・証憑あり／証憑ゲット済 25件、メモなし・証憑あり／証憑未ゲット 0件、メモあり・証憑なし／証憑ゲット済 1件、メモあり・証憑なし／証憑未ゲット 11件、メモなし・証憑なし／証憑ゲット済 0件、メモなし・証憑なし／証憑未ゲット 7件。前回までの表示との違い：Amazon ¥14,549・JLCPCB ¥25,017・ネジクル ¥5,782ほか、11/30朝にメモが入っていた行は「メモ・証憑なし」ではなく「メモあり・証憑なし」。Seeed ¥691,525・楽天トラベル ¥88,647・¥18,180は「メモなし」ではなく「メモあり・証憑あり」（Driveは未保存）。注意：ADAM ¥8,156（11/28 21:37）はUPSIDERがメモを拒否（「メモの閲覧・編集が可能なユーザーではありません」）、21:38の同額と重複の可能性（未確認）。ADAM ¥7,347のメモは金額が¥8,156・USD 50で不一致。Driveは2026-12-03 00:48〜00:51 JSTに証憑/2026-11と_inbox、証憑台帳W列を照合（証憑/2026-12フォルダはない）。Amazon ¥2,399はDriveに支払い明細書だけ（適格請求書ではない）で、注記付きで証憑ゲット済とした。添付・メモ登録・Slack投稿はしていない。"
     },
     {
@@ -2079,11 +2084,11 @@
       "driveFile": {
         "name": "20261113_1318JPY_モノタロウ_領収書.pdf",
         "url": "https://drive.google.com/file/d/14HAJ9q8lo9D0P9_q4Jyd_bPb0UkRHe_b/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -2657,11 +2662,11 @@
       "driveFile": {
         "name": "20261115_3560JPY_スイッチサイエンス_納品書兼適格請求書.pdf",
         "url": "https://drive.google.com/file/d/1jPikRC23S8CWCtqeS-LqUca-QrrUXMrK/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -2729,11 +2734,11 @@
       "driveFile": {
         "name": "20261116_17151JPY_モノタロウ_領収書.pdf",
         "url": "https://drive.google.com/file/d/1XIVDIGU0zWNbBGqs963Pk0w6p1kx25KU/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -3334,11 +3339,11 @@
       "driveFile": {
         "name": "20261119_7878JPY_ミスミ_領収書.pdf",
         "url": "https://drive.google.com/file/d/1rLnzRF_kUaYGb144MEqicOLd4qSV_ALJ/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -3406,11 +3411,11 @@
       "driveFile": {
         "name": "20261120_10890JPY_ミスミ_領収書.pdf",
         "url": "https://drive.google.com/file/d/1v6iwd4daq__eE91WVpkphFosckTQVXnH/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -3529,11 +3534,11 @@
       "driveFile": {
         "name": "20261120_5984JPY_ミスミ_領収書.pdf",
         "url": "https://drive.google.com/file/d/1Eq5RJc9S79ufmXM-dmNLesk4p0dF0-uD/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -3602,11 +3607,11 @@
       "driveFile": {
         "name": "20261120_8745JPY_ミスミ_領収書.pdf",
         "url": "https://drive.google.com/file/d/1RWaABcq5SLCutj65GFWn0rrMxGn_4D4Q/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -3774,9 +3779,9 @@
       "amount": "¥691,525",
       "amountYen": 691525,
       "content": "Seeed注文5000005852 reBot Arm B601-RS Assembled Kit×2・Star Arm 102 Leader Arm×2・AC/DC電源アダプタ12V 2A×2",
-      "status": "メモあり・証憑あり／証憑未ゲット",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795161320.143969",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1sTdmQ6TQuS06j-qocBo2xYJsWx7y-i3X/view",
       "memoKey": null,
       "detailSection": false,
       "memoStatus": "未確認",
@@ -3825,7 +3830,7 @@
       "orderedBy": "池滝 俊太",
       "paymentChannel": "PayPal",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-11-21 09:13 JST",
+      "statusUpdatedAt": "2026-12-03 01:10 JST",
       "ledgerId": "TX-20261120-SEE-001",
       "orderNumber": "5000005852",
       "items": [
@@ -3835,9 +3840,9 @@
       ],
       "slackThreadTs": "1795161320.143969",
       "pairedTransactionId": "tx-20261120-1654-paypal-0",
-      "evidenceType": "領収証",
+      "evidenceType": "請求書",
       "slackReceiptFile": "invoice.pdf",
-      "issuerReadable": false,
+      "issuerReadable": true,
       "slackAttachmentStatus": "添付済（Iwasaki_BO/Secretary 2026-11-20 16:59 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-20 16:59 JST確認。発行事業者・登録番号は読めない）",
       "slackReceiptPostedAt": "2026-11-20 16:59 JST",
@@ -3846,21 +3851,28 @@
       "slackReceiptNoticeAt": "2026-11-20 16:59 JST",
       "slackReceiptObservedAt": "2026-11-21 09:13 JST",
       "slackReceiptThreadTs": "1795161320.143969",
-      "evidenceStorageStatus": "Slack添付済・Drive未保存",
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。Iwasaki_BO/Secretaryが2026-11-20 16:57 JSTに品目を投稿し、16:58にUPSIDERのアップロードがファイルサイズ超過で失敗した。16:59に「AIハンド その他」と同じ品目をinvoice.pdfとともに再投稿し、UPSIDER「領収証を添付しました」を16:59 JSTに確認した（スレッド1795161320.143969）。発行事業者・登録番号は読めない。Driveコピーはない。決済メモの完了通知はなく、人間の投稿はメモ完了に数えないため登録完了にはしていない。注文5000005852。Seeedの注文は池滝 俊太が行い、支払いはPayPal。カード利用者は柴田 善広、カードはAIハンド決済用。",
-      "evidenceCheck": "invoice.pdf。Iwasaki_BO/Secretaryが2026-11-20 16:59 JSTにスレッドへ添付し、UPSIDER「領収証を添付しました」を16:59 JSTに確認した（スレッド1795161320.143969）。16:58のアップロードはファイルサイズ超過で失敗している。発行事業者・登録番号は読めない。Driveコピーはない。登録完了にはしていない。決済メモの完了通知はなく、未登録のまま。人間の投稿はメモ完了に数えない。",
+      "evidenceStorageStatus": "取得・Drive保存済",
+      "statusReason": "Slackのメモあり・証憑あり。Driveは証憑ゲット済。Iwasaki_BO/Secretaryが2026-11-20 16:57 JSTに品目を投稿し、16:58にUPSIDERのアップロードがファイルサイズ超過で失敗した。16:59に「AIハンド その他」と同じ品目をinvoice.pdfとともに再投稿し、UPSIDER「領収証を添付しました」を16:59 JSTに確認した（スレッド1795161320.143969）。発行事業者・登録番号は読めない。決済メモの完了通知はなく、人間の投稿はメモ完了に数えないため登録完了にはしていない。注文5000005852。Seeedの注文は池滝 俊太が行い、支払いはPayPal。カード利用者は柴田 善広、カードはAIハンド決済用。",
+      "evidenceCheck": "invoice.pdf。Iwasaki_BO/Secretaryが2026-11-20 16:59 JSTにスレッドへ添付し、UPSIDER「領収証を添付しました」を16:59 JSTに確認した（スレッド1795161320.143969）。16:58のアップロードはファイルサイズ超過で失敗している。発行事業者・登録番号は読めない。登録完了にはしていない。決済メモの完了通知はなく、未登録のまま。人間の投稿はメモ完了に数えない。2026-12-03 01:07 JSTにSlackのinvoice.pdfを仕事用Googleの証憑/2026-11へ保存した（https://drive.google.com/file/d/1sTdmQ6TQuS06j-qocBo2xYJsWx7y-i3X/view、ファイル名 20261120_691525JPY_SeeedStudio_請求書.pdf）。PDFのInvoice Dateは2026/11/20、Order # 5000005852、発行はSeeed Development Limited。記載のGrand Totalは￥691,525で決済額と一致。",
       "legacyStatus": "メモなし",
       "auditNo": 26,
       "slackMemo": "あり",
       "slackMemoBasis": "人のメモあり：Iwasaki_BO「AIハンド その他 reBot Arm B601-RS…」",
       "slackEvidence": "あり",
       "slackState": "メモあり・証憑あり",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑あり／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "anomaly": "UPSIDER未反映の可能性（人のメモのみ）",
-      "nextAction": "Drive保存：Slackに添付済みのinvoice.pdfをDrive 証憑/2026-11に保存。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）"
+      "nextAction": "対応不要。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）",
+      "driveFile": {
+        "name": "20261120_691525JPY_SeeedStudio_請求書.pdf",
+        "url": "https://drive.google.com/file/d/1sTdmQ6TQuS06j-qocBo2xYJsWx7y-i3X/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": null,
+      "issuer": "Seeed Development Limited"
     },
     {
       "id": "tx-20261122-1841-dhl-4500",
@@ -4126,11 +4138,11 @@
       "driveFile": {
         "name": "20261125_27779JPY_モノタロウ_領収証.pdf",
         "url": "https://drive.google.com/file/d/1roziQlZi3XlXycPfboY2xGenPlCXYlE-/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -4200,11 +4212,11 @@
       "driveFile": {
         "name": "20261125_6741JPY_Amazon_適格請求書.pdf",
         "url": "https://drive.google.com/file/d/1qw_sTud4m3-oXg0_MPCqIICbxxzipG8H/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -4616,11 +4628,11 @@
       "driveFile": {
         "name": "20261127_6990JPY_Amazon_適格請求書.pdf",
         "url": "https://drive.google.com/file/d/17Fjw621LcvPEiQ5JgNOnkQSorPfn7M2H/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -4631,10 +4643,10 @@
       "amount": "¥88,647",
       "amountYen": 88647,
       "content": "国内宿泊（柴田、RoboNext 12/1～12/4、大阪 SICE SI2026 12/8～12/10）",
-      "status": "メモあり・証憑あり／証憑未ゲット",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795765949.302249",
       "slackPermalink": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795765949302249",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1wl8V7IlwK3YpxVgCiNFDLmrYWFlIg6u0/view",
       "memoKey": null,
       "detailSection": false,
       "memoStatus": "未確認",
@@ -4651,7 +4663,7 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-11-28 09:15 JST",
+      "statusUpdatedAt": "2026-12-03 01:10 JST",
       "ledgerId": "TX-20261127-RKT-001",
       "items": [
         "国内宿泊（柴田、RoboNext 12/1～12/4、大阪 SICE SI2026 12/8～12/10）"
@@ -4663,7 +4675,7 @@
       "issuer": "楽天グループ株式会社",
       "qualifiedInvoiceNumber": "T9010701020592",
       "accountingAmountYen": 88647,
-      "evidenceStorageStatus": "Slack添付済・Drive未保存",
+      "evidenceStorageStatus": "取得・Drive保存済",
       "slackAttachmentStatus": "添付済（Iwasaki_BO 2026-11-27 17:53 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」確認。楽天グループ株式会社、登録番号T9010701020592。Driveコピーはない）",
       "slackReceiptFile": "【楽天トラベル】国内宿泊領収書.pdf",
@@ -4673,20 +4685,26 @@
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptObservedAt": "2026-11-28 09:15 JST",
       "slackReceiptThreadTs": "1795765949.302249",
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。2026-11-27 17:53 JSTにIwasaki_BOが「【楽天トラベル】国内宿泊領収書.pdf」を本文「柴田さん宿泊費用 RoboNext（12/1～12/4）・大阪 SICE SI2026（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を確認した（楽天グループ株式会社、登録番号T9010701020592）。「決済メモを追加しました！」はない。人間の投稿はメモ完了に数えないため登録完了にはしていない。Drive証憑URLはない（Slack添付のみ）。カード表示 RAKUTENTRAVELKOKUNAISH。決済2026-11-27 16:52 JST。カードはAIハンド決済用、カード利用者は柴田 善広。台帳TX-20261127-RKT-001。",
-      "evidenceCheck": "【楽天トラベル】国内宿泊領収書.pdf。Iwasaki_BOが2026-11-27 17:53 JSTにスレッドへ添付した。本文は「柴田さん宿泊費用 RoboNext（12/1～12/4）・大阪 SICE SI2026（12/8～12/10）」。UPSIDER「領収証を添付しました」を確認した（楽天グループ株式会社、登録番号 T9010701020592）。Driveコピーはない。登録完了にはしていない。「決済メモを追加しました！」はなく、未登録のまま。人間の投稿はメモ完了に数えない。",
+      "statusReason": "Slackのメモあり・証憑あり。Driveは証憑ゲット済。2026-11-27 17:53 JSTにIwasaki_BOが「【楽天トラベル】国内宿泊領収書.pdf」を本文「柴田さん宿泊費用 RoboNext（12/1～12/4）・大阪 SICE SI2026（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を確認した（楽天グループ株式会社、登録番号T9010701020592）。「決済メモを追加しました！」はない。人間の投稿はメモ完了に数えないため登録完了にはしていない。カード表示 RAKUTENTRAVELKOKUNAISH。決済2026-11-27 16:52 JST。カードはAIハンド決済用、カード利用者は柴田 善広。台帳TX-20261127-RKT-001。",
+      "evidenceCheck": "【楽天トラベル】国内宿泊領収書.pdf。Iwasaki_BOが2026-11-27 17:53 JSTにスレッドへ添付した。本文は「柴田さん宿泊費用 RoboNext（12/1～12/4）・大阪 SICE SI2026（12/8～12/10）」。UPSIDER「領収証を添付しました」を確認した（楽天グループ株式会社、登録番号 T9010701020592）。登録完了にはしていない。「決済メモを追加しました！」はなく、未登録のまま。人間の投稿はメモ完了に数えない。2026-12-03 01:07 JSTにSlackの【楽天トラベル】国内宿泊領収書.pdfを仕事用Googleの証憑/2026-11へ保存した（https://drive.google.com/file/d/1wl8V7IlwK3YpxVgCiNFDLmrYWFlIg6u0/view、ファイル名 20261127_88647JPY_楽天トラベル_領収書.pdf）。PDFの発行日は2026/11/27（発行1回目）、支払金額88,647円（宿泊料金92,340円、クーポン利用額-3,693円）、クレジットカード決済金額88,647円。宿泊者氏名 しばた よしひろ、予約番号 RYa0nsbpk8、宿泊施設 アパホテル〈淀屋橋 北浜駅前〉、チェックイン2026/12/1、チェックアウト2026/12/10。発行事業者 楽天グループ株式会社、登録番号 T9010701020592。宛名 株式会社Algomatic Dynamics。",
       "legacyStatus": "メモなし",
       "auditNo": 33,
       "slackMemo": "あり",
       "slackMemoBasis": "人のメモあり：Iwasaki_BO（ファイルコメント）「柴田さん宿泊費用 RoboNext…」",
       "slackEvidence": "あり",
       "slackState": "メモあり・証憑あり",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑あり／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "anomaly": "UPSIDER未反映の可能性（人のメモのみ）",
-      "nextAction": "Drive保存：Slackに添付済みの【楽天トラベル】国内宿泊領収書.pdfをDrive 証憑/2026-11に保存。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）"
+      "nextAction": "対応不要。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）",
+      "driveFile": {
+        "name": "20261127_88647JPY_楽天トラベル_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1wl8V7IlwK3YpxVgCiNFDLmrYWFlIg6u0/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": null
     },
     {
       "id": "tx-20261128-2137-adam-8156",
@@ -5133,11 +5151,11 @@
       "driveFile": {
         "name": "20261129_1022JPY_Amazon_適格請求書.pdf",
         "url": "https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -5205,11 +5223,11 @@
       "driveFile": {
         "name": "20261129_8442JPY_Amazon_適格請求書.pdf",
         "url": "https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view",
-        "folder": "_inbox"
+        "folder": "証憑/2026-11"
       },
       "combinedState": "メモなし・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
@@ -5438,9 +5456,9 @@
       "amount": "¥18,180",
       "amountYen": 18180,
       "content": "国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）",
-      "status": "メモあり・証憑あり／証憑未ゲット",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1796003197.469429",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1tby-q2hBljfFtmAFxh7xC0zbAjol7SGP/view",
       "memoKey": null,
       "detailSection": false,
       "memoStatus": "未確認",
@@ -5457,7 +5475,7 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-12-01 09:40 JST",
+      "statusUpdatedAt": "2026-12-03 01:10 JST",
       "ledgerId": "TX-20261130-RKT-001",
       "items": [
         "国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）"
@@ -5465,7 +5483,7 @@
       "slackReplyCount": 3,
       "slackReplyNote": "返信3件を2026-12-01 09:55 JSTに全件確認。Iwasaki_BO 2026-11-30 10:51 JST「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」＋【楽天トラベル】国内宿泊領収書.pdf。UPSIDER 10:51 JST「領収証を提出しています」。UPSIDER 10:51 JST「領収証を添付しました」（楽天グループ株式会社、T9010701020592）。「決済メモを追加しました！」はない。カードに👀1と✅1。 2026-12-02 05:59 JSTにこのスレッドを開いて再確認：Iwasaki_BO 11/30 10:51の本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」と【楽天トラベル】国内宿泊領収書.pdf、UPSIDER 10:51「領収証を提出しています」に続く「領収証を添付しました」（ファイル名 【楽天トラベル】国内宿泊領収書.pdf、領収証発行事業者名 楽天グループ株式会社、登録番号 T9010701020592）を読んだ。読んだ範囲に「決済メモを追加しました！」はない。Slackの表示は返信3件。人間の投稿はメモ完了に数えない。",
       "evidenceType": "領収書",
-      "evidenceStorageStatus": "Slack添付済・Drive未保存",
+      "evidenceStorageStatus": "取得・Drive保存済",
       "slackAttachmentStatus": "添付済（Iwasaki_BO 2026-11-30 10:51 JST、本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」、UPSIDER「領収証を添付しました」2026-11-30 10:51 JST）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-30 10:51 JST確認。楽天グループ株式会社、登録番号T9010701020592。Driveコピーはない）",
       "slackReceiptPostedAt": "2026-11-30 10:51 JST",
@@ -5473,8 +5491,8 @@
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-30 10:51 JST",
       "slackReceiptObservedAt": "2026-12-02 05:59 JST",
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。2026-11-30 10:51 JSTにIwasaki_BOが【楽天トラベル】国内宿泊領収書.pdfを本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を同刻確認した（楽天グループ株式会社、登録番号T9010701020592）。返信3件を2026-12-01 09:55 JSTに全件確認し、「決済メモを追加しました！」はない。人間の投稿はメモ完了に数えないため登録完了にはしていない。内容は国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）。ホテル名はPDF本文未読のため記していない。Drive証憑URLはない。カード表示 RAKUTENTRAVELKOKUNAISH。決済2026-11-30 10:46 JST。カードはAIハンド決済用、カード利用者は柴田 善広。支払ID b7e47fc0-d664-4109-8b43-5552b6bd731d。台帳TX-20261130-RKT-001。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429 。",
-      "evidenceCheck": "【楽天トラベル】国内宿泊領収書.pdf。Iwasaki_BOが2026-11-30 10:51 JSTに添付し、UPSIDER「領収証を提出しています」「領収証を添付しました」を同刻確認した。発行事業者 楽天グループ株式会社、登録番号 T9010701020592。インラインプレビューで宛名 株式会社Algomatic Dynamics、金額およそ18,180円、日付およそ2026/11/30を確認。ホテル名・宿泊者・泊数はPDFを拡大できず本文からは未確認。Driveコピーはない。登録完了にはしていない。",
+      "statusReason": "Slackのメモあり・証憑あり。Driveは証憑ゲット済。2026-11-30 10:51 JSTにIwasaki_BOが【楽天トラベル】国内宿泊領収書.pdfを本文「共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を同刻確認した（楽天グループ株式会社、登録番号T9010701020592）。返信3件を2026-12-01 09:55 JSTに全件確認し、「決済メモを追加しました！」はない。人間の投稿はメモ完了に数えないため登録完了にはしていない。内容は国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）。宿泊施設はアパホテル〈淀屋橋 北浜駅前〉、宿泊者はいけたき しゅんた、12/8〜12/10（PDF本文で確認）。カード表示 RAKUTENTRAVELKOKUNAISH。決済2026-11-30 10:46 JST。カードはAIハンド決済用、カード利用者は柴田 善広。支払ID b7e47fc0-d664-4109-8b43-5552b6bd731d。台帳TX-20261130-RKT-001。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429 。",
+      "evidenceCheck": "【楽天トラベル】国内宿泊領収書.pdf。Iwasaki_BOが2026-11-30 10:51 JSTに添付し、UPSIDER「領収証を提出しています」「領収証を添付しました」を同刻確認した。発行事業者 楽天グループ株式会社、登録番号 T9010701020592。インラインプレビューで宛名 株式会社Algomatic Dynamics、金額およそ18,180円、日付およそ2026/11/30を確認。ホテル名・宿泊者・泊数はPDFを拡大できず本文からは未確認。登録完了にはしていない。2026-12-03 01:07 JSTにSlackの【楽天トラベル】国内宿泊領収書.pdfを仕事用Googleの証憑/2026-11へ保存した（https://drive.google.com/file/d/1tby-q2hBljfFtmAFxh7xC0zbAjol7SGP/view、ファイル名 20261130_18180JPY_楽天トラベル_領収書.pdf）。PDFの発行日は2026/11/30（発行1回目）、支払金額18,180円、クレジットカード決済金額18,180円。宿泊者氏名 いけたき しゅんた、予約番号 RYa0nsnbkf、宿泊施設 アパホテル〈淀屋橋 北浜駅前〉、チェックイン2026/12/8、チェックアウト2026/12/10。発行事業者 楽天グループ株式会社、登録番号 T9010701020592。宛名 株式会社Algomatic Dynamics。これでホテル名・宿泊者・泊数はPDF本文から確認済み。",
       "slackPermalink": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796003197469429",
       "upSiderTransactionId": "b7e47fc0-d664-4109-8b43-5552b6bd731d",
       "eventDate": "SICE SI2026 大阪 2026-12-08〜2026-12-10（Iwasaki_BO本文。PDFの宿泊日は未読）",
@@ -5491,12 +5509,18 @@
       "slackMemoBasis": "人のメモあり：Iwasaki_BO「共通 その他 大阪SI宿泊費 池滝さん」",
       "slackEvidence": "あり",
       "slackState": "メモあり・証憑あり",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑あり／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-03T01:10:00+09:00",
       "anomaly": "UPSIDER未反映の可能性（人のメモのみ）",
-      "nextAction": "Drive保存：Slackに添付済みの【楽天トラベル】国内宿泊領収書.pdfをDrive 証憑/2026-11に保存。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）"
+      "nextAction": "対応不要。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）",
+      "driveFile": {
+        "name": "20261130_18180JPY_楽天トラベル_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1tby-q2hBljfFtmAFxh7xC0zbAjol7SGP/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": null
     },
     {
       "id": "tx-20261130-1738-jrc-14320",
@@ -5824,10 +5848,10 @@
     "lastSuccessfulAcquisitionMeaning": "Amazon ¥1,022（適格請求書 20261129_1022JPY_Amazon_適格請求書.pdf、請求書番号JP6CYREIMAJGKI、内容 エレコム USB3-AMB10BK ×1、https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）をDriveへ保存し、2026-12-01 09:39 JSTにYoshihiro Shibataがスレッドへ本文なしで添付した。UPSIDER「領収証を添付しました」は09:39 JSTに確認した。同じ実行でAmazon ¥8,442（適格請求書 20261129_8442JPY_Amazon_適格請求書.pdf、請求書番号JP6CZBTQSAJGKI、内容 Polymaker HT-PLA Black ×3、https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）を2026-12-01 09:38 JSTごろ本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JSTごろ確認した。「決済メモを追加しました！」はない。メモ登録はしていない。楽天トラベル ¥18,180の領収書はIwasaki_BOが2026-11-30 10:51 JSTにSlackへ添付済みで、Drive証憑URLはない。",
     "previousLastSuccessfulAcquisitionAt": "2026-11-28 09:12 JST"
   },
-  "dataAcquiredAt": "2026-12-03T00:45:00+09:00",
-  "dataAcquiredAtLabel": "ブラウザで#bo_upsiderの対象74スレッドを読み取り確認した時刻（2026-12-03 00:39〜00:45 JST、読み取りのみ）。Driveの照合は2026-12-03 00:48〜00:51 JST（仕事用Google、証憑/2026-11・_inbox・証憑台帳W列）。画面を更新した時刻やページを開いた時刻ではない。添付・メモ登録・Slack投稿はしていない。",
-  "previousDataAcquiredAt": "2026-12-03T00:15:00+09:00",
-  "earlierDataAcquiredAt": "2026-12-02T09:17:00+09:00",
+  "dataAcquiredAt": "2026-12-03T01:10:00+09:00",
+  "dataAcquiredAtLabel": "ブラウザで#bo_upsiderの対象74スレッドを読み取り確認した時刻は2026-12-03 00:39〜00:45 JST（読み取りのみ、この更新では再読していない）。Driveの移動・保存と証憑台帳W列の更新は2026-12-03 01:07〜01:10 JST（仕事用Google、証憑/2026-11）。画面を更新した時刻やページを開いた時刻ではない。メモ登録・Slack投稿はしていない。",
+  "previousDataAcquiredAt": "2026-12-03T00:45:00+09:00",
+  "earlierDataAcquiredAt": "2026-12-03T00:15:00+09:00",
   "slackReceiptAttachment": {
     "attempted": 3,
     "attached": 3,
@@ -6404,13 +6428,13 @@
       "tx-20261110-1051-github-47",
       "tx-20261111-1259-github-22"
     ],
-    "checkedAt": "2026-12-03 00:45 JST",
-    "routine": "ブラウザ確認（2026-12-03 00:39〜00:45 JST、対象74スレッド全件）＋Drive照合（00:48〜00:51 JST）",
-    "source": "ブラウザで#bo_upsiderの対象74スレッドを読み取り（2026-12-03 00:39〜00:45 JST）。添付・メモ登録・Slack投稿はしていない。",
+    "checkedAt": "2026-12-03 01:10 JST",
+    "routine": "ブラウザ確認は2026-12-03 00:39〜00:45 JSTの対象74スレッド読み取りを継続使用。Driveは2026-12-03 01:07〜01:10 JSTに_inboxの12件を証憑/2026-11へ移動し、楽天2件とSeeed 1件を保存。",
+    "source": "Slackは2026-12-03 00:39〜00:45 JSTのブラウザ読み取り（この更新では再読していない）。Driveは2026-12-03 01:07〜01:10 JSTに仕事用Googleで移動・保存。メモ登録・Slack投稿はしていない。",
     "newTransactions": 0,
     "ledgerRows": 83,
-    "registeredComplete": 27,
-    "needsAction": 47,
+    "registeredComplete": 30,
+    "needsAction": 44,
     "excluded": 9,
     "needsActionIds": [
       "tx-20261111-2343-amazon-2399",
@@ -6438,14 +6462,12 @@
       "tx-20261119-1514-misumi-8745",
       "tx-20261119-2351-jtbamarys-8000",
       "tx-20261120-0345-adam-33246",
-      "tx-20261120-1655-seeed-691525",
       "tx-20261122-1841-dhl-4500",
       "tx-20261123-0353-nejikuru-27379",
       "tx-20261124-1730-monotaro-27779",
       "tx-20261125-1732-amazon-6741",
       "tx-20261126-0238-nejikuru-3300",
       "tx-20261126-0753-amazon-6990",
-      "tx-20261127-1652-rakutentravel-88647",
       "tx-20261128-2137-adam-8156",
       "tx-20261128-2138-adam-8156",
       "tx-20261129-0003-adam-7347",
@@ -6458,7 +6480,6 @@
       "tx-20261129-2313-misumi-18491",
       "tx-20261130-0321-monotaro-5716",
       "tx-20261130-0332-monotaro-4396",
-      "tx-20261130-1046-rakutentravel-18180",
       "tx-20261130-1738-jrc-14320"
     ],
     "excludedOutOfScope": [
@@ -9430,7 +9451,7 @@
   "statusModel": {
     "version": "4x2-2026-12-03",
     "slackCheckedAt": "2026-12-03T00:45:00+09:00",
-    "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+    "driveCheckedAt": "2026-12-03T01:10:00+09:00",
     "slackStates": [
       "メモあり・証憑あり",
       "メモなし・証憑あり",
@@ -9445,12 +9466,12 @@
       {
         "slackState": "メモあり・証憑あり",
         "driveState": "証憑ゲット済",
-        "count": 27
+        "count": 30
       },
       {
         "slackState": "メモあり・証憑あり",
         "driveState": "証憑未ゲット",
-        "count": 3
+        "count": 0
       },
       {
         "slackState": "メモなし・証憑あり",
@@ -9490,14 +9511,14 @@
       "メモなし・証憑なし": 7
     },
     "driveCounts": {
-      "証憑ゲット済": 53,
-      "証憑未ゲット": 21
+      "証憑ゲット済": 56,
+      "証憑未ゲット": 18
     },
     "total": 74,
     "excluded": 9,
     "memoRule": "Slackのスレッドにメモが見えれば「メモあり」。UPSIDERの「決済メモを追加しました！」か、人が書いたメモ本文のどちらかがあればよい。人のメモだけの行には「UPSIDER未反映の可能性」と注記する。人のメモだけを「メモなし」とした旧ルールは廃止。",
     "evidenceRule": "Slackの「証憑あり」は、スレッドに領収書・請求書のPDF・画像が添付されていること。Driveの「証憑ゲット済」は、証憑/2026-11または_inboxに、その決済の領収書・請求書（適格請求書を含む）のPDFがあること。納品書・出荷明細書・注文確認書・購入画面の印刷は証憑に数えない。Amazon ¥2,399とAmazon ¥2,473はDriveが支払い明細書だけなので、注記を付けて「証憑ゲット済」とした。",
-    "source": "Slack：2026-12-03 00:39〜00:45 JSTにブラウザで#bo_upsiderの74スレッドを読み取りのみで確認。Drive：2026-12-03 00:48〜00:51 JSTに仕事用Googleで証憑/2026-11と_inboxのファイル一覧、証憑台帳のW列を照合（証憑/2026-12フォルダはない）。",
+    "source": "Slack：2026-12-03 00:39〜00:45 JSTにブラウザで#bo_upsiderの74スレッドを読み取りのみで確認（この更新では再読していない）。Drive：2026-12-03 01:07〜01:10 JSTに仕事用Googleで、_inboxにあった対象12件の証憑PDFを証憑/2026-11へ移動し、Slack添付済みだった楽天トラベル¥88,647・¥18,180とSeeed Studio¥691,525の3件を証憑/2026-11へ保存した。証憑台帳W列は3件を更新し、移動12件のファイルIDは変わっていない。",
     "todoIds": [
       "tx-20261128-2137-adam-8156",
       "tx-20261129-0029-adam-7400",
