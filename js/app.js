@@ -1,6 +1,14 @@
 import {
   COPY_SUCCESS_MS,
+  COMBINED_STATES,
+  DRIVE_STATES,
   FILTERS,
+  SLACK_STATES,
+  TODO_FILTER,
+  combinedState,
+  isInScope,
+  stateMatrix,
+  todoTransactions,
   actionSummary,
   attachmentResultView,
   countOf,
@@ -20,6 +28,7 @@ import { memoTone } from "./memo-presence.js";
 
 const LOCAL_ONLY_NOTE = "Slackの参照・メモ追加・証憑添付はブラウザのみ。API・MCP・Webhook等の連携機能は使用しません。";
 const OPS_MEMO_LEAD = "運用メモ";
+const TABLE_COLUMNS = 11;
 
 const state = {
   ledger: null,
@@ -65,13 +74,21 @@ function render() {
     renderPolicy(),
     renderInstruction(),
   );
-  app.append(header, renderAttachmentResult(ledger), renderActionCount(ledger), renderMetrics(), renderAggregation());
+  app.append(
+    header,
+    renderAttachmentResult(ledger),
+    renderActionCount(ledger),
+    renderMatrix(ledger),
+    renderTodo(ledger),
+    renderMetrics(),
+    renderAggregation(),
+  );
 
   const list = el("section", { "aria-labelledby": "tx-heading" });
   list.append(
     el("h2", { id: "tx-heading" }, "取引一覧"),
     renderFilters(),
-    renderTable(),
+    el("div", { class: "tx-scroll" }, renderTable()),
   );
   const empty = el("p", { class: "empty", "data-empty": "" }, "該当する取引はありません。");
   empty.hidden = filterTransactions(ledger.transactions, state.filter).length !== 0;
@@ -222,11 +239,137 @@ function renderAttachmentResult(ledger) {
 
 function renderActionCount(ledger) {
   const summary = actionSummary(ledger.transactions);
+  if (!summary.inScope) {
+    return el(
+      "p",
+      { class: "action-count", "data-action-count": "" },
+      `要処理 ${summary.action}件。登録完了${summary.done}件。除外${summary.excluded}件（返金${summary.refund}件、本人以外の課金${summary.notOwner}件）は含めません。`,
+    );
+  }
   return el(
     "p",
     { class: "action-count", "data-action-count": "" },
-    `要処理 ${summary.action}件。登録完了${summary.done}件。除外${summary.excluded}件（返金${summary.refund}件、本人以外の課金${summary.notOwner}件）は含めません。`,
+    `対象${summary.inScope}件のうち、Slackで要対応 ${summary.slackTodo}件（メモなし・証憑なし${summary.slack["メモなし・証憑なし"]}件、メモあり・証憑なし${summary.slack["メモあり・証憑なし"]}件、メモなし・証憑あり${summary.slack["メモなし・証憑あり"]}件）。Slackは済みでDrive保存だけ残り${summary.driveOnly}件。完了（メモあり・証憑あり／証憑ゲット済）${summary.done}件。Drive証憑未ゲットは計${summary.driveMissing}件。除外${summary.excluded}件（返金${summary.refund}件、本人以外の課金${summary.notOwner}件、確認決済¥0 ${summary.confirmZero}件）は含めません。`,
   );
+}
+
+// Slack 4区分 × Drive 2区分の件数表。セルを押すとその組み合わせで取引一覧を絞り込む。
+function renderMatrix(ledger) {
+  const model = ledger.statusModel;
+  const section = el("section", { class: "matrix-section", "aria-labelledby": "matrix-heading", "data-state-matrix": "" });
+  section.append(el("h2", { id: "matrix-heading" }, "Slack × Drive の状態（4×2）"));
+  if (model && typeof model.source === "string") section.append(el("p", { class: "matrix-note" }, model.source));
+  const table = el("table", { class: "matrix-table panel" });
+  const head = el("tr");
+  head.append(el("th", { scope: "col" }, "Slackのスレッド ＼ Driveの証憑"));
+  for (const drive of DRIVE_STATES) head.append(el("th", { scope: "col", class: "num" }, drive));
+  head.append(el("th", { scope: "col", class: "num" }, "計"));
+  table.append(el("caption", { class: "sr-only" }, "Slackの4区分とDriveの2区分の組み合わせ件数"), el("thead", {}, head));
+  const body = el("tbody");
+  const rows = stateMatrix(ledger.transactions);
+  const driveTotals = DRIVE_STATES.map(() => 0);
+  for (const row of rows) {
+    const tr = el("tr", { "data-matrix-row": row.slackState });
+    const th = el("th", { scope: "row" });
+    th.append(statusPill(row.slackState));
+    tr.append(th);
+    row.cells.forEach((cellData, index) => {
+      driveTotals[index] += cellData.count;
+      const label = combinedState(row.slackState, cellData.driveState);
+      const td = el("td", { class: "num", "data-matrix-cell": label });
+      td.append(el("button", {
+        type: "button",
+        class: `matrix-btn ${cellData.count ? statusTone(label) : "neutral"}`,
+        "data-filter": label,
+        "aria-pressed": state.filter === label ? "true" : "false",
+        "aria-label": `${label} ${cellData.count}件で絞り込む`,
+      }, String(cellData.count)));
+      tr.append(td);
+    });
+    tr.append(el("td", { class: "num" }, String(row.total)));
+    body.append(tr);
+  }
+  const foot = el("tr", { class: "matrix-total" });
+  foot.append(el("th", { scope: "row" }, "計"));
+  for (const total of driveTotals) foot.append(el("td", { class: "num" }, String(total)));
+  foot.append(el("td", { class: "num" }, String(driveTotals.reduce((a, b) => a + b, 0))));
+  body.append(foot);
+  table.append(body);
+  section.append(table);
+  if (model && typeof model.memoRule === "string") section.append(el("p", { class: "matrix-note" }, `メモの数え方：${model.memoRule}`));
+  if (model && typeof model.evidenceRule === "string") section.append(el("p", { class: "matrix-note" }, `証憑の数え方：${model.evidenceRule}`));
+  return section;
+}
+
+// Slackの「メモなし・証憑なし」「メモあり・証憑なし」を無くすためのやることリスト。
+function renderTodo(ledger) {
+  const section = el("section", { class: "todo-section", "aria-labelledby": "todo-heading", "data-todo": "" });
+  const todo = todoTransactions(ledger.transactions);
+  section.append(
+    el("h2", { id: "todo-heading" }, `やることリスト：Slackの証憑なしを無くす（${todo.length}件）`),
+    el("p", { class: "matrix-note" }, "メモなし・証憑なしを先に、次にメモあり・証憑なしを並べます。Driveにある証憑はそのままSlackに添付できます。メモ案は5項目で、コピーしてスレッドに貼れます。この画面からは送信しません。"),
+  );
+  for (const slack of ["メモなし・証憑なし", "メモあり・証憑なし"]) {
+    const rows = todo.filter((tx) => tx.slackState === slack);
+    const group = el("div", { class: "todo-group", "data-todo-group": slack });
+    const title = el("h3", {});
+    title.append(statusPill(slack), document.createTextNode(` ${rows.length}件`));
+    group.append(title);
+    for (const tx of rows) group.append(renderTodoItem(tx));
+    section.append(group);
+  }
+  const memoOnly = ledger.transactions.filter((tx) => isInScope(tx) && tx.slackState === "メモなし・証憑あり");
+  if (memoOnly.length) {
+    const fold = el("details", { class: "todo-fold", "data-todo-group": "メモなし・証憑あり" });
+    fold.append(el("summary", {}, `参考：メモを投稿すれば済む（メモなし・証憑あり）${memoOnly.length}件`));
+    for (const tx of memoOnly) fold.append(renderTodoItem(tx));
+    section.append(fold);
+  }
+  const driveOnly = ledger.transactions.filter((tx) => isInScope(tx) && tx.slackState === "メモあり・証憑あり" && tx.driveState === "証憑未ゲット");
+  if (driveOnly.length) {
+    const fold = el("details", { class: "todo-fold", "data-todo-group": "Drive保存のみ" });
+    fold.append(el("summary", {}, `参考：Slackは済み、Driveへの保存だけ残り ${driveOnly.length}件`));
+    for (const tx of driveOnly) fold.append(renderTodoItem(tx));
+    section.append(fold);
+  }
+  return section;
+}
+
+function renderTodoItem(tx) {
+  const article = el("article", { class: "todo-item", "data-todo-id": tx.id });
+  const no = tx.auditNo ? `#${tx.auditNo} ` : "";
+  article.append(el("h4", {}, `${no}${tx.datetime} ${tx.merchant} ${tx.amount}`));
+  const pills = el("p", { class: "todo-pills" });
+  pills.append(statusPill(tx.slackState), document.createTextNode(" "), statusPill(tx.driveState));
+  article.append(pills);
+  if (textOf(tx.anomaly)) article.append(el("p", { class: "todo-anomaly", "data-anomaly": "" }, `注意：${tx.anomaly}`));
+  const props = el("dl", { class: "props" });
+  props.append(el("dt", {}, "次の作業"), el("dd", { "data-next-action": "" }, textOf(tx.nextAction)));
+  props.append(el("dt", {}, "内容"), el("dd", {}, textOf(tx.content)));
+  props.append(el("dt", {}, "Slackメモ"), el("dd", {}, textOf(tx.slackMemoBasis)));
+  const driveDd = el("dd", {});
+  if (tx.driveFile && typeof tx.driveFile.url === "string") {
+    driveDd.append(el("a", { href: tx.driveFile.url, target: "_blank", rel: "noopener noreferrer" }, tx.driveFile.name));
+    if (textOf(tx.driveFile.folder)) driveDd.append(el("span", { class: "memo-note" }, `保存場所：${tx.driveFile.folder}`));
+  } else {
+    driveDd.textContent = "Driveに証憑ファイルなし";
+  }
+  if (textOf(tx.driveNote)) driveDd.append(el("span", { class: "memo-note" }, tx.driveNote));
+  props.append(el("dt", {}, "Drive証憑"), driveDd);
+  const slackDd = el("dd", {});
+  slackDd.append(slackLink(tx.slack));
+  props.append(el("dt", {}, "Slack"), slackDd);
+  article.append(props);
+  if (tx.slackMemo === "なし") {
+    const fold = el("details", { class: "memo-fold", open: "" });
+    fold.append(el("summary", {}, "メモ案（5項目）"), renderMemo(tx, "todo-memo"));
+    article.append(fold);
+  }
+  return article;
+}
+
+function textOf(value) {
+  return typeof value === "string" ? value : "";
 }
 
 function evidenceLink(url, label) {
@@ -253,6 +396,9 @@ function renderAggregation() {
   const body = el("tbody");
   const rows = [["すべて", state.ledger.transactions.length, sumOf(state.ledger.transactions)]];
   for (const status of FILTERS.slice(1)) {
+    rows.push([status, countOf(state.ledger.transactions, status), sumOf(state.ledger.transactions, status)]);
+  }
+  for (const status of COMBINED_STATES) {
     rows.push([status, countOf(state.ledger.transactions, status), sumOf(state.ledger.transactions, status)]);
   }
   for (const [label, count, amount] of rows) {
@@ -286,12 +432,14 @@ function renderTable() {
   const table = el("table", { class: "tx-table panel" });
   const head = el("tr");
   const columns = [
+    ["No.", "num"],
     ["日時", ""],
     ["利用先", ""],
     ["金額", "num"],
     ["内容", ""],
-    ["ステータス", ""],
+    ["ステータス（Slack／Drive）", ""],
     ["メモ", ""],
+    ["次の作業", ""],
     ["Slack", ""],
     ["Drive証憑", ""],
     ["備考", ""],
@@ -311,7 +459,7 @@ function renderTable() {
 // 各取引行の直下に、詳細カードと同じ5欄のメモ入力を畳んで置く。ステータスでは分けない。
 function renderMemoRow(tx) {
   const tr = el("tr", { class: "memo-row", "data-memo-row": tx.id });
-  const td = el("td", { colspan: "9" });
+  const td = el("td", { colspan: String(TABLE_COLUMNS) });
   const details = el("details", { class: "memo-fold" });
   details.append(el("summary", {}, "メモ作成"), renderMemo(tx, "row-memo"));
   td.append(details);
@@ -322,20 +470,50 @@ function renderMemoRow(tx) {
 function renderRow(tx) {
   const tr = el("tr", { "data-tx-id": tx.id });
   tr.append(
+    cell("No.", tx.auditNo ? String(tx.auditNo) : "", "num"),
     cell("日時", tx.datetime),
     cell("利用先", tx.merchant),
     cell("金額", tx.amount, "num"),
     cell("内容", tx.content),
-    cell("ステータス", null, "", statusPill(tx.status)),
+    cell("ステータス", null, "", renderStatusCell(tx)),
     renderMemoStatus(tx),
+    cell("次の作業", textOf(tx.nextAction), "next-action"),
     cell("Slack", null, "", slackLink(tx.slack)),
     renderDrive(tx),
-    cell("備考", shareRestrictionRemark(tx), "remark"),
+    cell("備考", remarkText(tx), "remark"),
   );
   return tr;
 }
 
+function renderStatusCell(tx) {
+  if (!isInScope(tx)) return statusPill(tx.status);
+  const wrap = el("div", { class: "state-pair", "data-combined-state": tx.status });
+  wrap.append(
+    el("span", { class: "state-axis" }, "Slack"),
+    statusPill(tx.slackState),
+    el("span", { class: "state-axis" }, "Drive"),
+    statusPill(tx.driveState),
+  );
+  return wrap;
+}
+
+function remarkText(tx) {
+  const parts = [];
+  if (textOf(tx.anomaly)) parts.push(`注意：${tx.anomaly}`);
+  if (textOf(tx.driveNote)) parts.push(tx.driveNote);
+  const share = shareRestrictionRemark(tx);
+  if (share) parts.push(share);
+  return parts.join(" / ");
+}
+
 function renderMemoStatus(tx) {
+  if (isInScope(tx)) {
+    const wrap = el("div", {});
+    const label = tx.slackMemo === "あり" ? "メモあり" : "メモなし";
+    wrap.append(el("span", { class: `status ${tx.slackMemo === "あり" ? "success" : "warning"}` }, label));
+    if (textOf(tx.slackMemoBasis)) wrap.append(el("span", { class: "memo-note" }, tx.slackMemoBasis));
+    return cell("メモ", null, "", wrap);
+  }
   const status = tx.memoStatus || "未確認";
   const notices = Array.isArray(tx.memoEvidence) ? tx.memoEvidence : [];
   const wrap = el("div", {});
@@ -424,6 +602,10 @@ function onClick(event) {
   if (filterButton) {
     state.filter = filterButton.dataset.filter;
     paintFilter();
+    if (filterButton.classList.contains("matrix-btn")) {
+      const heading = app.querySelector("#tx-heading");
+      if (heading && typeof heading.scrollIntoView === "function") heading.scrollIntoView({ block: "start" });
+    }
     return;
   }
   const resetButton = event.target.closest("[data-memo-reset]");
@@ -613,6 +795,13 @@ function persistMemos() {
 }
 
 function renderDrive(tx) {
+  if (tx.driveFile && typeof tx.driveFile.url === "string" && tx.driveFile.url.startsWith("https://")) {
+    const wrap = el("div", {});
+    wrap.append(el("a", { href: tx.driveFile.url, target: "_blank", rel: "noopener noreferrer" }, tx.driveFile.name));
+    if (textOf(tx.driveFile.folder)) wrap.append(el("span", { class: "memo-note" }, tx.driveFile.folder));
+    return cell("Drive証憑", null, "", wrap);
+  }
+  if (isInScope(tx) && tx.driveState === "証憑未ゲット") return cell("Drive証憑", "なし");
   if (typeof tx.drive === "string" && tx.drive.startsWith("https://")) {
     return cell("Drive証憑", null, "", el("a", {
       href: tx.drive,

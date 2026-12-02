@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-03T00:15:00+09:00",
+  "asOf": "2026-12-03T00:45:00+09:00",
   "title": "UPSIDERモニター",
-  "summary": "AIハンド決済用カードのUPSIDERチェック結果ダッシュボード。チェック実行のたびに更新します。",
-  "lead": "最新データ確認 2026-12-03 00:15 JST（ブラウザで#bo_upsider、12/02 09:00〜12/03 00:15の範囲、読み取りのみ）。09:00以降の新しいカード決済は6件（IVRY INC ¥5,489、HUGGINGFACE ¥6,579、AMAZON CO JP ¥3,564、GITHUB ¥4,633、TSUTAYA ¥2、TSUTAYA ¥2,524）で、どれも柴田 善広のAIハンド決済用ではないため対象外。対象内では新しい決済も、ステータスの変化もない。開いて確認したスレッドはRakuten ¥18,180（09:17以降の返信なし）。JRC ¥14,320はスレッドなし。Amazon ¥2,399、ミスミ ¥18,491、MonotaRO ¥5,716・¥4,396、Amazon ¥8,442・¥1,022ほかは今回開いていないため未確認。この回は添付もメモ登録もしていない。台帳83件。登録完了27件。証憑なし2件。メモなし28件。メモ・証憑なし17件。要処理50件（¥0確認決済3件を含む）。",
+  "summary": "AIハンド決済用カードのUPSIDERチェック結果ダッシュボード。Slackスレッドのメモ・証憑4区分と、Driveの証憑ゲット状況2区分の組み合わせで見ます。チェック実行のたびに更新します。",
+  "lead": "最新データ確認 2026-12-03 00:45 JST（ブラウザで#bo_upsiderの対象74スレッドを全件、読み取りのみ）。ステータスを「Slackのメモ・証憑4区分 × Driveの証憑ゲット済・未ゲット2区分」に切り替えた。Slack：メモあり・証憑あり30件、メモなし・証憑あり25件、メモあり・証憑なし12件、メモなし・証憑なし7件。Drive：証憑ゲット済53件、証憑未ゲット21件。人が書いたメモ（Seeed ¥691,525、楽天トラベル ¥88,647・¥18,180）もメモありに数える（UPSIDER未反映の可能性を注記）。台帳83件（対象74件、除外9件：返金2、本人以外の課金4、確認決済¥0 3）。",
   "callouts": [
     {
       "tone": "info",
@@ -11,7 +11,12 @@
     },
     {
       "tone": "info",
-      "lead": "今回のチェック（12/03 00:15）",
+      "lead": "今回のチェック（12/03 00:45）",
+      "body": "ブラウザで#bo_upsiderの対象74スレッドを2026-12-03 00:39〜00:45 JSTに全件読み直した（読み取りのみ）。シバタさんの指示で、ステータスを「Slack 4区分 × Drive 2区分」に変更。メモの数え方を改め、UPSIDERの「決済メモを追加しました！」か人が書いたメモ本文があればメモありとした（旧ルールの「人のメモはメモなし扱い」は廃止）。組み合わせ：メモあり・証憑あり／証憑ゲット済 27件、メモあり・証憑あり／証憑未ゲット 3件、メモなし・証憑あり／証憑ゲット済 25件、メモなし・証憑あり／証憑未ゲット 0件、メモあり・証憑なし／証憑ゲット済 1件、メモあり・証憑なし／証憑未ゲット 11件、メモなし・証憑なし／証憑ゲット済 0件、メモなし・証憑なし／証憑未ゲット 7件。前回までの表示との違い：Amazon ¥14,549・JLCPCB ¥25,017・ネジクル ¥5,782ほか、11/30朝にメモが入っていた行は「メモ・証憑なし」ではなく「メモあり・証憑なし」。Seeed ¥691,525・楽天トラベル ¥88,647・¥18,180は「メモなし」ではなく「メモあり・証憑あり」（Driveは未保存）。注意：ADAM ¥8,156（11/28 21:37）はUPSIDERがメモを拒否（「メモの閲覧・編集が可能なユーザーではありません」）、21:38の同額と重複の可能性（未確認）。ADAM ¥7,347のメモは金額が¥8,156・USD 50で不一致。Driveは2026-12-03 00:48〜00:51 JSTに証憑/2026-11と_inbox、証憑台帳W列を照合（証憑/2026-12フォルダはない）。Amazon ¥2,399はDriveに支払い明細書だけ（適格請求書ではない）で、注記付きで証憑ゲット済とした。添付・メモ登録・Slack投稿はしていない。"
+    },
+    {
+      "tone": "info",
+      "lead": "前回のチェック（12/03 00:15）",
       "body": "ブラウザで#bo_upsiderを2026-12-03 00:15 JSTに読了（確認範囲は12/02 09:00〜12/03 00:15 JST、読み取りのみ）。09:00以降の新しいカード決済は6件で、どれも柴田 善広のAIハンド決済用ではないため対象外（行は追加しない）：10:26 IVRY INC ¥5,489（SaaS決済用）、13:06 HUGGINGFACE ¥6,579（SaaS）、16:15 AMAZON CO JP ¥3,564（イベント事業決済用、メモと領収証は登録済み）、16:19 GITHUB ¥4,633（SaaS）、21:03 TSUTAYA ¥2・22:13 TSUTAYA ¥2,524（南里さん決済用）。吉野さんのAmazon ¥1,384・¥3,519・¥5,103は12/02 10:14〜10:15に領収証が添付された（対象外）。対象内では新しい決済も変化もない。開いたスレッドはRakuten ¥18,180（返信なし）。JRC ¥14,320はスレッドなし。Amazon ¥2,399、ミスミ ¥18,491、MonotaRO ¥5,716・¥4,396、Amazon ¥8,442・¥1,022ほかは今回開いていないため未確認。この回は添付もメモ登録もしていない。件数は前回と同じ（台帳83、登録完了27、証憑なし2、メモなし28、メモ・証憑なし17、要処理50）。"
     },
     {
@@ -267,7 +272,7 @@
       "amount": "¥2,473",
       "amountYen": 2473,
       "content": "（登録完了・品名は台帳参照）",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793475649.715259",
       "drive": "あり",
       "memoKey": null,
@@ -291,7 +296,24 @@
         }
       ],
       "ledgerId": "TX-20261101-AMZ-001",
-      "orderNumber": "249-7203088-9467041"
+      "orderNumber": "249-7203088-9467041",
+      "legacyStatus": "登録完了",
+      "auditNo": 48,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261101_2473JPY_Amazon_支払い明細書.pdf",
+        "url": "https://drive.google.com/file/d/1ociO8y8AxwsXoW-BLXKci9KIEwmZ77Zb/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "Driveは支払い明細書のみ（PDFに「この書類は適格請求書ではありません」と記載）。Slackは登録完了済み",
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261101-0442-amazon-1328",
@@ -300,7 +322,7 @@
       "amount": "¥1,328",
       "amountYen": 1328,
       "content": "（登録完了・品名は台帳参照）",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793475768.811729",
       "drive": "あり",
       "memoKey": null,
@@ -329,7 +351,23 @@
         }
       ],
       "ledgerId": "TX-20261101-AMZ-002",
-      "orderNumber": "249-5231641-1815860"
+      "orderNumber": "249-5231641-1815860",
+      "legacyStatus": "登録完了",
+      "auditNo": 49,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261101_1328JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1ljiqjS8o24ttkYYSICIBYNm7YXGbRWs4/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261102-1932-sunstellar-10355",
@@ -338,7 +376,7 @@
       "amount": "¥10,355",
       "amountYen": 10355,
       "content": "サンステラ納品",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793615525.178389",
       "drive": "あり",
       "memoKey": null,
@@ -362,7 +400,23 @@
         }
       ],
       "ledgerId": "TX-20261102-SST-001",
-      "orderNumber": "#16672"
+      "orderNumber": "#16672",
+      "legacyStatus": "登録完了",
+      "auditNo": 50,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261102_10355JPY_サンステラ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1_R7ltVexPCD2Wyg7UGKdpe49Hi0xnN3c/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261102-2011-monotaro-4771",
@@ -371,7 +425,7 @@
       "amount": "¥4,771",
       "amountYen": 4771,
       "content": "（登録完了・品名は台帳参照）",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793617919.187159",
       "drive": "あり",
       "memoKey": null,
@@ -395,7 +449,23 @@
         }
       ],
       "ledgerId": "TX-20261102-MNT-001",
-      "orderNumber": "134323400026"
+      "orderNumber": "134323400026",
+      "legacyStatus": "登録完了",
+      "auditNo": 51,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261104_4771JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1LlHJINCGoRsKbSJnl7N7vAsYo3mlsNUl/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261102-2018-monotaro-746",
@@ -404,7 +474,7 @@
       "amount": "¥746",
       "amountYen": 746,
       "content": "（登録完了・品名は台帳参照）",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793618336.171289",
       "drive": "あり",
       "memoKey": null,
@@ -438,7 +508,23 @@
         }
       ],
       "ledgerId": "TX-20261102-MNT-002",
-      "orderNumber": "134323400027"
+      "orderNumber": "134323400027",
+      "legacyStatus": "登録完了",
+      "auditNo": 52,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261104_746JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1QJu7vDeJPKvQorX0z1liS0bOVxgGJIXA/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261102-2053-earth-23960",
@@ -476,7 +562,9 @@
       "statusUpdatedAt": "2026-11-09 09:26:56 JST",
       "statusReason": "返金元のため要処理から除外。変更前は証憑なし。対になる返金投稿は残す。メモ根拠も残す。",
       "refundPairId": "tx-20261104-0923-danballace-23960",
-      "refundRole": "返金元"
+      "refundRole": "返金元",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261102-2054-earth-5570",
@@ -485,7 +573,7 @@
       "amount": "¥5,570",
       "amountYen": 5570,
       "content": "プロダクト販売用段ボール",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793620499.286739",
       "drive": "https://drive.google.com/file/d/1Mc2l_KfD-eHDzObdVr3xtEoLNJoJKQSG/view",
       "memoKey": null,
@@ -538,7 +626,23 @@
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-10 13:50:07 JST",
       "slackReceiptObservedAt": "2026-11-11 09:34 JST",
-      "evidenceCheck": "ファイル名は20261102_5570JPY_アースダンボール_領収書.pdf。発行事業者は株式会社アースダンボール。2026-11-11 09:34 JSTのブラウザ確認で、Yoshihiro Shibataが2026-11-10 13:49:59 JSTに手動添付し、UPSIDERが13:50:00 JSTに「領収証を提出しています」、13:50:07 JSTに「領収証を添付しました」と通知した。"
+      "evidenceCheck": "ファイル名は20261102_5570JPY_アースダンボール_領収書.pdf。発行事業者は株式会社アースダンボール。2026-11-11 09:34 JSTのブラウザ確認で、Yoshihiro Shibataが2026-11-10 13:49:59 JSTに手動添付し、UPSIDERが13:50:00 JSTに「領収証を提出しています」、13:50:07 JSTに「領収証を添付しました」と通知した。",
+      "legacyStatus": "登録完了",
+      "auditNo": 53,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261102_5570JPY_アースダンボール_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1Mc2l_KfD-eHDzObdVr3xtEoLNJoJKQSG/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261104-0923-danballace-23960",
@@ -562,7 +666,9 @@
       },
       "memoBasis": "返金投稿（メモ不要）。返金元 tx-20261102-2053-earth-23960 の登録メモM12（証憑台帳row52「用途：プロダクト販売用段ボール購入 / 内容：梱包用段ボール ５０セット（印刷付）」）の文言に合わせた。分類は段ボールの慣例M17「消耗品」",
       "refundPairId": "tx-20261102-2053-earth-23960",
-      "refundRole": "返金投稿"
+      "refundRole": "返金投稿",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261104-2114-misumi-16614",
@@ -571,7 +677,7 @@
       "amount": "¥16,614",
       "amountYen": 16614,
       "content": "YUBI Glove用ねじ・ブシュ類",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793794487.621929",
       "drive": "https://drive.google.com/file/d/1HfunjbtjE_pIRvdzKBPvUjmkMzO55b3-/view?usp=drivesdk",
       "memoKey": null,
@@ -624,7 +730,23 @@
       "slackReceiptPostedBy": "ユーザー",
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-09 15:29:08 JST",
-      "slackReceiptObservedAt": "2026-11-09 15:31 JST"
+      "slackReceiptObservedAt": "2026-11-09 15:31 JST",
+      "legacyStatus": "登録完了",
+      "auditNo": 54,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261104_16614JPY_ミスミ_領収書・ご注文明細書.pdf",
+        "url": "https://drive.google.com/file/d/1HfunjbtjE_pIRvdzKBPvUjmkMzO55b3-/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261105-1241-akizuki-2600",
@@ -633,7 +755,7 @@
       "amount": "¥2,600",
       "amountYen": 2600,
       "content": "Hub基板用ピンヘッダー",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793850104.514049",
       "drive": "https://drive.google.com/file/d/1gz3oExT325FAWtY0YprLunl6Eex9EUuw/view",
       "memoKey": null,
@@ -681,7 +803,23 @@
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-09 16:02:41 JST",
       "slackReceiptObservedAt": "2026-11-10 09:06:29 JST",
-      "evidenceCheck": "ファイル名は20261105_2600JPY_秋月電子_領収書.pdf。発行事業者は株式会社秋月電子通商、登録番号はT8010901000370。2026-11-10 09:06:29 JSTのブラウザ確認で、UPSIDERの「領収証を添付しました」を2026-11-09 16:02:41 JSTに確認した。"
+      "evidenceCheck": "ファイル名は20261105_2600JPY_秋月電子_領収書.pdf。発行事業者は株式会社秋月電子通商、登録番号はT8010901000370。2026-11-10 09:06:29 JSTのブラウザ確認で、UPSIDERの「領収証を添付しました」を2026-11-09 16:02:41 JSTに確認した。",
+      "legacyStatus": "登録完了",
+      "auditNo": 55,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_2600JPY_秋月電子_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1gz3oExT325FAWtY0YprLunl6Eex9EUuw/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261105-1253-monotaro-17553",
@@ -690,7 +828,7 @@
       "amount": "¥17,553",
       "amountYen": 17553,
       "content": "パーツケース4段×2・ゴム切はさみ・L型カッターなど工具7点",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793850815.359609",
       "drive": "https://drive.google.com/file/d/1jDKF67ouM3XLEfFoST-3FCfkjUEuEZle/view?usp=drivesdk",
       "memoKey": null,
@@ -738,7 +876,23 @@
       "slackReceiptPostedBy": "Yoshihiro Shibata",
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-09 15:28:09 JST",
-      "slackReceiptObservedAt": "2026-11-09 15:31 JST"
+      "slackReceiptObservedAt": "2026-11-09 15:31 JST",
+      "legacyStatus": "登録完了",
+      "auditNo": 56,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_17553JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1jDKF67ouM3XLEfFoST-3FCfkjUEuEZle/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261105-1357-nisshin-17600",
@@ -747,7 +901,7 @@
       "amount": "¥17,600",
       "amountYen": 17600,
       "content": "HyperVシート PX-10H 15 非耐油 W270×L270×H1.5mm ×5",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793854672.752819",
       "drive": "あり",
       "memoKey": null,
@@ -784,7 +938,23 @@
       "slackReceiptObservedAt": "2026-11-11 18:47 JST",
       "upSiderReceiptRegistrationStatus": "Slack添付確認済（UPSIDER「領収証を添付しました」、nisshin-4735.png、2026-11-05 18:50 JST）",
       "statusReason": "メモは登録済み（UPSIDER「決済メモを追加しました！」）。2026-11-11 18:47 JSTのブラウザ確認で、スレッドに「領収証を添付しました」と nisshin-4735.png（2026-11-05 18:50 JST）があった。証憑状態はSlack添付確認済。09:34時点の「誤添付で削除済み」は撤回する。Driveの新規URLは取っていない。",
-      "evidenceCheck": "2026-11-11 18:47 JSTのブラウザ確認で、UPSIDERの「領収証を添付しました」とファイル nisshin-4735.png（2026-11-05 18:50 JST）を確認した。証憑状態はSlack添付確認済。Driveの新規URLは取っていない。メモの完了通知は既にあるため登録完了。"
+      "evidenceCheck": "2026-11-11 18:47 JSTのブラウザ確認で、UPSIDERの「領収証を添付しました」とファイル nisshin-4735.png（2026-11-05 18:50 JST）を確認した。証憑状態はSlack添付確認済。Driveの新規URLは取っていない。メモの完了通知は既にあるため登録完了。",
+      "legacyStatus": "登録完了",
+      "auditNo": 57,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_17600JPY_日進ゴム_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1Or0PtGo_SEXE1tKRVTsKB4EKlQ_iavWb/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261105-1404-monotaro-4833",
@@ -793,7 +963,7 @@
       "amount": "¥4,833",
       "amountYen": 4833,
       "content": "チャック付き袋 M8G×2・M8I×1",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793855065.925729",
       "drive": "https://drive.google.com/file/d/15cZV1IiQHyZRbDHykorO0DEes7XByYFD/view?usp=drivesdk",
       "memoKey": null,
@@ -841,7 +1011,23 @@
       "slackReceiptPostedBy": "ユーザー",
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-09 15:28:41 JST",
-      "slackReceiptObservedAt": "2026-11-09 15:31 JST"
+      "slackReceiptObservedAt": "2026-11-09 15:31 JST",
+      "legacyStatus": "登録完了",
+      "auditNo": 58,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_4833JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/15cZV1IiQHyZRbDHykorO0DEes7XByYFD/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261105-1703-amazon-2659",
@@ -850,7 +1036,7 @@
       "amount": "¥2,659",
       "amountYen": 2659,
       "content": "NEEWER 六角ドライバー4本セット",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793865808.053419",
       "drive": "https://drive.google.com/file/d/13SNvXcyjMoMFibt_iK6RzcgX9Dwyq47A/view?usp=drivesdk",
       "memoKey": null,
@@ -874,7 +1060,23 @@
         }
       ],
       "ledgerId": "TX-20261105-AMZ-002",
-      "orderNumber": "249-3397227-9182204"
+      "orderNumber": "249-3397227-9182204",
+      "legacyStatus": "登録完了",
+      "auditNo": 59,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_2659JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/13SNvXcyjMoMFibt_iK6RzcgX9Dwyq47A/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261105-2124-amazon-14680",
@@ -883,7 +1085,7 @@
       "amount": "¥14,680",
       "amountYen": 14680,
       "content": "UGREEN USB Type-Cケーブル 1m ×20",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793881469.106739",
       "drive": "https://drive.google.com/file/d/1-lZG0HxIKsbPhlvU9ew3WJ5GoWKnjAhi/view?usp=drivesdk",
       "memoKey": null,
@@ -907,7 +1109,23 @@
         }
       ],
       "ledgerId": "TX-20261105-AMZ-001",
-      "orderNumber": "249-1387297-6888653"
+      "orderNumber": "249-1387297-6888653",
+      "legacyStatus": "登録完了",
+      "auditNo": 60,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_14680JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1-lZG0HxIKsbPhlvU9ew3WJ5GoWKnjAhi/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261105-2312-amazon-9300",
@@ -916,7 +1134,7 @@
       "amount": "¥9,300",
       "amountYen": 9300,
       "content": "KIOXIA microSDカード64GB ×6",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793887975.184129",
       "drive": "https://drive.google.com/file/d/1VFMPsL4QpbZ7FRdDBjp7rcVM-ftFQCF6/view?usp=drivesdk",
       "memoKey": null,
@@ -940,7 +1158,23 @@
         }
       ],
       "ledgerId": "TX-20261105-AMZ-004",
-      "orderNumber": "249-7172124-2351833"
+      "orderNumber": "249-7172124-2351833",
+      "legacyStatus": "登録完了",
+      "auditNo": 61,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_9300JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1VFMPsL4QpbZ7FRdDBjp7rcVM-ftFQCF6/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261105-2312-amazon-2117",
@@ -949,7 +1183,7 @@
       "amount": "¥2,117",
       "amountYen": 2117,
       "content": "UGREEN SDカードリーダー 収納型",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793887975.859849",
       "drive": "https://drive.google.com/file/d/16h4l3SGEsYCLrMz84jTQNJbTYVmOIXZi/view?usp=drivesdk",
       "memoKey": null,
@@ -973,7 +1207,23 @@
         }
       ],
       "ledgerId": "TX-20261105-AMZ-005",
-      "orderNumber": "249-3990301-8337417"
+      "orderNumber": "249-3990301-8337417",
+      "legacyStatus": "登録完了",
+      "auditNo": 62,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_2117JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/16h4l3SGEsYCLrMz84jTQNJbTYVmOIXZi/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261106-0113-amazon-255",
@@ -982,7 +1232,7 @@
       "amount": "¥255",
       "amountYen": 255,
       "content": "輪ゴム オーバンド#16 100g箱",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793895200.333029",
       "drive": "https://drive.google.com/file/d/1k3LODOYl00RGWjzcYuZeFs5shMS3vrya/view?usp=drivesdk",
       "memoKey": null,
@@ -1006,7 +1256,23 @@
         }
       ],
       "ledgerId": "TX-20261105-AMZ-003",
-      "orderNumber": "249-8230793-6297418"
+      "orderNumber": "249-8230793-6297418",
+      "legacyStatus": "登録完了",
+      "auditNo": 63,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261105_255JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1k3LODOYl00RGWjzcYuZeFs5shMS3vrya/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261106-1553-danballace-7160",
@@ -1015,7 +1281,7 @@
       "amount": "¥7,160",
       "amountYen": 7160,
       "content": "YUBI梱包用ダンボール80サイズ 50枚",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1793948039.836289",
       "drive": "https://drive.google.com/file/d/1kZw-pFbWVnaT3csoEGb0w5DfMkrW5RKO/view",
       "memoKey": "7160",
@@ -1075,7 +1341,23 @@
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-10 13:49:52 JST",
       "slackReceiptObservedAt": "2026-11-11 09:34 JST",
-      "evidenceCheck": "ファイル名は20261106_7160JPY_アースダンボール_領収書.pdf。2026-11-11 09:34 JSTのブラウザ確認で、Shibataが2026-11-10 13:49:44 JSTに手動添付し、UPSIDERが13:49:45 JSTに「領収証を提出しています」、13:49:52 JSTに「領収証を添付しました」と通知した。"
+      "evidenceCheck": "ファイル名は20261106_7160JPY_アースダンボール_領収書.pdf。2026-11-11 09:34 JSTのブラウザ確認で、Shibataが2026-11-10 13:49:44 JSTに手動添付し、UPSIDERが13:49:45 JSTに「領収証を提出しています」、13:49:52 JSTに「領収証を添付しました」と通知した。",
+      "legacyStatus": "登録完了",
+      "auditNo": 64,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261106_7160JPY_アースダンボール_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1kZw-pFbWVnaT3csoEGb0w5DfMkrW5RKO/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261109-1754-github-392",
@@ -1110,7 +1392,9 @@
       "priorContent": "通常購買候補（USD 2.42、用途は要確認）",
       "priorStatus": "メモ・証憑なし",
       "statusUpdatedAt": "2026-11-10 13:40 JST",
-      "statusReason": "本人以外の課金のため要処理から除外。シバタさん回答 2026-11-10。変更前はメモ・証憑なし。返金除外とは別の理由。行は削除しない。"
+      "statusReason": "本人以外の課金のため要処理から除外。シバタさん回答 2026-11-10。変更前はメモ・証憑なし。返金除外とは別の理由。行は削除しない。",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261109-1755-github-783",
@@ -1145,7 +1429,9 @@
       "priorContent": "通常購買候補（USD 4.83、用途は要確認）",
       "priorStatus": "メモ・証憑なし",
       "statusUpdatedAt": "2026-11-10 13:40 JST",
-      "statusReason": "本人以外の課金のため要処理から除外。シバタさん回答 2026-11-10。変更前はメモ・証憑なし。返金除外とは別の理由。行は削除しない。"
+      "statusReason": "本人以外の課金のため要処理から除外。シバタさん回答 2026-11-10。変更前はメモ・証憑なし。返金除外とは別の理由。行は削除しない。",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261110-1051-github-47",
@@ -1176,7 +1462,9 @@
       "statusUpdatedAt": "2026-11-10 13:41 JST",
       "ownerAnswerAt": "2026-11-10 13:41 JST",
       "statusReason": "本人以外の課金のため要処理から除外。シバタさんが2026-11-10 13:41 JSTに本人の課金ではないと回答。メモの完了通知も証憑の通知もない。返金除外とは別の理由。行は削除しない。",
-      "ledgerId": "TX-20261110-GHB-003"
+      "ledgerId": "TX-20261110-GHB-003",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261111-1259-github-22",
@@ -1209,7 +1497,9 @@
       "priorContent": "本人の課金か確認中（USD 0.14、過去のGitHub 3件は本人以外の課金）",
       "priorStatus": "メモ・証憑なし",
       "statusUpdatedAt": "2026-11-11 18:47 JST",
-      "statusReason": "本人以外の課金のため要処理から除外。シバタさん回答 2026-11-11。変更前はメモ・証憑なし。返金除外とは別の理由。行は削除しない。"
+      "statusReason": "本人以外の課金のため要処理から除外。シバタさん回答 2026-11-11。変更前はメモ・証憑なし。返金除外とは別の理由。行は削除しない。",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261111-1404-monotaro-30017",
@@ -1219,7 +1509,7 @@
       "amount": "¥30,017",
       "amountYen": 30017,
       "content": "折りたたみコンテナ FCLD50-GR/C ×5、50L用台車 ×1",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794373453.560069",
       "drive": "https://drive.google.com/file/d/1xaRjk-UuOI_SWzBO9e6bHz3VMu5BGL61/view?usp=drivesdk",
       "memoKey": null,
@@ -1297,7 +1587,23 @@
       "slackReceiptPostedBy": "柴田 善広",
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-13 21:35 JST",
-      "slackReceiptObservedAt": "2026-11-14 09:20 JST"
+      "slackReceiptObservedAt": "2026-11-14 09:20 JST",
+      "legacyStatus": "登録完了",
+      "auditNo": 65,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261111_30017JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1xaRjk-UuOI_SWzBO9e6bHz3VMu5BGL61/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261111-1546-monotaro-4065",
@@ -1307,7 +1613,7 @@
       "amount": "¥4,065",
       "amountYen": 4065,
       "content": "セメダイン スーパーXゴールド AX-014 20mL ×5",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794379576.006419",
       "drive": "https://drive.google.com/file/d/1btXLz-yTieyIoK0IAz8qsz4cW1O_TeFf/view?usp=drivesdk",
       "memoKey": null,
@@ -1378,7 +1684,23 @@
       "slackReceiptPostedBy": "柴田 善広",
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-13 21:36 JST",
-      "slackReceiptObservedAt": "2026-11-14 09:20 JST"
+      "slackReceiptObservedAt": "2026-11-14 09:20 JST",
+      "legacyStatus": "登録完了",
+      "auditNo": 66,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261111_4065JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1btXLz-yTieyIoK0IAz8qsz4cW1O_TeFf/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261111-1553-amazon-0",
@@ -1415,7 +1737,9 @@
       "priorStatusReason": "要確認（¥0の確認決済とみられる。本決済待ち）。メモの完了通知も証憑もない。本決済¥2,399はSlackに出ていない。",
       "priorContent": "¥0の確認決済とみられる（注文250-6606641-6831015、TINMORRY コールドプレート ×1、本決済¥2,399はSlack未着、納品予定11/12）",
       "statusUpdatedAt": "2026-11-13 09:21 JST",
-      "pairedTransactionId": "tx-20261111-2343-amazon-2399"
+      "pairedTransactionId": "tx-20261111-2343-amazon-2399",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261111-1940-misumi-44189",
@@ -1425,7 +1749,7 @@
       "amount": "¥44,189",
       "amountYen": 44189,
       "content": "イグリデュール G GFM-2023-07 ×121",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794393605.849899",
       "drive": "https://drive.google.com/file/d/1OzxJkEKS6GvpfE2CgopfOEWX5CJRtKhg/view?usp=drivesdk",
       "memoKey": null,
@@ -1501,7 +1825,23 @@
         "seg2": "プロダクト販売",
         "category": "製造用資材",
         "content": "樹脂製軸受、イグリデュール G GFM-2023-07 ×121"
-      }
+      },
+      "legacyStatus": "登録完了",
+      "auditNo": 67,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261111_44189JPY_ミスミ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1OzxJkEKS6GvpfE2CgopfOEWX5CJRtKhg/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261111-2343-amazon-2399",
@@ -1511,7 +1851,7 @@
       "amount": "¥2,399",
       "amountYen": 2399,
       "content": "TINMORRY 257×257mm コールドプレート ×1（発注番号 YUBI製造SDS）",
-      "status": "証憑なし",
+      "status": "メモあり・証憑なし／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794408224.262909",
       "drive": "なし",
       "memoKey": null,
@@ -1559,7 +1899,24 @@
           "ts": null,
           "note": "再保存。最初の保存は2026-11-15 23:05:40 JST。"
         }
-      ]
+      ],
+      "legacyStatus": "証憑なし",
+      "auditNo": 1,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261112_2399JPY_Amazon_支払い明細書.pdf",
+        "url": "https://drive.google.com/file/d/1HcZ-haZhwf4GUE3V4txhGjiRiFTxAZT_/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "支払い明細書のみ・適格請求書待ち（PDFに「この書類は適格請求書ではありません」と記載）",
+      "combinedState": "メモあり・証憑なし／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "Slackに添付：20261112_2399JPY_Amazon_支払い明細書.pdf（支払い明細書。適格請求書ではない。#48 ¥2,473も同じ支払い明細書だけで登録完了済み）。適格請求書は出品者への依頼をAmazonカスタマーサービスの営業時間に再試行予定"
     },
     {
       "id": "tx-20261113-0053-monotaro-18678",
@@ -1569,7 +1926,7 @@
       "amount": "¥18,678",
       "amountYen": 18678,
       "content": "Seeed XIAO ESP32C6 ×10",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794498836.125669",
       "drive": "https://drive.google.com/file/d/1Y5WO-yG7fNzyngrM28mWlfXYHqmvM_6k/view",
       "memoKey": null,
@@ -1632,7 +1989,23 @@
       "slackReceiptNoticeAt": "2026-11-20 09:12 JST",
       "slackReceiptObservedAt": "2026-11-20 09:20 JST",
       "slackReceiptThreadTs": "1794498836.125669",
-      "evidenceCheck": "領収証。領収日2026-11-18。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥18,678、消費税¥1,698。2026-11-20 09:10ごろにDriveの証憑（https://drive.google.com/file/d/1Y5WO-yG7fNzyngrM28mWlfXYHqmvM_6k/view）をスレッドへ本文なしで添付し、UPSIDERが2026-11-20 09:12 JSTに「領収証を添付しました」と通知した。メモは2026-11-15 23:18:16 JSTの「決済メモを追加しました！」で既にあるため登録完了。配送は納入済（全数、11/18出荷・11/19納品書受領）。"
+      "evidenceCheck": "領収証。領収日2026-11-18。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥18,678、消費税¥1,698。2026-11-20 09:10ごろにDriveの証憑（https://drive.google.com/file/d/1Y5WO-yG7fNzyngrM28mWlfXYHqmvM_6k/view）をスレッドへ本文なしで添付し、UPSIDERが2026-11-20 09:12 JSTに「領収証を添付しました」と通知した。メモは2026-11-15 23:18:16 JSTの「決済メモを追加しました！」で既にあるため登録完了。配送は納入済（全数、11/18出荷・11/19納品書受領）。",
+      "legacyStatus": "登録完了",
+      "auditNo": 68,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261118_18678JPY_モノタロウ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1Y5WO-yG7fNzyngrM28mWlfXYHqmvM_6k/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261113-1023-monotaro-1318",
@@ -1642,7 +2015,7 @@
       "amount": "¥1,318",
       "amountYen": 1318,
       "content": "TRUSCO NS-10N R ×1",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794533037.399359",
       "drive": "https://drive.google.com/file/d/14HAJ9q8lo9D0P9_q4Jyd_bPb0UkRHe_b/view",
       "memoKey": null,
@@ -1695,7 +2068,23 @@
       "slackReceiptNoticeAt": "2026-11-24 09:11 JST",
       "slackReceiptObservedAt": "2026-11-24 09:15 JST",
       "slackReceiptThreadTs": "1794533037.399359",
-      "evidenceCheck": "領収書。発行事業者 株式会社ＭｏｎｏｔａＲＯ、登録番号 T6140001054380。税込¥1,318。2026-11-24 09:11 JSTにDrive証憑（https://drive.google.com/file/d/14HAJ9q8lo9D0P9_q4Jyd_bPb0UkRHe_b/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:11 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収書。発行事業者 株式会社ＭｏｎｏｔａＲＯ、登録番号 T6140001054380。税込¥1,318。2026-11-24 09:11 JSTにDrive証憑（https://drive.google.com/file/d/14HAJ9q8lo9D0P9_q4Jyd_bPb0UkRHe_b/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:11 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 2,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261113_1318JPY_モノタロウ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/14HAJ9q8lo9D0P9_q4Jyd_bPb0UkRHe_b/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261113-2255-wilco-20900",
@@ -1705,7 +2094,7 @@
       "amount": "¥20,900",
       "amountYen": 20900,
       "content": "HUD-42601 ウルトラサート4 M2.6×1000",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794578109.819919",
       "drive": "https://drive.google.com/file/d/1AX1d-wS1rW_yAqKl5EBhtAi43EbZ3d3F/view",
       "memoKey": null,
@@ -1745,7 +2134,23 @@
       "accountingPdfAcquiredAt": "2026-11-17 15:21 JST",
       "slackAttachmentStatus": "添付済（2026-11-18 09:11 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 09:11 JST確認）",
-      "evidenceCheck": "請求書（適格・領収済み、納品書同梱） 伝票No.00716292。発行事業者 株式会社ウィルコ、登録番号 T5020001036961。税込¥20,900、消費税¥1,900。宛名 株式会社AlgomaticDynamics 御中。2026-11-17 15:21 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1AX1d-wS1rW_yAqKl5EBhtAi43EbZ3d3F/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261113_20900JPY_ウィルコ_適格請求書.pdfを2026-11-18 09:11 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "請求書（適格・領収済み、納品書同梱） 伝票No.00716292。発行事業者 株式会社ウィルコ、登録番号 T5020001036961。税込¥20,900、消費税¥1,900。宛名 株式会社AlgomaticDynamics 御中。2026-11-17 15:21 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1AX1d-wS1rW_yAqKl5EBhtAi43EbZ3d3F/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261113_20900JPY_ウィルコ_適格請求書.pdfを2026-11-18 09:11 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 3,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261113_20900JPY_ウィルコ_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1AX1d-wS1rW_yAqKl5EBhtAi43EbZ3d3F/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261114-0123-monotaro-439",
@@ -1755,7 +2160,7 @@
       "amount": "¥439",
       "amountYen": 439,
       "content": "くず入れ GX-003B-N ×1",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794587013.186459",
       "drive": "https://drive.google.com/file/d/1je93WSk4MCfw2TZccC-IAMdVyxosiUsd/view",
       "memoKey": null,
@@ -1795,7 +2200,23 @@
       "accountingPdfAcquiredAt": "2026-11-16 16:36 JST",
       "slackAttachmentStatus": "添付済（2026-11-17 09:12:46 JST、本文なし、ブラウザ）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-17 09:12 JST確認）",
-      "evidenceCheck": "領収証 No.B8561262。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥439、消費税¥40。注文書番号134323400034。2026-11-16 16:33〜16:36 JSTにDriveへ保存した（https://drive.google.com/file/d/1je93WSk4MCfw2TZccC-IAMdVyxosiUsd/view）。Slackへは添付していない。シバタさんが手動で添付する。共有拒否ではない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。 2026-11-17 AM9チェックで2026-11-17 09:12:46 JSTにSlackへ本文なしで添付し、UPSIDER「領収証を添付しました」を09:12 JSTに確認した。"
+      "evidenceCheck": "領収証 No.B8561262。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥439、消費税¥40。注文書番号134323400034。2026-11-16 16:33〜16:36 JSTにDriveへ保存した（https://drive.google.com/file/d/1je93WSk4MCfw2TZccC-IAMdVyxosiUsd/view）。Slackへは添付していない。シバタさんが手動で添付する。共有拒否ではない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。 2026-11-17 AM9チェックで2026-11-17 09:12:46 JSTにSlackへ本文なしで添付し、UPSIDER「領収証を添付しました」を09:12 JSTに確認した。",
+      "legacyStatus": "メモなし",
+      "auditNo": 4,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261114_439JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1je93WSk4MCfw2TZccC-IAMdVyxosiUsd/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261114-0209-monotaro-3953",
@@ -1805,7 +2226,7 @@
       "amount": "¥3,953",
       "amountYen": 3953,
       "content": "NS-10N Y ×3",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794589796.697149",
       "drive": "https://drive.google.com/file/d/1DnCLbqWi9lVGlKzNFRbYDfpVUIaiKxKI/view",
       "memoKey": null,
@@ -1845,7 +2266,23 @@
       "accountingPdfAcquiredAt": "2026-11-16 16:36 JST",
       "slackAttachmentStatus": "添付済（2026-11-17 09:14:51 JST、本文なし、ブラウザ）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-17 09:14 JST確認）",
-      "evidenceCheck": "領収証 No.B8561267。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥3,953、消費税¥359。注文書番号134323400035。2026-11-16 16:33〜16:36 JSTにDriveへ保存した（https://drive.google.com/file/d/1DnCLbqWi9lVGlKzNFRbYDfpVUIaiKxKI/view）。Slackへは添付していない。シバタさんが手動で添付する。共有拒否ではない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。 2026-11-17 AM9チェックで2026-11-17 09:14:51 JSTにSlackへ本文なしで添付し、UPSIDER「領収証を添付しました」を09:14 JSTに確認した。"
+      "evidenceCheck": "領収証 No.B8561267。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥3,953、消費税¥359。注文書番号134323400035。2026-11-16 16:33〜16:36 JSTにDriveへ保存した（https://drive.google.com/file/d/1DnCLbqWi9lVGlKzNFRbYDfpVUIaiKxKI/view）。Slackへは添付していない。シバタさんが手動で添付する。共有拒否ではない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。 2026-11-17 AM9チェックで2026-11-17 09:14:51 JSTにSlackへ本文なしで添付し、UPSIDER「領収証を添付しました」を09:14 JSTに確認した。",
+      "legacyStatus": "メモなし",
+      "auditNo": 5,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261114_3953JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1DnCLbqWi9lVGlKzNFRbYDfpVUIaiKxKI/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261114-0426-misumi-3267",
@@ -1855,7 +2292,7 @@
       "amount": "¥3,267",
       "amountYen": 3267,
       "content": "HFSC5-2020-500 ×1、HFSB6-3060-1000-RTP ×1",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794597997.191909",
       "drive": "https://drive.google.com/file/d/14_TTkidrivNihVuK-XlJ3AYKZ2SdGRDw/view",
       "memoKey": null,
@@ -1899,7 +2336,23 @@
       "accountingPdfAcquiredAt": "2026-11-18 13:36 JST",
       "slackAttachmentStatus": "添付済（2026-11-18 13:36 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 13:36 JST確認）",
-      "evidenceCheck": "領収書・ご注文明細書 AB25764G15。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥3,267、消費税¥297。2026-11-18 13:36 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/14_TTkidrivNihVuK-XlJ3AYKZ2SdGRDw/view）。2026-11-18 13:40チェックで20261114_3267JPY_ミスミ_領収書・ご注文明細書.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収書・ご注文明細書 AB25764G15。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥3,267、消費税¥297。2026-11-18 13:36 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/14_TTkidrivNihVuK-XlJ3AYKZ2SdGRDw/view）。2026-11-18 13:40チェックで20261114_3267JPY_ミスミ_領収書・ご注文明細書.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 6,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261114_3267JPY_ミスミ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/14_TTkidrivNihVuK-XlJ3AYKZ2SdGRDw/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261115-2123-amazon-3080",
@@ -1909,7 +2362,7 @@
       "amount": "¥3,080",
       "amountYen": 3080,
       "content": "『口紅から機関車まで』 ×1（発注番号 図書新聞）",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794745427.252579",
       "drive": "https://drive.google.com/file/d/1_y8OnSSrgtIAAq0Sw4Hje595saTPjSis/view",
       "memoKey": null,
@@ -1951,7 +2404,23 @@
       "accountingPdfAcquiredAt": "2026-11-16 16:36 JST",
       "slackAttachmentStatus": "添付済（2026-11-17 09:15:11 JST、本文なし、ブラウザ）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-17 09:15 JST確認）",
-      "evidenceCheck": "適格請求書 JP6CGS6P9AJGKI。発行事業者はアマゾンジャパン合同会社、登録番号 T3040001028447。税込¥3,080、消費税¥280。注文249-5958752-6596606。2026-11-16 16:33〜16:36 JSTにDriveへ保存した（https://drive.google.com/file/d/1_y8OnSSrgtIAAq0Sw4Hje595saTPjSis/view）。Slackへは添付していない。シバタさんが手動で添付する。共有拒否ではない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。 2026-11-17 AM9チェックで2026-11-17 09:15:11 JSTにSlackへ本文なしで添付し、UPSIDER「領収証を添付しました」を09:15 JSTに確認した。"
+      "evidenceCheck": "適格請求書 JP6CGS6P9AJGKI。発行事業者はアマゾンジャパン合同会社、登録番号 T3040001028447。税込¥3,080、消費税¥280。注文249-5958752-6596606。2026-11-16 16:33〜16:36 JSTにDriveへ保存した（https://drive.google.com/file/d/1_y8OnSSrgtIAAq0Sw4Hje595saTPjSis/view）。Slackへは添付していない。シバタさんが手動で添付する。共有拒否ではない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。 2026-11-17 AM9チェックで2026-11-17 09:15:11 JSTにSlackへ本文なしで添付し、UPSIDER「領収証を添付しました」を09:15 JSTに確認した。",
+      "legacyStatus": "メモなし",
+      "auditNo": 7,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261115_3080JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1_y8OnSSrgtIAAq0Sw4Hje595saTPjSis/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261115-2134-amazon-14549",
@@ -1961,7 +2430,7 @@
       "amount": "¥14,549",
       "amountYen": 14549,
       "content": "KoiFlow ファイルラック4段 ×1（発注番号 オフィス什器）",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794746054.930309",
       "drive": "なし",
       "memoKey": null,
@@ -1989,7 +2458,18 @@
         "KoiFlow ファイルラック4段 ×1"
       ],
       "deliveryStatus": "納入待ち（着予定11/26〜12/8）",
-      "statusReason": "要処理（メモ未登録・証憑未取得、納入待ち）。返信はない。決済ステータスはOK。決済メモも領収証もない。用途は未確認。着予定は11/26〜12/8。"
+      "statusReason": "要処理（メモ未登録・証憑未取得、納入待ち）。返信はない。決済ステータスはOK。決済メモも領収証もない。用途は未確認。着予定は11/26〜12/8。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 8,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：納入待ち（着予定11/26〜12/8）。納入を確認したら、Amazon Businessの注文249-7546580-9987019の適格請求書を取得し、Drive 証憑/2026-11に保存してSlackに添付"
     },
     {
       "id": "tx-20261115-2140-google-0",
@@ -2020,7 +2500,9 @@
       "upSiderTransactionId": "7be90fc7-c734-4d31-8dc5-0f70b0feb481",
       "deliveryConfirmed": false,
       "statusUpdatedAt": "2026-11-15 22:45 JST",
-      "statusReason": "確認決済（¥0）。Amazon ¥0と同じ確認決済の区分。メモを追加するボタンはなく、決済メモも領収証もない。台帳の取引はない。返信はない。決済ステータスはOK。行は削除しない。"
+      "statusReason": "確認決済（¥0）。Amazon ¥0と同じ確認決済の区分。メモを追加するボタンはなく、決済メモも領収証もない。台帳の取引はない。返信はない。決済ステータスはOK。行は削除しない。",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261115-2140-eventpay-9000",
@@ -2030,7 +2512,7 @@
       "amount": "¥9,000",
       "amountYen": 9000,
       "content": "日本ロボット学会「第169回ロボット工学セミナー（11/24・オンライン）」参加費",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794746424.974559",
       "drive": "https://drive.google.com/file/d/1yBHveOx1AUhyLtxk_hLA2whZerfA72S1/view",
       "memoKey": null,
@@ -2092,7 +2574,23 @@
       "slackReceiptNotice": "領収証を添付しました",
       "slackReceiptNoticeAt": "2026-11-16 09:16:16 JST",
       "slackReceiptObservedAt": "2026-11-16 09:16 JST",
-      "slackReceiptThreadTs": "1794746424.974559"
+      "slackReceiptThreadTs": "1794746424.974559",
+      "legacyStatus": "登録完了",
+      "auditNo": 69,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261115_9000JPY_日本ロボット学会_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1yBHveOx1AUhyLtxk_hLA2whZerfA72S1/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261115-2152-switchscience-3560",
@@ -2102,7 +2600,7 @@
       "amount": "¥3,560",
       "amountYen": 3560,
       "content": "AS5601 磁気式エンコーダ Breakout Board ×2",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794747144.256949",
       "drive": "https://drive.google.com/file/d/1jPikRC23S8CWCtqeS-LqUca-QrrUXMrK/view",
       "memoKey": null,
@@ -2148,7 +2646,23 @@
       "slackReceiptPoster": "UPSIDER",
       "slackReceiptObservedAt": "2026-11-26 09:25 JST",
       "slackReceiptThreadTs": "1794747144.256949",
-      "evidenceCheck": "納品書兼適格請求書。発行事業者 株式会社スイッチサイエンス、登録番号 T6010001130095。税込¥3,560。2026-11-26 09:16:36 JSTにDrive証憑（https://drive.google.com/file/d/1jPikRC23S8CWCtqeS-LqUca-QrrUXMrK/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-26 09:16:45 JSTに確認した（投稿者UPSIDER、ts 1795652205.005089、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795652205005089）。登録完了にはしていない。メモの完了通知はなく、未登録のまま。納入済（11/24同梱納品書受領）。"
+      "evidenceCheck": "納品書兼適格請求書。発行事業者 株式会社スイッチサイエンス、登録番号 T6010001130095。税込¥3,560。2026-11-26 09:16:36 JSTにDrive証憑（https://drive.google.com/file/d/1jPikRC23S8CWCtqeS-LqUca-QrrUXMrK/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-26 09:16:45 JSTに確認した（投稿者UPSIDER、ts 1795652205.005089、https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795652205005089）。登録完了にはしていない。メモの完了通知はなく、未登録のまま。納入済（11/24同梱納品書受領）。",
+      "legacyStatus": "メモなし",
+      "auditNo": 9,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261115_3560JPY_スイッチサイエンス_納品書兼適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1jPikRC23S8CWCtqeS-LqUca-QrrUXMrK/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261115-2230-monotaro-17151",
@@ -2158,7 +2672,7 @@
       "amount": "¥17,151",
       "amountYen": 17151,
       "content": "LOBSTER シャコ万力 B125V ×4",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794749424.750489",
       "drive": "https://drive.google.com/file/d/1XIVDIGU0zWNbBGqs963Pk0w6p1kx25KU/view",
       "memoKey": null,
@@ -2204,7 +2718,23 @@
       "slackReceiptNoticeAt": "2026-11-24 09:11 JST",
       "slackReceiptObservedAt": "2026-11-24 09:15 JST",
       "slackReceiptThreadTs": "1794749424.750489",
-      "evidenceCheck": "領収書。発行事業者 株式会社ＭｏｎｏｔａＲＯ、登録番号 T6140001054380。税込¥17,151。2026-11-24 09:11 JSTにDrive証憑（https://drive.google.com/file/d/1XIVDIGU0zWNbBGqs963Pk0w6p1kx25KU/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:11 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収書。発行事業者 株式会社ＭｏｎｏｔａＲＯ、登録番号 T6140001054380。税込¥17,151。2026-11-24 09:11 JSTにDrive証憑（https://drive.google.com/file/d/1XIVDIGU0zWNbBGqs963Pk0w6p1kx25KU/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:11 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 10,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261116_17151JPY_モノタロウ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1XIVDIGU0zWNbBGqs963Pk0w6p1kx25KU/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261115-2231-monotaro-2198",
@@ -2214,7 +2744,7 @@
       "amount": "¥2,198",
       "amountYen": 2198,
       "content": "タニタ でか見えタイマー TD429GY ×2",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794749518.102389",
       "drive": "https://drive.google.com/file/d/1tRzMB7AQJ8hZ6rHMGxcyz74dtmdrUI51/view",
       "memoKey": null,
@@ -2255,7 +2785,23 @@
       "accountingPdfAcquiredAt": "2026-11-17 16:12 JST",
       "slackAttachmentStatus": "添付済（2026-11-18 09:12 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 09:12 JST確認）",
-      "evidenceCheck": "領収証 B8571216。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥2,198、消費税¥200。宛名 株式会社Algomatic Dynamics。2026-11-17 16:12 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1tRzMB7AQJ8hZ6rHMGxcyz74dtmdrUI51/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261115_2198JPY_モノタロウ_領収証.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収証 B8571216。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥2,198、消費税¥200。宛名 株式会社Algomatic Dynamics。2026-11-17 16:12 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1tRzMB7AQJ8hZ6rHMGxcyz74dtmdrUI51/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261115_2198JPY_モノタロウ_領収証.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 11,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261115_2198JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1tRzMB7AQJ8hZ6rHMGxcyz74dtmdrUI51/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261116-0006-monotaro-1868",
@@ -2265,7 +2811,7 @@
       "amount": "¥1,868",
       "amountYen": 1868,
       "content": "3M 両面粘着テープ 93020LE ×1",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794755192.815079",
       "drive": "https://drive.google.com/file/d/1YwmP9tiOqL4qsTXRfi9VGfN_57QSe1an/view",
       "memoKey": null,
@@ -2307,7 +2853,23 @@
       "accountingPdfAcquiredAt": "2026-11-17 16:12 JST",
       "slackAttachmentStatus": "添付済（2026-11-18 09:12 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 09:12 JST確認）",
-      "evidenceCheck": "領収証 B8571212。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥1,868、消費税¥170。宛名 株式会社Algomatic Dynamics。2026-11-17 16:12 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1YwmP9tiOqL4qsTXRfi9VGfN_57QSe1an/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261116_1868JPY_モノタロウ_領収証.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収証 B8571212。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥1,868、消費税¥170。宛名 株式会社Algomatic Dynamics。2026-11-17 16:12 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1YwmP9tiOqL4qsTXRfi9VGfN_57QSe1an/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261116_1868JPY_モノタロウ_領収証.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 12,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261116_1868JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1YwmP9tiOqL4qsTXRfi9VGfN_57QSe1an/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261116-0023-amazon-49704",
@@ -2317,7 +2879,7 @@
       "amount": "¥49,704",
       "amountYen": 49704,
       "content": "Polymaker HT-PLA 1.75mm 1kg Black ×12（発注番号 YUBI製造3DP材）",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794806622.820069",
       "drive": "https://drive.google.com/file/d/1l0fs_9Wa8E37XqSmz2qeXVkNe74XMoTu/view",
       "memoKey": null,
@@ -2359,7 +2921,23 @@
       "accountingPdfAcquiredAt": "2026-11-17 12:14 JST",
       "slackAttachmentStatus": "添付済（2026-11-18 09:12 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 09:12 JST確認）",
-      "evidenceCheck": "適格請求書 JP6CHTXP1AJGKI。発行事業者 アマゾンジャパン合同会社、登録番号 T3040001028447。税込¥49,704、消費税¥4,519。宛名 株式会社ALGOMATIC DYNAMICS AIハンド事業。2026-11-17 12:14 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1l0fs_9Wa8E37XqSmz2qeXVkNe74XMoTu/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261115_49704JPY_Amazon_適格請求書.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "適格請求書 JP6CHTXP1AJGKI。発行事業者 アマゾンジャパン合同会社、登録番号 T3040001028447。税込¥49,704、消費税¥4,519。宛名 株式会社ALGOMATIC DYNAMICS AIハンド事業。2026-11-17 12:14 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1l0fs_9Wa8E37XqSmz2qeXVkNe74XMoTu/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261115_49704JPY_Amazon_適格請求書.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 14,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261115_49704JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1l0fs_9Wa8E37XqSmz2qeXVkNe74XMoTu/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261116-0232-amazon-5003",
@@ -2369,7 +2947,7 @@
       "amount": "¥5,003",
       "amountYen": 5003,
       "content": "HAKKO はんだこて FX600-02 ほか1点",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794763972.992929",
       "drive": "https://drive.google.com/file/d/1E0y772dz8Ci6u8ZMOsKHT_xO0OgIvm8C/view",
       "memoKey": null,
@@ -2411,7 +2989,23 @@
       "accountingPdfAcquiredAt": "2026-11-17 12:14 JST",
       "slackAttachmentStatus": "添付済（2026-11-18 09:12 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 09:12 JST確認）",
-      "evidenceCheck": "適格請求書 JP6CHB0A9AJGKI。発行事業者 アマゾンジャパン合同会社、登録番号 T3040001028447。税込¥5,003、消費税¥455。宛名 株式会社ALGOMATIC DYNAMICS AIハンド事業。2026-11-17 12:14 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1E0y772dz8Ci6u8ZMOsKHT_xO0OgIvm8C/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261114_5003JPY_Amazon_適格請求書.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "適格請求書 JP6CHB0A9AJGKI。発行事業者 アマゾンジャパン合同会社、登録番号 T3040001028447。税込¥5,003、消費税¥455。宛名 株式会社ALGOMATIC DYNAMICS AIハンド事業。2026-11-17 12:14 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1E0y772dz8Ci6u8ZMOsKHT_xO0OgIvm8C/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261114_5003JPY_Amazon_適格請求書.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 13,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261114_5003JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1E0y772dz8Ci6u8ZMOsKHT_xO0OgIvm8C/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261116-2027-monotaro-8965",
@@ -2421,7 +3015,7 @@
       "amount": "¥8,965",
       "amountYen": 8965,
       "content": "TONE マルチツール CMT11 ×4、ベッセル ボールグリップ ビット差替グリップ 220W ×2",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794828450.137609",
       "drive": "https://drive.google.com/file/d/1FY1uyx71ydI4TL_i742Y21xmUFuG5xwj/view",
       "memoKey": null,
@@ -2465,7 +3059,23 @@
       "accountingPdfAcquiredAt": "2026-11-18 13:36 JST",
       "slackAttachmentStatus": "添付済（2026-11-18 13:36 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 13:36 JST確認）",
-      "evidenceCheck": "領収証 B8577710。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥8,965、消費税¥815。宛名 株式会社Algomatic Dynamics。発行2026-11-18。2026-11-18 13:36 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1FY1uyx71ydI4TL_i742Y21xmUFuG5xwj/view）。2026-11-18 13:40チェックで20261116_8965JPY_モノタロウ_領収証.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収証 B8577710。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥8,965、消費税¥815。宛名 株式会社Algomatic Dynamics。発行2026-11-18。2026-11-18 13:36 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1FY1uyx71ydI4TL_i742Y21xmUFuG5xwj/view）。2026-11-18 13:40チェックで20261116_8965JPY_モノタロウ_領収証.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 15,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261116_8965JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1FY1uyx71ydI4TL_i742Y21xmUFuG5xwj/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261116-2030-monotaro-2109",
@@ -2475,7 +3085,7 @@
       "amount": "¥2,109",
       "amountYen": 2109,
       "content": "シンワ測定 小型曲尺 平ステン 30×15cm 12325 ×3",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794828652.010539",
       "drive": "https://drive.google.com/file/d/1C9fkIqkyZusE-U80UvHXNBP-Qwrap2z8/view",
       "memoKey": null,
@@ -2518,7 +3128,23 @@
       "accountingPdfAcquiredAt": "2026-11-18 13:36 JST",
       "slackAttachmentStatus": "添付済（2026-11-18 13:36 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 13:36 JST確認）",
-      "evidenceCheck": "領収証 B8577714。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥2,109、消費税¥192。宛名 株式会社Algomatic Dynamics。2026-11-18 13:36 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1C9fkIqkyZusE-U80UvHXNBP-Qwrap2z8/view）。2026-11-18 13:40チェックで20261116_2109JPY_モノタロウ_領収証.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収証 B8577714。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥2,109、消費税¥192。宛名 株式会社Algomatic Dynamics。2026-11-18 13:36 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1C9fkIqkyZusE-U80UvHXNBP-Qwrap2z8/view）。2026-11-18 13:40チェックで20261116_2109JPY_モノタロウ_領収証.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 16,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261116_2109JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1C9fkIqkyZusE-U80UvHXNBP-Qwrap2z8/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261117-0001-jlcpcb-25017",
@@ -2528,7 +3154,7 @@
       "amount": "¥25,017",
       "amountYen": 25017,
       "content": "JLCPCB 基板製造（USD 152.79）。同時刻に審査完了の注文W2026111623018994（AD-YUBI_Hub_01）と推定、金額照合は未確認",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794841312.104879",
       "drive": "なし",
       "memoKey": null,
@@ -2555,7 +3181,18 @@
       ],
       "deliveryStatus": "製造準備中（審査完了）",
       "slackThreadTs": "1794841312.104879",
-      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。USD 152.79。証憑台帳には未登録で、注文番号は推定（金額照合未確認）。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。USD 152.79。証憑台帳には未登録で、注文番号は推定（金額照合未確認）。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 17,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：JLCPCBの注文（W2026111623018994と推定・金額は未照合）の請求書PDFを取得し、Driveに保存してSlackに添付。Driveにある「JLCPCB Shopping Cart _ Secure Checkout for Your Orders.pdf」は購入画面の印刷で、証憑ではない"
     },
     {
       "id": "tx-20261117-1823-monotaro-10993",
@@ -2565,7 +3202,7 @@
       "amount": "¥10,993",
       "amountYen": 10993,
       "content": "寺岡製作所 フィルム両面テープ NO.767 #50 30mm×30m ×1、寺岡製作所 ゴム用両面テープ NO.775 30mm×20m ×1、日東電工 ゴム固定用両面接着テープ VR-5311-30 ×1",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794907398.336749",
       "drive": "https://drive.google.com/file/d/1MUWn04F3yOWXxvOMVlaSk81fRkFqqvUZ/view",
       "memoKey": null,
@@ -2615,7 +3252,23 @@
       "slackReceiptNoticeAt": "2026-11-20 09:12 JST",
       "slackReceiptObservedAt": "2026-11-20 09:20 JST",
       "slackReceiptThreadTs": "1794907398.336749",
-      "evidenceCheck": "領収証。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥10,993、消費税¥999。2026-11-20 09:10ごろにDrive証憑（https://drive.google.com/file/d/1MUWn04F3yOWXxvOMVlaSk81fRkFqqvUZ/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-20 09:12 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。配送は全3点納入済（納品書134323400041-01・-02）。"
+      "evidenceCheck": "領収証。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥10,993、消費税¥999。2026-11-20 09:10ごろにDrive証憑（https://drive.google.com/file/d/1MUWn04F3yOWXxvOMVlaSk81fRkFqqvUZ/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-20 09:12 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。配送は全3点納入済（納品書134323400041-01・-02）。",
+      "legacyStatus": "メモなし",
+      "auditNo": 18,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261118_10993JPY_モノタロウ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1MUWn04F3yOWXxvOMVlaSk81fRkFqqvUZ/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261117-1831-misumi-7878",
@@ -2625,7 +3278,7 @@
       "amount": "¥7,878",
       "amountYen": 7878,
       "content": "PACK-SHNTP5-4 ×1（アルミフレーム用バネナット）、HFSB5-2040-1000-RTP ×1（お客様注文番号 LEAP_DEV）",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794907870.190879",
       "drive": "https://drive.google.com/file/d/1rLnzRF_kUaYGb144MEqicOLd4qSV_ALJ/view",
       "memoKey": null,
@@ -2670,7 +3323,23 @@
       "slackReceiptNoticeAt": "2026-11-24 09:12 JST",
       "slackReceiptObservedAt": "2026-11-24 09:15 JST",
       "slackReceiptThreadTs": "1794907870.190879",
-      "evidenceCheck": "領収書。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥7,878。2026-11-24 09:12 JSTにDrive証憑（https://drive.google.com/file/d/1rLnzRF_kUaYGb144MEqicOLd4qSV_ALJ/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:12 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収書。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥7,878。2026-11-24 09:12 JSTにDrive証憑（https://drive.google.com/file/d/1rLnzRF_kUaYGb144MEqicOLd4qSV_ALJ/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:12 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 19,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261119_7878JPY_ミスミ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1rLnzRF_kUaYGb144MEqicOLd4qSV_ALJ/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261118-2127-misumi-10890",
@@ -2680,7 +3349,7 @@
       "amount": "¥10,890",
       "amountYen": 10890,
       "content": "エコノミーシリーズ アジャスタボルト C-AJKTNA5-70 ×44",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795004853.355139",
       "drive": "https://drive.google.com/file/d/1v6iwd4daq__eE91WVpkphFosckTQVXnH/view",
       "memoKey": null,
@@ -2726,7 +3395,23 @@
       "slackReceiptNoticeAt": "2026-11-24 09:14 JST",
       "slackReceiptObservedAt": "2026-11-24 09:15 JST",
       "slackReceiptThreadTs": "1795004853.355139",
-      "evidenceCheck": "領収書。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥10,890。2026-11-24 09:14 JSTにDrive証憑（https://drive.google.com/file/d/1v6iwd4daq__eE91WVpkphFosckTQVXnH/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:14 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。09:12ごろの失敗した最初の添付で残った空の返信は削除していない。"
+      "evidenceCheck": "領収書。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥10,890。2026-11-24 09:14 JSTにDrive証憑（https://drive.google.com/file/d/1v6iwd4daq__eE91WVpkphFosckTQVXnH/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:14 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。09:12ごろの失敗した最初の添付で残った空の返信は削除していない。",
+      "legacyStatus": "メモなし",
+      "auditNo": 20,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261120_10890JPY_ミスミ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1v6iwd4daq__eE91WVpkphFosckTQVXnH/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261118-2211-nejikuru-5782",
@@ -2736,7 +3421,7 @@
       "amount": "¥5,782",
       "amountYen": 5782,
       "content": "花ボルト 黒 3×12（C0002F110030012003）×100",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795007515.663979",
       "drive": "なし",
       "memoKey": null,
@@ -2764,7 +3449,18 @@
       ],
       "deliveryStatus": "受付・未出荷",
       "slackThreadTs": "1795007515.663979",
-      "statusReason": "要処理（メモ未登録・証憑未取得、未出荷）。返信は0件。決済メモも領収証もない。注文EC261118-003952982。株式会社ツルガ「ネジクル」、登録番号T9122001004975。税込¥5,782（税抜¥5,256、消費税¥526）。受付・未出荷。"
+      "statusReason": "要処理（メモ未登録・証憑未取得、未出荷）。返信は0件。決済メモも領収証もない。注文EC261118-003952982。株式会社ツルガ「ネジクル」、登録番号T9122001004975。税込¥5,782（税抜¥5,256、消費税¥526）。受付・未出荷。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 21,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：ネジクル（ツルガ）注文EC261118-003952982の領収書を取得し、Driveに保存してSlackに添付（出荷明細書は受領済み・納入は要確認）"
     },
     {
       "id": "tx-20261118-2234-misumi-5984",
@@ -2774,7 +3470,7 @@
       "amount": "¥5,984",
       "amountYen": 5984,
       "content": "カバーボルト GUTBS-A7-E20-M3-F4.5-L12 ×4、カバーボルト GUTBS-A7-E15-M3-F4.5-L12 ×4、カバーボルト GUTBRY3-3.5-6 ×4",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795008891.260349",
       "drive": "https://drive.google.com/file/d/1Eq5RJc9S79ufmXM-dmNLesk4p0dF0-uD/view",
       "memoKey": null,
@@ -2822,7 +3518,23 @@
       "slackReceiptNoticeAt": "2026-11-24 09:13 JST",
       "slackReceiptObservedAt": "2026-11-24 09:15 JST",
       "slackReceiptThreadTs": "1795008891.260349",
-      "evidenceCheck": "領収書。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥5,984。2026-11-24 09:13 JSTにDrive証憑（https://drive.google.com/file/d/1Eq5RJc9S79ufmXM-dmNLesk4p0dF0-uD/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:13 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収書。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥5,984。2026-11-24 09:13 JSTにDrive証憑（https://drive.google.com/file/d/1Eq5RJc9S79ufmXM-dmNLesk4p0dF0-uD/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:13 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 22,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261120_5984JPY_ミスミ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1Eq5RJc9S79ufmXM-dmNLesk4p0dF0-uD/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261119-1514-misumi-8745",
@@ -2832,7 +3544,7 @@
       "amount": "¥8,745",
       "amountYen": 8745,
       "content": "アルミフレーム用ナット PACK-HNTTSS5-5 ×1",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795068864.053439",
       "drive": "https://drive.google.com/file/d/1RWaABcq5SLCutj65GFWn0rrMxGn_4D4Q/view",
       "memoKey": null,
@@ -2879,7 +3591,23 @@
       "slackReceiptNoticeAt": "2026-11-24 09:13 JST",
       "slackReceiptObservedAt": "2026-11-24 09:15 JST",
       "slackReceiptThreadTs": "1795068864.053439",
-      "evidenceCheck": "領収書。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥8,745。2026-11-24 09:13 JSTにDrive証憑（https://drive.google.com/file/d/1RWaABcq5SLCutj65GFWn0rrMxGn_4D4Q/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:13 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収書。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥8,745。2026-11-24 09:13 JSTにDrive証憑（https://drive.google.com/file/d/1RWaABcq5SLCutj65GFWn0rrMxGn_4D4Q/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:13 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 23,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261120_8745JPY_ミスミ_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1RWaABcq5SLCutj65GFWn0rrMxGn_4D4Q/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261119-2351-jtbamarys-8000",
@@ -2889,7 +3617,7 @@
       "amount": "¥8,000",
       "amountYen": 8000,
       "content": "SI2026 第27回計測自動制御学会システムインテグレーション部門講演会（会期12/8〜12/10）参加登録 企業展示者・技術交流会(事前)企業展示者 ¥8,000",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795099892.731619",
       "drive": "https://drive.google.com/file/d/1fS-9JJg5NQP5erWS3KWWxZujpLrItD5w/view",
       "memoKey": null,
@@ -2934,7 +3662,23 @@
       "slackReceiptObservedAt": "2026-11-20 09:20 JST",
       "slackReceiptThreadTs": "1795099892.731619",
       "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261119_8000JPY_計測自動制御学会_領収証.pdfを2026-11-20 09:11ごろスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-20 09:13 JSTに確認した。決済メモの完了通知はまだないため登録完了にはしていない。発行事業者は公益社団法人計測自動制御学会、領収証番号326396607015686001、内消費税¥727、登録番号T3010005015907。予約番号001948。",
-      "evidenceCheck": "領収証番号326396607015686001。発行事業者は公益社団法人計測自動制御学会、登録番号 T3010005015907。税込¥8,000、内消費税¥727。2026-11-20 09:11ごろにDrive証憑（https://drive.google.com/file/d/1fS-9JJg5NQP5erWS3KWWxZujpLrItD5w/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-20 09:13 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。"
+      "evidenceCheck": "領収証番号326396607015686001。発行事業者は公益社団法人計測自動制御学会、登録番号 T3010005015907。税込¥8,000、内消費税¥727。2026-11-20 09:11ごろにDrive証憑（https://drive.google.com/file/d/1fS-9JJg5NQP5erWS3KWWxZujpLrItD5w/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-20 09:13 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
+      "legacyStatus": "メモなし",
+      "auditNo": 24,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261119_8000JPY_計測自動制御学会_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1fS-9JJg5NQP5erWS3KWWxZujpLrItD5w/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261120-0345-adam-33246",
@@ -2944,7 +3688,7 @@
       "amount": "¥33,246",
       "amountYen": 33246,
       "content": "品目未確認（AI CADツール Adam／adam.new の利用料と推定）",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795113960.072679",
       "drive": "なし",
       "memoKey": null,
@@ -2970,7 +3714,18 @@
         "品目未確認（AI CADツール Adam／adam.new の利用料と推定）"
       ],
       "slackThreadTs": "1795113960.072679",
-      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。注文番号はない。注文・請求メールは仕事用Gmail・個人Gmailのいずれにも未検出。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。品目・契約は未確認。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。注文番号はない。注文・請求メールは仕事用Gmail・個人Gmailのいずれにも未検出。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。品目・契約は未確認。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 25,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：ADAM AI LABS（adam.new）の領収書・請求書を取得し、Driveに保存してSlackに添付。注文・請求メールは仕事用Gmail・個人Gmailで未検出のため、取得先は未確認"
     },
     {
       "id": "tx-20261120-1654-paypal-0",
@@ -3007,7 +3762,9 @@
       "deliveryConfirmed": false,
       "statusUpdatedAt": "2026-11-21 09:13 JST",
       "pairedTransactionId": "tx-20261120-1655-seeed-691525",
-      "statusReason": "確認決済（¥0、本決済¥691,525は別行 tx-20261120-1655-seeed-691525）。返信は0件。決済メモも領収証もない。本決済は2026-11-20 16:55:20 JSTのSeeed Studio ¥691,525。行は削除しない。"
+      "statusReason": "確認決済（¥0、本決済¥691,525は別行 tx-20261120-1655-seeed-691525）。返信は0件。決済メモも領収証もない。本決済は2026-11-20 16:55:20 JSTのSeeed Studio ¥691,525。行は削除しない。",
+      "slackState": "対象外",
+      "driveState": "対象外"
     },
     {
       "id": "tx-20261120-1655-seeed-691525",
@@ -3017,7 +3774,7 @@
       "amount": "¥691,525",
       "amountYen": 691525,
       "content": "Seeed注文5000005852 reBot Arm B601-RS Assembled Kit×2・Star Arm 102 Leader Arm×2・AC/DC電源アダプタ12V 2A×2",
-      "status": "メモなし",
+      "status": "メモあり・証憑あり／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795161320.143969",
       "drive": "なし",
       "memoKey": null,
@@ -3091,7 +3848,19 @@
       "slackReceiptThreadTs": "1795161320.143969",
       "evidenceStorageStatus": "Slack添付済・Drive未保存",
       "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。Iwasaki_BO/Secretaryが2026-11-20 16:57 JSTに品目を投稿し、16:58にUPSIDERのアップロードがファイルサイズ超過で失敗した。16:59に「AIハンド その他」と同じ品目をinvoice.pdfとともに再投稿し、UPSIDER「領収証を添付しました」を16:59 JSTに確認した（スレッド1795161320.143969）。発行事業者・登録番号は読めない。Driveコピーはない。決済メモの完了通知はなく、人間の投稿はメモ完了に数えないため登録完了にはしていない。注文5000005852。Seeedの注文は池滝 俊太が行い、支払いはPayPal。カード利用者は柴田 善広、カードはAIハンド決済用。",
-      "evidenceCheck": "invoice.pdf。Iwasaki_BO/Secretaryが2026-11-20 16:59 JSTにスレッドへ添付し、UPSIDER「領収証を添付しました」を16:59 JSTに確認した（スレッド1795161320.143969）。16:58のアップロードはファイルサイズ超過で失敗している。発行事業者・登録番号は読めない。Driveコピーはない。登録完了にはしていない。決済メモの完了通知はなく、未登録のまま。人間の投稿はメモ完了に数えない。"
+      "evidenceCheck": "invoice.pdf。Iwasaki_BO/Secretaryが2026-11-20 16:59 JSTにスレッドへ添付し、UPSIDER「領収証を添付しました」を16:59 JSTに確認した（スレッド1795161320.143969）。16:58のアップロードはファイルサイズ超過で失敗している。発行事業者・登録番号は読めない。Driveコピーはない。登録完了にはしていない。決済メモの完了通知はなく、未登録のまま。人間の投稿はメモ完了に数えない。",
+      "legacyStatus": "メモなし",
+      "auditNo": 26,
+      "slackMemo": "あり",
+      "slackMemoBasis": "人のメモあり：Iwasaki_BO「AIハンド その他 reBot Arm B601-RS…」",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑あり／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "anomaly": "UPSIDER未反映の可能性（人のメモのみ）",
+      "nextAction": "Drive保存：Slackに添付済みのinvoice.pdfをDrive 証憑/2026-11に保存。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）"
     },
     {
       "id": "tx-20261122-1841-dhl-4500",
@@ -3101,7 +3870,7 @@
       "amount": "¥4,500",
       "amountYen": 4500,
       "content": "DHL輸入関税・消費税、JLCPCB AD-YUBI_Hub_01基板（注文W2026111623018994・運送状5343843293）",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795340512.381139",
       "drive": "なし",
       "memoKey": null,
@@ -3131,7 +3900,18 @@
       ],
       "slackThreadTs": "1795340512.381139",
       "slackReplyCount": 0,
-      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。JLCPCB注文W2026111623018994（AD-YUBI_Hub_01基板、関連行 tx-20261117-0001-jlcpcb-25017、台帳TX-20261117-JLC-001）の輸入関税・消費税。DHL運送状5343843293。DHL取引ID 222815396-126505698。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。JLCPCB注文W2026111623018994（AD-YUBI_Hub_01基板、関連行 tx-20261117-0001-jlcpcb-25017、台帳TX-20261117-JLC-001）の輸入関税・消費税。DHL運送状5343843293。DHL取引ID 222815396-126505698。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 27,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：DHL（運送状5343843293、JLCPCB基板の輸入関税・消費税）の請求書・領収書を取得し、Driveに保存してSlackに添付。取得先は未確認"
     },
     {
       "id": "tx-20261122-2126-monotaro-23857",
@@ -3141,7 +3921,7 @@
       "amount": "¥23,857",
       "amountYen": 23857,
       "content": "折りたたみコンテナ(50L)用台車 緑 52666618 ×1、折りたたみコンテナ 扉付きタイプ FCLD50-GR/C ×3、扉付きタイプ用フタ 50GN ×2",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795350377.941919",
       "drive": "https://drive.google.com/file/d/1XBOwcUtVdOn4OlSevUVtIoRIDKmpvd6s/view",
       "memoKey": null,
@@ -3209,7 +3989,23 @@
       "slackReceiptBody": "",
       "slackReceiptObservedAt": "2026-12-02 09:17 JST",
       "slackReceiptThreadTs": "1795350377.941919",
-      "evidenceCheck": "領収証 B8685840。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥23,857。2026-12-02 09:15 JSTにDriveの証憑（https://drive.google.com/file/d/1XBOwcUtVdOn4OlSevUVtIoRIDKmpvd6s/view）をスレッド1795350377.941919へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:15 JSTに確認した。ファイル名は20261122_23857JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。"
+      "evidenceCheck": "領収証 B8685840。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥23,857。2026-12-02 09:15 JSTにDriveの証憑（https://drive.google.com/file/d/1XBOwcUtVdOn4OlSevUVtIoRIDKmpvd6s/view）をスレッド1795350377.941919へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:15 JSTに確認した。ファイル名は20261122_23857JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。",
+      "legacyStatus": "登録完了",
+      "auditNo": 70,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261122_23857JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1XBOwcUtVdOn4OlSevUVtIoRIDKmpvd6s/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261123-0353-nejikuru-27379",
@@ -3219,7 +4015,7 @@
       "amount": "¥27,379",
       "amountYen": 27379,
       "content": "サンコータイト Pタイプ トラス 黒 2.3×8 ×8,000、十字穴付トラス小ねじ 黒 2.3×6 ×1,000",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795373587.639099",
       "drive": "なし",
       "memoKey": null,
@@ -3248,7 +4044,18 @@
       "deliveryStatus": "出荷済（11/24ツルガ出荷明細書受領・納入未確認）",
       "slackThreadTs": "1795373587.639099",
       "slackReplyCount": 0,
-      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号EC261123-004790140。サンコータイト Pタイプ トラス 黒 2.3×8 ×8,000、十字穴付トラス小ねじ 黒 2.3×6 ×1,000。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号EC261123-004790140。サンコータイト Pタイプ トラス 黒 2.3×8 ×8,000、十字穴付トラス小ねじ 黒 2.3×6 ×1,000。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 28,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：ネジクル（ツルガ）注文EC261123-004790140の領収書を取得し、Driveに保存してSlackに添付（出荷明細書は受領済み・納入は要確認）"
     },
     {
       "id": "tx-20261124-1730-monotaro-27779",
@@ -3258,7 +4065,7 @@
       "amount": "¥27,779",
       "amountYen": 27779,
       "content": "エレコム USBハブ U3H-H042BK/E ×23",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795509059.782579",
       "drive": "https://drive.google.com/file/d/1roziQlZi3XlXycPfboY2xGenPlCXYlE-/view",
       "memoKey": null,
@@ -3308,7 +4115,23 @@
       "slackReceiptPoster": "UPSIDER",
       "slackReceiptObservedAt": "2026-11-27 09:35 JST",
       "slackReceiptThreadTs": "1795509059.782579",
-      "evidenceCheck": "領収証 B8640408。発行事業者 株式会社ＭｏｎｏｔａＲＯ、登録番号 T6140001054380。税込¥27,779。2026-11-27 09:33 JSTにDrive証憑（https://drive.google.com/file/d/1roziQlZi3XlXycPfboY2xGenPlCXYlE-/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-27 09:33 JSTに確認した（投稿者UPSIDER、事業者名 株式会社ＭｏｎｏｔａＲＯ）。返信は3件（PDF、「領収証を提出しています」、「領収証を添付しました」）。登録完了にはしていない。メモの完了通知はなく、未登録のまま。納入済（11/26納品書受領）。"
+      "evidenceCheck": "領収証 B8640408。発行事業者 株式会社ＭｏｎｏｔａＲＯ、登録番号 T6140001054380。税込¥27,779。2026-11-27 09:33 JSTにDrive証憑（https://drive.google.com/file/d/1roziQlZi3XlXycPfboY2xGenPlCXYlE-/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-27 09:33 JSTに確認した（投稿者UPSIDER、事業者名 株式会社ＭｏｎｏｔａＲＯ）。返信は3件（PDF、「領収証を提出しています」、「領収証を添付しました」）。登録完了にはしていない。メモの完了通知はなく、未登録のまま。納入済（11/26納品書受領）。",
+      "legacyStatus": "メモなし",
+      "auditNo": 29,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261125_27779JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1roziQlZi3XlXycPfboY2xGenPlCXYlE-/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261125-1732-amazon-6741",
@@ -3318,7 +4141,7 @@
       "amount": "¥6,741",
       "amountYen": 6741,
       "content": "UGREEN USB Type-Cケーブル USB3.0 1M ×9（発注番号 YUBIGB製造）",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795595533.522609",
       "drive": "https://drive.google.com/file/d/1qw_sTud4m3-oXg0_MPCqIICbxxzipG8H/view",
       "memoKey": null,
@@ -3366,7 +4189,23 @@
       "slackReceiptPoster": "UPSIDER",
       "slackReceiptObservedAt": "2026-11-27 09:35 JST",
       "slackReceiptThreadTs": "1795595533.522609",
-      "evidenceCheck": "適格請求書。発行者 株式会社ユーグリーン・ジャパン、登録番号 T7010901052842。税込¥6,741。2026-11-27 09:32 JSTにDrive証憑（https://drive.google.com/file/d/1qw_sTud4m3-oXg0_MPCqIICbxxzipG8H/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-27 09:32 JSTに確認した（投稿者UPSIDER）。返信は3件（PDF、「領収証を提出しています」、「領収証を添付しました」）。登録完了にはしていない。メモの完了通知はなく、未登録のまま。納入済（11/26配達完了）。"
+      "evidenceCheck": "適格請求書。発行者 株式会社ユーグリーン・ジャパン、登録番号 T7010901052842。税込¥6,741。2026-11-27 09:32 JSTにDrive証憑（https://drive.google.com/file/d/1qw_sTud4m3-oXg0_MPCqIICbxxzipG8H/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-27 09:32 JSTに確認した（投稿者UPSIDER）。返信は3件（PDF、「領収証を提出しています」、「領収証を添付しました」）。登録完了にはしていない。メモの完了通知はなく、未登録のまま。納入済（11/26配達完了）。",
+      "legacyStatus": "メモなし",
+      "auditNo": 30,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261125_6741JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1qw_sTud4m3-oXg0_MPCqIICbxxzipG8H/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261125-1841-monotaro-34056",
@@ -3376,7 +4215,7 @@
       "amount": "¥34,056",
       "amountYen": 34056,
       "content": "丸井計器 Rキャリパー RC-150 ×1、Mitutoyo デジマチックキャリパ CD-15AXR ×1（参照番号 製造用測定機）",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795599676.369029",
       "drive": "https://drive.google.com/file/d/1i4h5z0LlCLbSkjY2fEokUeLsJTfQk5M7/view",
       "memoKey": null,
@@ -3443,7 +4282,23 @@
       "slackReceiptBody": "",
       "slackReceiptObservedAt": "2026-12-02 09:17 JST",
       "slackReceiptThreadTs": "1795599676.369029",
-      "evidenceCheck": "領収証 B8685846。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥34,056。2026-12-02 09:15 JSTにDriveの証憑（https://drive.google.com/file/d/1i4h5z0LlCLbSkjY2fEokUeLsJTfQk5M7/view）をスレッド1795599676.369029へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:15 JSTに確認した。ファイル名は20261125_34056JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。"
+      "evidenceCheck": "領収証 B8685846。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥34,056。2026-12-02 09:15 JSTにDriveの証憑（https://drive.google.com/file/d/1i4h5z0LlCLbSkjY2fEokUeLsJTfQk5M7/view）をスレッド1795599676.369029へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:15 JSTに確認した。ファイル名は20261125_34056JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。",
+      "legacyStatus": "登録完了",
+      "auditNo": 71,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261125_34056JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1i4h5z0LlCLbSkjY2fEokUeLsJTfQk5M7/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261125-1846-monotaro-16803",
@@ -3453,7 +4308,7 @@
       "amount": "¥16,803",
       "amountYen": 16803,
       "content": "TRUSCO NS型コンテナ NS-10N Y・B・NR 各×3、R ×2、蓋 NS-10F NR ×3（参照番号 YUBI製造収納用品）",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795600018.117059",
       "drive": "https://drive.google.com/file/d/1mJLhC9HvKjBhsAC_sE3baksdLaG3qpCI/view",
       "memoKey": null,
@@ -3523,7 +4378,23 @@
       "slackReceiptBody": "",
       "slackReceiptObservedAt": "2026-12-02 09:17 JST",
       "slackReceiptThreadTs": "1795600018.117059",
-      "evidenceCheck": "領収証 B8685849。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥16,803。2026-12-02 09:15 JSTにDriveの証憑（https://drive.google.com/file/d/1mJLhC9HvKjBhsAC_sE3baksdLaG3qpCI/view）をスレッド1795600018.117059へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:15 JSTに確認した。ファイル名は20261125_16803JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。"
+      "evidenceCheck": "領収証 B8685849。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥16,803。2026-12-02 09:15 JSTにDriveの証憑（https://drive.google.com/file/d/1mJLhC9HvKjBhsAC_sE3baksdLaG3qpCI/view）をスレッド1795600018.117059へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:15 JSTに確認した。ファイル名は20261125_16803JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。",
+      "legacyStatus": "登録完了",
+      "auditNo": 72,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261125_16803JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1mJLhC9HvKjBhsAC_sE3baksdLaG3qpCI/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261126-0238-nejikuru-3300",
@@ -3533,7 +4404,7 @@
       "amount": "¥3,300",
       "amountYen": 3300,
       "content": "サンコータイト Pタイプ 皿 黒 2.6×8 ×76 ほか計6品目",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795628307.043349",
       "drive": "なし",
       "memoKey": null,
@@ -3567,7 +4438,18 @@
       "deliveryStatus": "出荷済（11/26出荷、ゆうパック144947082545）・納入待ち",
       "slackThreadTs": "1795628307.043349",
       "slackReplyCount": 0,
-      "statusReason": "要処理（メモ未登録・証憑未取得、未出荷）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号EC261126-005510194。サンコータイト Pタイプ 皿 黒 2.6×8 ×76 ほか計6品目。受付・未出荷。"
+      "statusReason": "要処理（メモ未登録・証憑未取得、未出荷）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号EC261126-005510194。サンコータイト Pタイプ 皿 黒 2.6×8 ×76 ほか計6品目。受付・未出荷。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 31,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：ネジクル（ツルガ）注文EC261126-005510194の領収書を、納入確認後に取得し、Driveに保存してSlackに添付（11/26出荷・ゆうパック144947082545）"
     },
     {
       "id": "tx-20261126-0340-monotaro-5498",
@@ -3577,7 +4459,7 @@
       "amount": "¥5,498",
       "amountYen": 5498,
       "content": "Mitutoyo 標準形ダイヤルゲージ 2044A ×1（参照番号 製造用治具）",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795632037.271039",
       "drive": "https://drive.google.com/file/d/1U6Cy8YOSjQ1fKrZ_C8Xp46mViz67BdML/view",
       "memoKey": null,
@@ -3643,7 +4525,23 @@
       "slackReceiptBody": "",
       "slackReceiptObservedAt": "2026-12-02 09:17 JST",
       "slackReceiptThreadTs": "1795632037.271039",
-      "evidenceCheck": "領収証 B8685850。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥5,498。2026-12-02 09:16 JSTにDriveの証憑（https://drive.google.com/file/d/1U6Cy8YOSjQ1fKrZ_C8Xp46mViz67BdML/view）をスレッド1795632037.271039へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:16 JSTに確認した。ファイル名は20261126_5498JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。"
+      "evidenceCheck": "領収証 B8685850。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥5,498。2026-12-02 09:16 JSTにDriveの証憑（https://drive.google.com/file/d/1U6Cy8YOSjQ1fKrZ_C8Xp46mViz67BdML/view）をスレッド1795632037.271039へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:16 JSTに確認した。ファイル名は20261126_5498JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。",
+      "legacyStatus": "登録完了",
+      "auditNo": 73,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261126_5498JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1U6Cy8YOSjQ1fKrZ_C8Xp46mViz67BdML/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261126-0753-amazon-6990",
@@ -3653,7 +4551,7 @@
       "amount": "¥6,990",
       "amountYen": 6990,
       "content": "Anker 547 USB-C ハブ (7-in-2) ×1",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795647207.096069",
       "drive": "https://drive.google.com/file/d/17Fjw621LcvPEiQ5JgNOnkQSorPfn7M2H/view",
       "memoKey": null,
@@ -3707,7 +4605,23 @@
       "slackReceiptObservedAt": "2026-11-28 09:15 JST",
       "slackReceiptThreadTs": "1795647207.096069",
       "slackReceiptBody": "",
-      "evidenceCheck": "適格請求書 JP64CA5DQJZ6KI。発行11/27。事業者名 アンカー・ジャパン株式会社、登録番号 T8010001151445。税込¥6,990、消費税¥635。代理交付 アマゾンジャパン合同会社、登録番号 T3040001028447。2026-11-28 09:12 JSTにDrive証憑（https://drive.google.com/file/d/17Fjw621LcvPEiQ5JgNOnkQSorPfn7M2H/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-28 09:12 JSTに確認した（投稿者UPSIDER、事業者名 アンカー・ジャパン株式会社）。「決済メモを追加しました！」はない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。メモ初期値は変えていない。納入済（2026-11-27 14:23 JST 配達完了）。"
+      "evidenceCheck": "適格請求書 JP64CA5DQJZ6KI。発行11/27。事業者名 アンカー・ジャパン株式会社、登録番号 T8010001151445。税込¥6,990、消費税¥635。代理交付 アマゾンジャパン合同会社、登録番号 T3040001028447。2026-11-28 09:12 JSTにDrive証憑（https://drive.google.com/file/d/17Fjw621LcvPEiQ5JgNOnkQSorPfn7M2H/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-28 09:12 JSTに確認した（投稿者UPSIDER、事業者名 アンカー・ジャパン株式会社）。「決済メモを追加しました！」はない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。メモ初期値は変えていない。納入済（2026-11-27 14:23 JST 配達完了）。",
+      "legacyStatus": "メモなし",
+      "auditNo": 32,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261127_6990JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/17Fjw621LcvPEiQ5JgNOnkQSorPfn7M2H/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261127-1652-rakutentravel-88647",
@@ -3717,7 +4631,7 @@
       "amount": "¥88,647",
       "amountYen": 88647,
       "content": "国内宿泊（柴田、RoboNext 12/1～12/4、大阪 SICE SI2026 12/8～12/10）",
-      "status": "メモなし",
+      "status": "メモあり・証憑あり／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795765949.302249",
       "slackPermalink": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795765949302249",
       "drive": "なし",
@@ -3760,7 +4674,19 @@
       "slackReceiptObservedAt": "2026-11-28 09:15 JST",
       "slackReceiptThreadTs": "1795765949.302249",
       "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。2026-11-27 17:53 JSTにIwasaki_BOが「【楽天トラベル】国内宿泊領収書.pdf」を本文「柴田さん宿泊費用 RoboNext（12/1～12/4）・大阪 SICE SI2026（12/8～12/10）」とともに添付し、UPSIDER「領収証を添付しました」を確認した（楽天グループ株式会社、登録番号T9010701020592）。「決済メモを追加しました！」はない。人間の投稿はメモ完了に数えないため登録完了にはしていない。Drive証憑URLはない（Slack添付のみ）。カード表示 RAKUTENTRAVELKOKUNAISH。決済2026-11-27 16:52 JST。カードはAIハンド決済用、カード利用者は柴田 善広。台帳TX-20261127-RKT-001。",
-      "evidenceCheck": "【楽天トラベル】国内宿泊領収書.pdf。Iwasaki_BOが2026-11-27 17:53 JSTにスレッドへ添付した。本文は「柴田さん宿泊費用 RoboNext（12/1～12/4）・大阪 SICE SI2026（12/8～12/10）」。UPSIDER「領収証を添付しました」を確認した（楽天グループ株式会社、登録番号 T9010701020592）。Driveコピーはない。登録完了にはしていない。「決済メモを追加しました！」はなく、未登録のまま。人間の投稿はメモ完了に数えない。"
+      "evidenceCheck": "【楽天トラベル】国内宿泊領収書.pdf。Iwasaki_BOが2026-11-27 17:53 JSTにスレッドへ添付した。本文は「柴田さん宿泊費用 RoboNext（12/1～12/4）・大阪 SICE SI2026（12/8～12/10）」。UPSIDER「領収証を添付しました」を確認した（楽天グループ株式会社、登録番号 T9010701020592）。Driveコピーはない。登録完了にはしていない。「決済メモを追加しました！」はなく、未登録のまま。人間の投稿はメモ完了に数えない。",
+      "legacyStatus": "メモなし",
+      "auditNo": 33,
+      "slackMemo": "あり",
+      "slackMemoBasis": "人のメモあり：Iwasaki_BO（ファイルコメント）「柴田さん宿泊費用 RoboNext…」",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑あり／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "anomaly": "UPSIDER未反映の可能性（人のメモのみ）",
+      "nextAction": "Drive保存：Slackに添付済みの【楽天トラベル】国内宿泊領収書.pdfをDrive 証憑/2026-11に保存。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）"
     },
     {
       "id": "tx-20261128-2137-adam-8156",
@@ -3771,7 +4697,7 @@
       "amountYen": 8156,
       "foreignAmount": "USD 50.00",
       "content": "AI CADツール Adam（adam.new）利用料 ¥8,156（USD 50.00）",
-      "status": "メモ・証憑なし",
+      "status": "メモなし・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795869449116389",
       "drive": "なし",
       "memoKey": null,
@@ -3798,7 +4724,19 @@
       ],
       "statusReason": "要処理（メモ未登録・証憑未取得）。返信は1件。2026-11-28 22:31 JSTにUPSIDERが「メモの閲覧・編集が可能なユーザーではありません」と返した。決済メモ完了通知でも領収証添付でもない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795869449116389 。登録完了にはしていない。",
       "slackReplyCount": 1,
-      "slackReplyNote": "2026-11-28 22:31 JST UPSIDER「メモの閲覧・編集が可能なユーザーではありません」。決済メモ完了通知でも領収証添付でもない。"
+      "slackReplyNote": "2026-11-28 22:31 JST UPSIDER「メモの閲覧・編集が可能なユーザーではありません」。決済メモ完了通知でも領収証添付でもない。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 34,
+      "slackMemo": "なし",
+      "slackMemoBasis": "UPSIDERがメモを拒否（閲覧・編集の権限なし）",
+      "slackEvidence": "なし",
+      "slackState": "メモなし・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモなし・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "anomaly": "UPSIDERがメモを拒否（「メモの閲覧・編集が可能なユーザーではありません」）。#35と同額・1分違いで重複の可能性（未確認）",
+      "nextAction": "まず確認：UPSIDERが「メモの閲覧・編集が可能なユーザーではありません」と返してメモを拒否。#35（21:38・同額¥8,156）と重複決済の可能性（未確認）。重複でなければ、権限のあるアカウントでメモを投稿し、ADAMの領収書を取得してSlackに添付"
     },
     {
       "id": "tx-20261128-2138-adam-8156",
@@ -3809,7 +4747,7 @@
       "amountYen": 8156,
       "foreignAmount": "USD 50.00",
       "content": "AI CADツール Adam（adam.new）利用料 ¥8,156（USD 50.00）",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795869509054679",
       "drive": "なし",
       "memoKey": null,
@@ -3834,7 +4772,18 @@
       "items": [
         "品目未確認（AI CADツール Adam／adam.new の利用料と推定）"
       ],
-      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795869509054679 。登録完了にはしていない。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795869509054679 。登録完了にはしていない。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 35,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：ADAM AI LABS（adam.new）の領収書（USD 50.00）を取得し、Driveに保存してSlackに添付。取得先は未確認"
     },
     {
       "id": "tx-20261129-0003-adam-7347",
@@ -3845,7 +4794,7 @@
       "amountYen": 7347,
       "foreignAmount": "USD 45.04",
       "content": "AI CADツール Adam（adam.new）利用料 ¥7,347（USD 45.04）",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795878206862509",
       "drive": "なし",
       "memoKey": null,
@@ -3870,7 +4819,19 @@
       "items": [
         "品目未確認（AI CADツール Adam／adam.new の利用料と推定）"
       ],
-      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795878206862509 。登録完了にはしていない。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795878206862509 。登録完了にはしていない。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 36,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "anomaly": "登録済みメモの金額が¥8,156／USD 50で、この決済（¥7,347／USD 45.04）と不一致",
+      "nextAction": "メモ修正＋証憑取得：登録済みメモの金額が¥8,156・USD 50（#35のコピーと見られる）で不一致。¥7,347（USD 45.04）に直す。ADAMの領収書を取得してSlackに添付（取得先は未確認）"
     },
     {
       "id": "tx-20261129-0029-adam-7400",
@@ -3881,7 +4842,7 @@
       "amountYen": 7400,
       "foreignAmount": "USD 45.37",
       "content": "AI CADツール Adam（adam.new）利用料 ¥7,400（USD 45.37）",
-      "status": "メモ・証憑なし",
+      "status": "メモなし・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795879745946379",
       "drive": "なし",
       "memoKey": null,
@@ -3906,7 +4867,18 @@
       "items": [
         "品目未確認（AI CADツール Adam／adam.new の利用料と推定）"
       ],
-      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795879745946379 。登録完了にはしていない。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795879745946379 。登録完了にはしていない。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 37,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "なし",
+      "slackState": "メモなし・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモなし・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿＋証憑取得：Slackに5項目メモを投稿。ADAM AI LABSの領収書（USD 45.37）を取得してSlackに添付（取得先は未確認）"
     },
     {
       "id": "tx-20261129-0124-adam-7367",
@@ -3917,7 +4889,7 @@
       "amountYen": 7367,
       "foreignAmount": "USD 45.16",
       "content": "AI CADツール Adam（adam.new）利用料 ¥7,367（USD 45.16）",
-      "status": "メモ・証憑なし",
+      "status": "メモなし・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795883072356319",
       "drive": "なし",
       "memoKey": null,
@@ -3942,7 +4914,18 @@
       "items": [
         "品目未確認（AI CADツール Adam／adam.new の利用料と推定）"
       ],
-      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795883072356319 。登録完了にはしていない。"
+      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795883072356319 。登録完了にはしていない。",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 38,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "なし",
+      "slackState": "メモなし・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモなし・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿＋証憑取得：Slackに5項目メモを投稿。ADAM AI LABSの領収書（USD 45.16）を取得してSlackに添付（取得先は未確認）"
     },
     {
       "id": "tx-20261129-0344-nejikuru-9171",
@@ -3952,7 +4935,7 @@
       "amount": "¥9,171",
       "amountYen": 9171,
       "content": "サンコータイト Pタイプ 皿 黒 2.6×8 ×300、2.6×12 ×500、2.6×16 ×300（注文EC261129-006080160）",
-      "status": "メモ・証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795891482862799",
       "drive": "なし",
       "memoKey": null,
@@ -3981,7 +4964,18 @@
         "サンコータイト Pタイプ 皿 黒 2.6×8 ×300",
         "サンコータイト Pタイプ 皿 黒 2.6×12 ×500",
         "サンコータイト Pタイプ 皿 黒 2.6×16 ×300"
-      ]
+      ],
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 39,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑取得：ネジクル（ツルガ）注文EC261129-006080160の領収書を、納入確認後に取得し、Driveに保存してSlackに添付（台帳上は出荷済・納入待ち）"
     },
     {
       "id": "tx-20261129-0453-monotaro-2189",
@@ -3991,7 +4985,7 @@
       "amount": "¥2,189",
       "amountYen": 2189,
       "content": "ケーブルタイ 耐候 66ナイロン 3.6×150 100本入 ×10（注文書134323400047、参照番号 YUBI製造資材）",
-      "status": "登録完了",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795895582688719",
       "drive": "https://drive.google.com/file/d/1aiRhRkTfv48mwDFhKLNQpeZG1ROWbPLg/view",
       "memoKey": null,
@@ -4056,7 +5050,23 @@
       "slackReceiptObservedAt": "2026-12-02 09:17 JST",
       "slackReceiptThreadTs": "1795895582.688719",
       "slackThreadTs": "1795895582.688719",
-      "evidenceCheck": "領収証 B8685851。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥2,189。2026-12-02 09:16 JSTにDriveの証憑（https://drive.google.com/file/d/1aiRhRkTfv48mwDFhKLNQpeZG1ROWbPLg/view）をスレッド1795895582.688719へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:16 JSTに確認した。ファイル名は20261129_2189JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。"
+      "evidenceCheck": "領収証 B8685851。発行事業者は株式会社MonotaRO、登録番号 T6140001054380。税込¥2,189。2026-12-02 09:16 JSTにDriveの証憑（https://drive.google.com/file/d/1aiRhRkTfv48mwDFhKLNQpeZG1ROWbPLg/view）をスレッド1795895582.688719へ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-02 09:16 JSTに確認した。ファイル名は20261129_2189JPY_モノタロウ_領収証.pdf。メモは既にあるため登録完了。DriveのURLは変えていない。",
+      "legacyStatus": "登録完了",
+      "auditNo": 74,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261129_2189JPY_モノタロウ_領収証.pdf",
+        "url": "https://drive.google.com/file/d/1aiRhRkTfv48mwDFhKLNQpeZG1ROWbPLg/view",
+        "folder": "証憑/2026-11"
+      },
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "対応不要"
     },
     {
       "id": "tx-20261129-0503-amazon-1022",
@@ -4066,7 +5076,7 @@
       "amount": "¥1,022",
       "amountYen": 1022,
       "content": "エレコム USB3-AMB10BK microBケーブル 1m ×1（注文249-8061538-0694268）",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795896195167619",
       "drive": "https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view",
       "memoKey": null,
@@ -4112,7 +5122,23 @@
       "slackReceiptNoticeAt": "2026-12-01 09:39 JST",
       "slackReceiptPoster": "UPSIDER",
       "slackReceiptObservedAt": "2026-12-01 09:40 JST",
-      "evidenceCheck": "適格請求書 JP6CYREIMAJGKI。20261129_1022JPY_Amazon_適格請求書.pdf。内容はエレコム USB3-AMB10BK ×1。税込¥1,022。2026-12-01 09:39 JSTにYoshihiro ShibataがDrive証憑（https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-01 09:39 JST確認した（投稿者UPSIDER）。「決済メモを追加しました！」はない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。メモ初期値は変えていない。納入済（2026-11-30 配達完了）。"
+      "evidenceCheck": "適格請求書 JP6CYREIMAJGKI。20261129_1022JPY_Amazon_適格請求書.pdf。内容はエレコム USB3-AMB10BK ×1。税込¥1,022。2026-12-01 09:39 JSTにYoshihiro ShibataがDrive証憑（https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-01 09:39 JST確認した（投稿者UPSIDER）。「決済メモを追加しました！」はない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。メモ初期値は変えていない。納入済（2026-11-30 配達完了）。",
+      "legacyStatus": "メモなし",
+      "auditNo": 40,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261129_1022JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261129-0552-amazon-8442",
@@ -4122,7 +5148,7 @@
       "amount": "¥8,442",
       "amountYen": 8442,
       "content": "Polymaker HT-PLA Black 1.75mm 1kg ×3（注文249-9833194-4575002）",
-      "status": "メモなし",
+      "status": "メモなし・証憑あり／証憑ゲット済",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795899121678939",
       "drive": "https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view",
       "memoKey": null,
@@ -4168,7 +5194,23 @@
       "slackReceiptNoticeAt": "2026-12-01 09:38 JST",
       "slackReceiptPoster": "UPSIDER",
       "slackReceiptObservedAt": "2026-12-01 09:40 JST",
-      "evidenceCheck": "適格請求書 JP6CZBTQSAJGKI。20261129_8442JPY_Amazon_適格請求書.pdf。内容はPolymaker HT-PLA Black ×3。税込¥8,442。2026-12-01 09:38 JSTにYoshihiro ShibataがDrive証憑（https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-01 09:38 JST確認した（投稿者UPSIDER）。「決済メモを追加しました！」はない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。メモ初期値は変えていない。納入済（2026-11-30 配達完了）。"
+      "evidenceCheck": "適格請求書 JP6CZBTQSAJGKI。20261129_8442JPY_Amazon_適格請求書.pdf。内容はPolymaker HT-PLA Black ×3。税込¥8,442。2026-12-01 09:38 JSTにYoshihiro ShibataがDrive証憑（https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-12-01 09:38 JST確認した（投稿者UPSIDER）。「決済メモを追加しました！」はない。登録完了にはしていない。メモの完了通知はなく、未登録のまま。メモ初期値は変えていない。納入済（2026-11-30 配達完了）。",
+      "legacyStatus": "メモなし",
+      "auditNo": 41,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "あり",
+      "slackState": "メモなし・証憑あり",
+      "driveState": "証憑ゲット済",
+      "driveFile": {
+        "name": "20261129_8442JPY_Amazon_適格請求書.pdf",
+        "url": "https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view",
+        "folder": "_inbox"
+      },
+      "combinedState": "メモなし・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
     },
     {
       "id": "tx-20261129-2113-misumi-836",
@@ -4178,7 +5220,7 @@
       "amount": "¥836",
       "amountYen": 836,
       "content": "エコノミーシリーズ アジャスタボルト C-AJKTNA5-70 ×2",
-      "status": "メモ・証憑なし",
+      "status": "メモなし・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795954392806559",
       "drive": "なし",
       "memoKey": null,
@@ -4205,7 +5247,18 @@
       "orderNumber": "AB257F8931",
       "items": [
         "エコノミーシリーズ アジャスタボルト C-AJKTNA5-70 ×2"
-      ]
+      ],
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 42,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "なし",
+      "slackState": "メモなし・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモなし・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿＋証憑取得：Slackに5項目メモを投稿。ミスミ注文AB257F8931は出荷済（お届け12/02予定・納入は未確認）。納入を確認したらミスミの領収書を取得し、Driveに保存してSlackに添付"
     },
     {
       "id": "tx-20261129-2313-misumi-18491",
@@ -4215,7 +5268,7 @@
       "amount": "¥18,491",
       "amountYen": 18491,
       "content": "イグス イグリデュール G GFM-2023-07 ×41",
-      "status": "証憑なし",
+      "status": "メモあり・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795961621246919",
       "drive": "なし",
       "memoKey": null,
@@ -4259,7 +5312,18 @@
           "postedAt": "2026-11-30 05:41 JST（スレッド最終返信時刻）",
           "ts": null
         }
-      ]
+      ],
+      "legacyStatus": "証憑なし",
+      "auditNo": 43,
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "証憑待ち：ミスミ注文AB257F89D3は12/04出荷予定。領収書は全品出荷後に発行されるため、12/05以降に取得し、Driveに保存してSlackに添付"
     },
     {
       "id": "tx-20261130-0321-monotaro-5716",
@@ -4269,7 +5333,7 @@
       "amount": "¥5,716",
       "amountYen": 5716,
       "content": "PLUS ハサミ SC-350 ×1、EBIS ハサミ 59-25 ×1",
-      "status": "メモ・証憑なし",
+      "status": "メモなし・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795976510511809",
       "drive": "なし",
       "memoKey": null,
@@ -4301,7 +5365,18 @@
       "items": [
         "PLUS ハサミ SC-350 ×1",
         "EBIS ハサミ 59-25 ×1"
-      ]
+      ],
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 44,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "なし",
+      "slackState": "メモなし・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモなし・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿＋証憑取得：Slackに5項目メモを投稿。モノタロウ注文134323400048は出荷済・納入待ち。納入を確認したら領収証を取得し、Driveに保存してSlackに添付"
     },
     {
       "id": "tx-20261130-0332-monotaro-4396",
@@ -4311,7 +5386,7 @@
       "amount": "¥4,396",
       "amountYen": 4396,
       "content": "ブラザー ピータッチ ラミネートテープ TZe-261 36mm ×2",
-      "status": "メモ・証憑なし",
+      "status": "メモなし・証憑なし／証憑未ゲット",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795977143196279",
       "drive": "なし",
       "memoKey": null,
@@ -4342,7 +5417,18 @@
       "accountingTaxYen": 400,
       "items": [
         "ブラザー ピータッチ ラミネートテープ TZe-261 36mm ×2"
-      ]
+      ],
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 45,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "なし",
+      "slackState": "メモなし・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモなし・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿＋証憑取得：Slackに5項目メモを投稿。モノタロウ注文134323400049は出荷済・納入待ち。納入を確認したら領収証を取得し、Driveに保存してSlackに添付"
     },
     {
       "id": "tx-20261130-1046-rakutentravel-18180",
@@ -4352,7 +5438,7 @@
       "amount": "¥18,180",
       "amountYen": 18180,
       "content": "国内宿泊（池滝さん、大阪 SICE SI2026 12/8～12/10）",
-      "status": "メモなし",
+      "status": "メモあり・証憑あり／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1796003197.469429",
       "drive": "なし",
       "memoKey": null,
@@ -4398,7 +5484,19 @@
       "accountingAmountYen": 18180,
       "slackReceiptFile": "【楽天トラベル】国内宿泊領収書.pdf",
       "slackReceiptBody": "共通　その他　大阪SI宿泊費　池滝さん（12/8～12/10）",
-      "slackReceiptThreadTs": "1796003197.469429"
+      "slackReceiptThreadTs": "1796003197.469429",
+      "legacyStatus": "メモなし",
+      "auditNo": 46,
+      "slackMemo": "あり",
+      "slackMemoBasis": "人のメモあり：Iwasaki_BO「共通 その他 大阪SI宿泊費 池滝さん」",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモあり・証憑あり／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "anomaly": "UPSIDER未反映の可能性（人のメモのみ）",
+      "nextAction": "Drive保存：Slackに添付済みの【楽天トラベル】国内宿泊領収書.pdfをDrive 証憑/2026-11に保存。メモは人のメモ（Iwasaki_BO）のみで、UPSIDERの「決済メモを追加しました！」はない（UPSIDER未反映の可能性）"
     },
     {
       "id": "tx-20261130-1738-jrc-14320",
@@ -4408,7 +5506,7 @@
       "amount": "¥14,320",
       "amountYen": 14320,
       "content": "新幹線 スマートEX 東京→新大阪 のぞみ243号 12/1 普通車指定席 おとな1名",
-      "status": "メモ・証憑なし",
+      "status": "メモなし・証憑なし／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1796027895.531739",
       "drive": "なし",
       "memoKey": null,
@@ -4437,7 +5535,18 @@
       "slackPermalink": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739",
       "upSiderTransactionId": "710824cf-0d0e-4225-8008-3995fa460aa5",
       "eventDate": "2026-12-01 のぞみ243号 東京09:00→新大阪11:30",
-      "slackThreadTs": "1796027895.531739"
+      "slackThreadTs": "1796027895.531739",
+      "legacyStatus": "メモ・証憑なし",
+      "auditNo": 47,
+      "slackMemo": "なし",
+      "slackMemoBasis": "メモの投稿なし",
+      "slackEvidence": "なし",
+      "slackState": "メモなし・証憑なし",
+      "driveState": "証憑未ゲット",
+      "combinedState": "メモなし・証憑なし／証憑未ゲット",
+      "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "nextAction": "メモ投稿＋証憑取得：Slackに5項目メモを投稿。スマートEX（お預かり番号2004、12/1 のぞみ243号）の領収書を取得し、Driveに保存してSlackに添付（取得経路は未確認）"
     }
   ],
   "details": [],
@@ -4715,10 +5824,10 @@
     "lastSuccessfulAcquisitionMeaning": "Amazon ¥1,022（適格請求書 20261129_1022JPY_Amazon_適格請求書.pdf、請求書番号JP6CYREIMAJGKI、内容 エレコム USB3-AMB10BK ×1、https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）をDriveへ保存し、2026-12-01 09:39 JSTにYoshihiro Shibataがスレッドへ本文なしで添付した。UPSIDER「領収証を添付しました」は09:39 JSTに確認した。同じ実行でAmazon ¥8,442（適格請求書 20261129_8442JPY_Amazon_適格請求書.pdf、請求書番号JP6CZBTQSAJGKI、内容 Polymaker HT-PLA Black ×3、https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）を2026-12-01 09:38 JSTごろ本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JSTごろ確認した。「決済メモを追加しました！」はない。メモ登録はしていない。楽天トラベル ¥18,180の領収書はIwasaki_BOが2026-11-30 10:51 JSTにSlackへ添付済みで、Drive証憑URLはない。",
     "previousLastSuccessfulAcquisitionAt": "2026-11-28 09:12 JST"
   },
-  "dataAcquiredAt": "2026-12-03T00:15:00+09:00",
-  "dataAcquiredAtLabel": "ブラウザで#bo_upsiderを読み取り確認した時刻（2026-12-03 00:15 JST。確認範囲は12/02 09:00〜12/03 00:15 JST、読み取りのみ）。画面を更新した時刻やページを開いた時刻ではない。添付・メモ登録はしていない。09:00以降の新規カード決済6件はAIハンド決済用ではないため対象外。対象内の新規決済と変化はない。開いていないスレッドは未確認。",
-  "previousDataAcquiredAt": "2026-12-02T09:17:00+09:00",
-  "earlierDataAcquiredAt": "2026-12-02T05:59:00+09:00",
+  "dataAcquiredAt": "2026-12-03T00:45:00+09:00",
+  "dataAcquiredAtLabel": "ブラウザで#bo_upsiderの対象74スレッドを読み取り確認した時刻（2026-12-03 00:39〜00:45 JST、読み取りのみ）。Driveの照合は2026-12-03 00:48〜00:51 JST（仕事用Google、証憑/2026-11・_inbox・証憑台帳W列）。画面を更新した時刻やページを開いた時刻ではない。添付・メモ登録・Slack投稿はしていない。",
+  "previousDataAcquiredAt": "2026-12-03T00:15:00+09:00",
+  "earlierDataAcquiredAt": "2026-12-02T09:17:00+09:00",
   "slackReceiptAttachment": {
     "attempted": 3,
     "attached": 3,
@@ -5295,16 +6404,15 @@
       "tx-20261110-1051-github-47",
       "tx-20261111-1259-github-22"
     ],
-    "checkedAt": "2026-12-03 00:15 JST",
-    "routine": "ブラウザ確認（2026-12-03 00:15 JST）",
-    "source": "ブラウザで#bo_upsiderを確認（2026-12-03 00:15 JST読了、確認範囲は12/02 09:00〜12/03 00:15 JST、読み取りのみ）。添付・メモ登録・Slack投稿はしていない。",
+    "checkedAt": "2026-12-03 00:45 JST",
+    "routine": "ブラウザ確認（2026-12-03 00:39〜00:45 JST、対象74スレッド全件）＋Drive照合（00:48〜00:51 JST）",
+    "source": "ブラウザで#bo_upsiderの対象74スレッドを読み取り（2026-12-03 00:39〜00:45 JST）。添付・メモ登録・Slack投稿はしていない。",
     "newTransactions": 0,
     "ledgerRows": 83,
     "registeredComplete": 27,
-    "needsAction": 50,
-    "excluded": 6,
+    "needsAction": 47,
+    "excluded": 9,
     "needsActionIds": [
-      "tx-20261111-1553-amazon-0",
       "tx-20261111-2343-amazon-2399",
       "tx-20261113-1023-monotaro-1318",
       "tx-20261113-2255-wilco-20900",
@@ -5313,7 +6421,6 @@
       "tx-20261114-0426-misumi-3267",
       "tx-20261115-2123-amazon-3080",
       "tx-20261115-2134-amazon-14549",
-      "tx-20261115-2140-google-0",
       "tx-20261115-2152-switchscience-3560",
       "tx-20261115-2230-monotaro-17151",
       "tx-20261115-2231-monotaro-2198",
@@ -5331,7 +6438,6 @@
       "tx-20261119-1514-misumi-8745",
       "tx-20261119-2351-jtbamarys-8000",
       "tx-20261120-0345-adam-33246",
-      "tx-20261120-1654-paypal-0",
       "tx-20261120-1655-seeed-691525",
       "tx-20261122-1841-dhl-4500",
       "tx-20261123-0353-nejikuru-27379",
@@ -5363,7 +6469,9 @@
       "対象外（行は追加しない）：TSUTAYA ¥2（2026-12-02 21:03、南里さん決済用）。柴田 善広のAIハンド決済用ではない。",
       "対象外（行は追加しない）：TSUTAYA ¥2,524（2026-12-02 22:13、南里さん決済用）。柴田 善広のAIハンド決済用ではない。"
     ],
-    "statusChanges": [],
+    "statusChanges": [
+      "ステータス体系をSlack 4区分×Drive 2区分に変更（全74件）"
+    ],
     "savedNotAttached": [],
     "memosCreated": 0,
     "attachmentsAttempted": 0,
@@ -8247,6 +9355,169 @@
           }
         }
       }
-    }
+    },
+    "previousCheck": {
+      "checkedAt": "2026-12-03 00:15 JST",
+      "routine": "ブラウザ確認（2026-12-03 00:15 JST）",
+      "ledgerRows": 83,
+      "registeredComplete": 27,
+      "needsAction": 50
+    },
+    "excludedIds": [
+      "tx-20261102-2053-earth-23960",
+      "tx-20261104-0923-danballace-23960",
+      "tx-20261109-1754-github-392",
+      "tx-20261109-1755-github-783",
+      "tx-20261110-1051-github-47",
+      "tx-20261111-1259-github-22",
+      "tx-20261111-1553-amazon-0",
+      "tx-20261115-2140-google-0",
+      "tx-20261120-1654-paypal-0"
+    ],
+    "slackCounts": {
+      "メモあり・証憑あり": 30,
+      "メモなし・証憑あり": 25,
+      "メモあり・証憑なし": 12,
+      "メモなし・証憑なし": 7
+    },
+    "driveCounts": {
+      "証憑ゲット済": 53,
+      "証憑未ゲット": 21
+    },
+    "matrix": [
+      {
+        "slackState": "メモあり・証憑あり",
+        "driveState": "証憑ゲット済",
+        "count": 27
+      },
+      {
+        "slackState": "メモあり・証憑あり",
+        "driveState": "証憑未ゲット",
+        "count": 3
+      },
+      {
+        "slackState": "メモなし・証憑あり",
+        "driveState": "証憑ゲット済",
+        "count": 25
+      },
+      {
+        "slackState": "メモなし・証憑あり",
+        "driveState": "証憑未ゲット",
+        "count": 0
+      },
+      {
+        "slackState": "メモあり・証憑なし",
+        "driveState": "証憑ゲット済",
+        "count": 1
+      },
+      {
+        "slackState": "メモあり・証憑なし",
+        "driveState": "証憑未ゲット",
+        "count": 11
+      },
+      {
+        "slackState": "メモなし・証憑なし",
+        "driveState": "証憑ゲット済",
+        "count": 0
+      },
+      {
+        "slackState": "メモなし・証憑なし",
+        "driveState": "証憑未ゲット",
+        "count": 7
+      }
+    ]
+  },
+  "statusModel": {
+    "version": "4x2-2026-12-03",
+    "slackCheckedAt": "2026-12-03T00:45:00+09:00",
+    "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+    "slackStates": [
+      "メモあり・証憑あり",
+      "メモなし・証憑あり",
+      "メモあり・証憑なし",
+      "メモなし・証憑なし"
+    ],
+    "driveStates": [
+      "証憑ゲット済",
+      "証憑未ゲット"
+    ],
+    "matrix": [
+      {
+        "slackState": "メモあり・証憑あり",
+        "driveState": "証憑ゲット済",
+        "count": 27
+      },
+      {
+        "slackState": "メモあり・証憑あり",
+        "driveState": "証憑未ゲット",
+        "count": 3
+      },
+      {
+        "slackState": "メモなし・証憑あり",
+        "driveState": "証憑ゲット済",
+        "count": 25
+      },
+      {
+        "slackState": "メモなし・証憑あり",
+        "driveState": "証憑未ゲット",
+        "count": 0
+      },
+      {
+        "slackState": "メモあり・証憑なし",
+        "driveState": "証憑ゲット済",
+        "count": 1
+      },
+      {
+        "slackState": "メモあり・証憑なし",
+        "driveState": "証憑未ゲット",
+        "count": 11
+      },
+      {
+        "slackState": "メモなし・証憑なし",
+        "driveState": "証憑ゲット済",
+        "count": 0
+      },
+      {
+        "slackState": "メモなし・証憑なし",
+        "driveState": "証憑未ゲット",
+        "count": 7
+      }
+    ],
+    "slackCounts": {
+      "メモあり・証憑あり": 30,
+      "メモなし・証憑あり": 25,
+      "メモあり・証憑なし": 12,
+      "メモなし・証憑なし": 7
+    },
+    "driveCounts": {
+      "証憑ゲット済": 53,
+      "証憑未ゲット": 21
+    },
+    "total": 74,
+    "excluded": 9,
+    "memoRule": "Slackのスレッドにメモが見えれば「メモあり」。UPSIDERの「決済メモを追加しました！」か、人が書いたメモ本文のどちらかがあればよい。人のメモだけの行には「UPSIDER未反映の可能性」と注記する。人のメモだけを「メモなし」とした旧ルールは廃止。",
+    "evidenceRule": "Slackの「証憑あり」は、スレッドに領収書・請求書のPDF・画像が添付されていること。Driveの「証憑ゲット済」は、証憑/2026-11または_inboxに、その決済の領収書・請求書（適格請求書を含む）のPDFがあること。納品書・出荷明細書・注文確認書・購入画面の印刷は証憑に数えない。Amazon ¥2,399とAmazon ¥2,473はDriveが支払い明細書だけなので、注記を付けて「証憑ゲット済」とした。",
+    "source": "Slack：2026-12-03 00:39〜00:45 JSTにブラウザで#bo_upsiderの74スレッドを読み取りのみで確認。Drive：2026-12-03 00:48〜00:51 JSTに仕事用Googleで証憑/2026-11と_inboxのファイル一覧、証憑台帳のW列を照合（証憑/2026-12フォルダはない）。",
+    "todoIds": [
+      "tx-20261128-2137-adam-8156",
+      "tx-20261129-0029-adam-7400",
+      "tx-20261129-0124-adam-7367",
+      "tx-20261129-2113-misumi-836",
+      "tx-20261130-0321-monotaro-5716",
+      "tx-20261130-0332-monotaro-4396",
+      "tx-20261130-1738-jrc-14320",
+      "tx-20261111-2343-amazon-2399",
+      "tx-20261115-2134-amazon-14549",
+      "tx-20261117-0001-jlcpcb-25017",
+      "tx-20261118-2211-nejikuru-5782",
+      "tx-20261120-0345-adam-33246",
+      "tx-20261122-1841-dhl-4500",
+      "tx-20261123-0353-nejikuru-27379",
+      "tx-20261126-0238-nejikuru-3300",
+      "tx-20261128-2138-adam-8156",
+      "tx-20261129-0003-adam-7347",
+      "tx-20261129-0344-nejikuru-9171",
+      "tx-20261129-2313-misumi-18491"
+    ]
   }
 }

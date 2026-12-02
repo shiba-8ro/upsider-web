@@ -18,17 +18,47 @@ export function isNotOwnerStatus(status) {
   return NOT_OWNER_STATUSES.includes(status);
 }
 
+// Slackスレッドの状態（4区分）と、Driveの証憑状態（2区分）。この2軸の組み合わせを各取引のステータスにする。
+export const SLACK_STATES = ["メモあり・証憑あり", "メモなし・証憑あり", "メモあり・証憑なし", "メモなし・証憑なし"];
+export const DRIVE_STATES = ["証憑ゲット済", "証憑未ゲット"];
+export const TODO_FILTER = "要対応（Slack）";
+export const CONFIRM_ZERO_FILTER = "確認決済（¥0）";
+export const REFUND_STATUS_LABEL = "返金（メモ・証憑不要）";
+
+export function combinedState(slackState, driveState) {
+  return `${slackState}／${driveState}`;
+}
+
+export const COMBINED_STATES = SLACK_STATES.flatMap((slack) => DRIVE_STATES.map((drive) => combinedState(slack, drive)));
+
 export const FILTERS = [
   "すべて",
-  "登録完了",
-  "返金（メモ・証憑不要）",
+  TODO_FILTER,
+  ...SLACK_STATES,
+  ...DRIVE_STATES,
+  REFUND_STATUS_LABEL,
   ...NOT_OWNER_STATUSES,
-  "メモなし",
-  "証憑なし",
-  "証憑保存済・Slack未添付",
-  "メモ・証憑なし",
-  "証憑不一致",
+  CONFIRM_ZERO_FILTER,
 ];
+
+export function isInScope(tx) {
+  return Boolean(tx) && SLACK_STATES.includes(tx.slackState) && DRIVE_STATES.includes(tx.driveState);
+}
+
+export function isConfirmZero(tx) {
+  return Boolean(tx) && typeof tx.status === "string" && tx.status.startsWith("確認決済");
+}
+
+// フィルタ名で取引を選ぶ。合成ステータス・Slack区分・Drive区分・従来ステータスのどれでも引ける。
+export function matchesFilter(tx, filter) {
+  if (!tx) return false;
+  if (filter === "すべて") return true;
+  if (filter === TODO_FILTER) return isInScope(tx) && tx.slackState !== "メモあり・証憑あり";
+  if (filter === CONFIRM_ZERO_FILTER) return isConfirmZero(tx);
+  if (SLACK_STATES.includes(filter)) return tx.slackState === filter;
+  if (DRIVE_STATES.includes(filter)) return tx.driveState === filter;
+  return tx.status === filter;
+}
 
 export const COPY_SUCCESS_MS = 2000;
 
@@ -63,6 +93,10 @@ export const INSTRUCTION_TEXT_MAX = 400;
 export const SLACK_THREAD_PATTERN = /^https:\/\/app\.slack\.com\/client\/T0AS9K3390T\/C0BG07UF1EY\/thread\/C0BG07UF1EY-\d{10}\.\d{6}$/;
 
 export function statusTone(status) {
+  if (typeof status !== "string") return "neutral";
+  if (status === combinedState("メモあり・証憑あり", "証憑ゲット済") || status === "証憑ゲット済" || status === "メモあり・証憑あり") return "success";
+  if (status.startsWith("メモなし・証憑なし") || status.startsWith("メモあり・証憑なし") || status === TODO_FILTER) return "danger";
+  if (status.startsWith("メモなし・証憑あり") || status.startsWith("メモあり・証憑あり") || status === "証憑未ゲット") return "warning";
   if (status === "登録完了") return "success";
   if (status === "メモなし" || status === "証憑なし" || status === "証憑保存済・Slack未添付") return "warning";
   if (status === "メモ・証憑なし" || status === "証憑不一致") return "danger";
@@ -70,26 +104,61 @@ export function statusTone(status) {
 }
 
 export function countOf(transactions, status) {
-  return transactions.filter((tx) => tx.status === status).length;
+  return transactions.filter((tx) => matchesFilter(tx, status)).length;
 }
 
 const SHARE_RESTRICTION_ERROR = "mcp_externally_shared_channel_restricted";
 
+// 対象内（Slack 4区分×Drive 2区分）の行は「メモあり・証憑あり／証憑ゲット済」以外が要処理。
+// 返金・本人以外の課金・確認決済（¥0）は除外する。
 export function needsAction(tx) {
-  return tx.status !== "登録完了" && tx.status !== "返金（メモ・証憑不要）" && !isNotOwnerStatus(tx.status);
+  if (isInScope(tx)) return tx.status !== combinedState("メモあり・証憑あり", "証憑ゲット済");
+  if (isConfirmZero(tx)) return false;
+  return tx.status !== "登録完了" && tx.status !== REFUND_STATUS_LABEL && !isNotOwnerStatus(tx.status);
 }
 
 export function actionSummary(transactions) {
   const rows = Array.isArray(transactions) ? transactions : [];
-  const refund = rows.filter((tx) => tx.status === "返金（メモ・証憑不要）").length;
+  const refund = rows.filter((tx) => tx.status === REFUND_STATUS_LABEL).length;
   const notOwner = rows.filter((tx) => isNotOwnerStatus(tx.status)).length;
+  const confirmZero = rows.filter(isConfirmZero).length;
+  const inScope = rows.filter(isInScope);
+  const slack = {};
+  for (const state of SLACK_STATES) slack[state] = inScope.filter((tx) => tx.slackState === state).length;
   return {
     action: rows.filter(needsAction).length,
     refund,
     notOwner,
-    excluded: refund + notOwner,
-    done: rows.filter((tx) => tx.status === "登録完了").length,
+    confirmZero,
+    excluded: refund + notOwner + confirmZero,
+    done: rows.filter((tx) => (isInScope(tx) ? tx.status === combinedState("メモあり・証憑あり", "証憑ゲット済") : tx.status === "登録完了")).length,
+    inScope: inScope.length,
+    slackTodo: inScope.filter((tx) => tx.slackState !== "メモあり・証憑あり").length,
+    driveOnly: inScope.filter((tx) => tx.slackState === "メモあり・証憑あり" && tx.driveState === "証憑未ゲット").length,
+    driveMissing: inScope.filter((tx) => tx.driveState === "証憑未ゲット").length,
+    slack,
   };
+}
+
+// 4×2 の件数表。行はSlack区分、列はDrive区分。
+export function stateMatrix(transactions) {
+  const rows = (Array.isArray(transactions) ? transactions : []).filter(isInScope);
+  return SLACK_STATES.map((slack) => ({
+    slackState: slack,
+    cells: DRIVE_STATES.map((drive) => ({
+      driveState: drive,
+      count: rows.filter((tx) => tx.slackState === slack && tx.driveState === drive).length,
+    })),
+    total: rows.filter((tx) => tx.slackState === slack).length,
+  }));
+}
+
+export function todoTransactions(transactions) {
+  const rows = (Array.isArray(transactions) ? transactions : []).filter(isInScope);
+  const order = { "メモなし・証憑なし": 0, "メモあり・証憑なし": 1 };
+  return rows
+    .filter((tx) => tx.slackState in order)
+    .sort((a, b) => (order[a.slackState] - order[b.slackState]) || ((a.auditNo || 0) - (b.auditNo || 0)));
 }
 
 export function attachmentResultView(ledger) {
@@ -127,7 +196,7 @@ export function shareRestrictionRemark(tx) {
 }
 
 export function sumOf(transactions, status) {
-  const rows = status ? transactions.filter((tx) => tx.status === status) : transactions;
+  const rows = status ? transactions.filter((tx) => matchesFilter(tx, status)) : transactions;
   return rows.reduce((total, tx) => total + tx.amountYen, 0);
 }
 
@@ -139,7 +208,7 @@ export function formatYen(amount) {
 
 export function filterTransactions(transactions, filter) {
   if (filter === "すべて") return transactions.slice();
-  return transactions.filter((tx) => tx.status === filter);
+  return transactions.filter((tx) => matchesFilter(tx, filter));
 }
 
 export const MEMO_FIELDS = ["purpose", "seg1", "seg2", "category", "content"];
