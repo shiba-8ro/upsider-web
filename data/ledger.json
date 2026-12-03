@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-04T05:59:00+09:00",
+  "asOf": "2026-12-04T06:03:00+09:00",
   "title": "UPSIDERモニター",
   "summary": "AIハンド決済用カードのUPSIDERチェック結果ダッシュボード。Slackスレッドのメモ・証憑4区分と、Driveの証憑ゲット状況2区分の組み合わせで見ます。チェック実行のたびに更新します。",
-  "lead": "最新データ確認 2026-12-04 05:59 JST（Driveの_inbox処理。Slackは再読していない：最新の読み取りは2026-12-03 09:13 JST）。メモの数え方：UPSIDERのbotが「決済メモを追加しました！」と返信していればメモあり、なければメモなし（ユーザーがスレッドにメモを返信していてもbot返信がなければメモなし）。Slack：メモあり・証憑あり56件、メモなし・証憑あり4件、メモあり・証憑なし14件、メモなし・証憑なし0件。Drive：証憑ゲット済62件、証憑未ゲット12件。台帳83件（対象74件、除外9件：返金2、本人以外の課金4、確認決済¥0 3）。",
+  "lead": "最新データ確認 2026-12-04 06:03 JST（Driveの_inbox処理。Slackは再読していない：最新の読み取りは2026-12-03 09:13 JST）。メモの数え方：UPSIDERのbotが「決済メモを追加しました！」と返信していればメモあり、なければメモなし（ユーザーがスレッドにメモを返信していてもbot返信がなければメモなし）。Slack：メモあり・証憑あり56件、メモなし・証憑あり4件、メモあり・証憑なし14件、メモなし・証憑なし0件。Drive：証憑ゲット済65件、証憑未ゲット9件。台帳83件（対象74件、除外9件：返金2、本人以外の課金4、確認決済¥0 3）。",
   "callouts": [
     {
       "tone": "info",
@@ -11,7 +11,12 @@
     },
     {
       "tone": "info",
-      "lead": "今回のチェック（12/04 05:59）",
+      "lead": "今回のチェック（12/04 06:03）",
+      "body": "シバタさんがDriveの_inboxへ保存したAdam AI Labsの領収書3件を処理した（Slackは再読していない）。領収書はUSD表示のみで、USD額と決済時刻（UTC→JST）で突合した。①Receipt #1626-3519（USD 45.04、11/29 00:03 JST）→ #36 ¥7,347 → 20261129_7347JPY_ADAM_領収書.pdf。②Receipt #1886-8716（USD 45.37、11/29 00:29 JST）→ #37 ¥7,400 → 20261129_7400JPY_ADAM_領収書.pdf。③Receipt #1638-6176（USD 45.16、11/29 01:24 JST）→ #38 ¥7,367 → 20261129_7367JPY_ADAM_領収書.pdf。いずれも証憑/2026-11に保存し、証憑台帳W119〜W121を更新。T番号の記載はない（米国法人）。Slackへの添付は未実施。¥8,156の2件（#34・#35）の領収書は_inboxになく、証憑未ゲットのまま。Drive：証憑ゲット済65件、証憑未ゲット9件。"
+    },
+    {
+      "tone": "info",
+      "lead": "前回のチェック（12/04 05:59）",
       "body": "シバタさんがDriveの_inboxへ保存したモノタロウの領収証2件を処理した（Slackは再読していない）。①RC231124655.pdf（領収証 No. B8719418、注文書番号134323400048、税込¥5,716、登録番号T6140001054380）→ 20261130_5716JPY_モノタロウ_領収証.pdf、証憑/2026-11、#44に対応。②RC231124676.pdf（領収証 No. B8719417、注文書番号134323400049、税込¥4,396、登録番号T6140001054380）→ 20261130_4396JPY_モノタロウ_領収証.pdf、証憑/2026-11、#45に対応。どちらも領収日は2026-11-30、発行日は2026-12-04。他の新着ファイルはなかった。証憑台帳W124・W125に書いた。Slackへの添付はこれから行う（未添付）。組み合わせ：メモあり・証憑あり／証憑ゲット済 56件、メモあり・証憑あり／証憑未ゲット 0件、メモなし・証憑あり／証憑ゲット済 4件、メモなし・証憑あり／証憑未ゲット 0件、メモあり・証憑なし／証憑ゲット済 2件、メモあり・証憑なし／証憑未ゲット 12件、メモなし・証憑なし／証憑ゲット済 0件、メモなし・証憑なし／証憑未ゲット 0件。証憑未ゲットは12件：JLCPCB ¥25,017、ネジクル ¥5,782、ネジクル ¥27,379、ネジクル ¥3,300、ADAM AI LABS ¥8,156、ADAM AI LABS ¥8,156、ADAM AI LABS ¥7,347、ADAM AI LABS ¥7,400、ADAM AI LABS ¥7,367、ネジクル ¥9,171、ミスミ ¥18,491、スマートEX ¥14,320。メモ登録・Slack投稿はしていない。"
     },
     {
@@ -5185,9 +5190,9 @@
       "amountYen": 7347,
       "foreignAmount": "USD 45.04",
       "content": "AI CADツール Adam（adam.new）利用料 ¥7,347（USD 45.04）",
-      "status": "メモあり・証憑なし／証憑未ゲット",
+      "status": "メモあり・証憑なし／証憑ゲット済",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795878206862509",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1cmuCxh39AzPLDt_bKhhJOGbXbWOA9Pjx/view",
       "memoKey": null,
       "detailSection": false,
       "upSiderTransactionId": "d297c49f-7e1b-45b1-98d8-82aa8887e53e",
@@ -5205,24 +5210,24 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-11-29 09:10 JST",
+      "statusUpdatedAt": "2026-12-04 06:03 JST",
       "ledgerId": "TX-20261128-ADM-004",
       "items": [
         "品目未確認（AI CADツール Adam／adam.new の利用料と推定）"
       ],
-      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795878206862509 。登録完了にはしていない。",
+      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑は2026-12-04に保存済み（20261129_7347JPY_ADAM_領収書.pdf）。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795878206862509 。登録完了にはしていない。",
       "legacyStatus": "メモ・証憑なし",
       "auditNo": 36,
       "slackMemo": "あり",
       "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
       "slackEvidence": "なし",
       "slackState": "メモあり・証憑なし",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑なし／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T03:09:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
+      "driveCheckedAt": "2026-12-04T06:03:00+09:00",
       "anomaly": "登録済みメモの金額が¥8,156／USD 50で、この決済（¥7,347／USD 45.04）と不一致",
-      "nextAction": "メモ修正＋証憑取得：登録済みメモの金額が¥8,156・USD 50（#35のコピーと見られる）で不一致。¥7,347（USD 45.04）に直す。ADAMの領収書を取得してSlackに添付（取得先は未確認）",
+      "nextAction": "Slack添付：Driveの 20261129_7347JPY_ADAM_領収書.pdf（Adam AI Labs, Inc Receipt #1626-3519、USD 45.04）をスレッドに添付",
       "memoEvidence": [
         {
           "postedBy": "UPSIDER",
@@ -5231,7 +5236,16 @@
           "notice": "決済メモを追加しました！",
           "observedAt": "2026-12-03 01:53 JST"
         }
-      ]
+      ],
+      "driveFile": {
+        "name": "20261129_7347JPY_ADAM_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1cmuCxh39AzPLDt_bKhhJOGbXbWOA9Pjx/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "Adam AI Labs, IncのReceipt #1626-3519（USD 45.04、Auto-reload usage credits、支払日 2026-11-28 15:03:25 UTC（11/29 00:03:25 JST）、カード末尾1184、Stripe発行）。領収書にUSD表示のみで円額・T番号の記載なし。USD額と決済時刻でこの取引と突合。ユーザーが2026-12-04にDriveの_inboxへ保存した（元ファイル名 Your Adam AI Labs, Inc receipt #1626-3519.pdf）ものを、2026-12-04 06:03 JSTに証憑/2026-11へ改名して移動",
+      "issuer": "Adam AI Labs, Inc（米国、T番号なし）",
+      "evidenceType": "領収書",
+      "receiptNumber": "1626-3519"
     },
     {
       "id": "tx-20261129-0029-adam-7400",
@@ -5242,9 +5256,9 @@
       "amountYen": 7400,
       "foreignAmount": "USD 45.37",
       "content": "AI CADツール Adam（adam.new）利用料 ¥7,400（USD 45.37）",
-      "status": "メモあり・証憑なし／証憑未ゲット",
+      "status": "メモあり・証憑なし／証憑ゲット済",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795879745946379",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1OnZctjNZd0zoZMMvsW0czFoH-kxQYpUt/view",
       "memoKey": null,
       "detailSection": false,
       "upSiderTransactionId": "fbe3ec6b-a888-44dc-8bf7-7b2a2f7a698a",
@@ -5262,23 +5276,23 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-12-03 01:53 JST",
+      "statusUpdatedAt": "2026-12-04 06:03 JST",
       "ledgerId": "TX-20261128-ADM-005",
       "items": [
         "品目未確認（AI CADツール Adam／adam.new の利用料と推定）"
       ],
-      "statusReason": "要処理（Slackに証憑未添付）。「領収証を添付しました」はない。UPSIDERの「決済メモを追加しました！」は2026-12-03 01:37〜01:42 JSTに追加され、01:53 JSTの読み取りで確認した。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795879745946379 。登録完了にはしていない。",
+      "statusReason": "要処理（Slackに証憑未添付）。「領収証を添付しました」はない。UPSIDERの「決済メモを追加しました！」は2026-12-03 01:37〜01:42 JSTに追加され、01:53 JSTの読み取りで確認した。Drive証憑は2026-12-04に保存済み（20261129_7400JPY_ADAM_領収書.pdf）。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795879745946379 。登録完了にはしていない。",
       "legacyStatus": "証憑なし",
       "auditNo": 37,
       "slackMemo": "あり",
       "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
       "slackEvidence": "なし",
       "slackState": "メモあり・証憑なし",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑なし／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T03:09:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "証憑取得：ADAM AI LABSの領収書（USD 45.37）を取得してSlackに添付（取得先は未確認）",
+      "driveCheckedAt": "2026-12-04T06:03:00+09:00",
+      "nextAction": "Slack添付：Driveの 20261129_7400JPY_ADAM_領収書.pdf（Adam AI Labs, Inc Receipt #1886-8716、USD 45.37）をスレッドに添付",
       "memoEvidence": [
         {
           "postedBy": "UPSIDER",
@@ -5287,7 +5301,16 @@
           "notice": "決済メモを追加しました！",
           "observedAt": "2026-12-03 01:53 JST"
         }
-      ]
+      ],
+      "driveFile": {
+        "name": "20261129_7400JPY_ADAM_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1OnZctjNZd0zoZMMvsW0czFoH-kxQYpUt/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "Adam AI Labs, IncのReceipt #1886-8716（USD 45.37、Auto-reload usage credits、支払日 2026-11-28 15:29:04 UTC（11/29 00:29:04 JST）、カード末尾1184、Stripe発行）。領収書にUSD表示のみで円額・T番号の記載なし。USD額と決済時刻でこの取引と突合。ユーザーが2026-12-04にDriveの_inboxへ保存した（元ファイル名 Your Adam AI Labs, Inc receipt #1886-8716.pdf）ものを、2026-12-04 06:03 JSTに証憑/2026-11へ改名して移動",
+      "issuer": "Adam AI Labs, Inc（米国、T番号なし）",
+      "evidenceType": "領収書",
+      "receiptNumber": "1886-8716"
     },
     {
       "id": "tx-20261129-0124-adam-7367",
@@ -5298,9 +5321,9 @@
       "amountYen": 7367,
       "foreignAmount": "USD 45.16",
       "content": "AI CADツール Adam（adam.new）利用料 ¥7,367（USD 45.16）",
-      "status": "メモあり・証憑なし／証憑未ゲット",
+      "status": "メモあり・証憑なし／証憑ゲット済",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795883072356319",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1VXphAHM_5l8vsMcGEcCtFQL5hrscDJW-/view",
       "memoKey": null,
       "detailSection": false,
       "upSiderTransactionId": "90a13302-5516-488b-aa6e-736cf74d26ae",
@@ -5318,23 +5341,23 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-12-03 01:53 JST",
+      "statusUpdatedAt": "2026-12-04 06:03 JST",
       "ledgerId": "TX-20261128-ADM-006",
       "items": [
         "品目未確認（AI CADツール Adam／adam.new の利用料と推定）"
       ],
-      "statusReason": "要処理（Slackに証憑未添付）。「領収証を添付しました」はない。UPSIDERの「決済メモを追加しました！」は2026-12-03 01:37〜01:42 JSTに追加され、01:53 JSTの読み取りで確認した。Drive証憑はない。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795883072356319 。登録完了にはしていない。",
+      "statusReason": "要処理（Slackに証憑未添付）。「領収証を添付しました」はない。UPSIDERの「決済メモを追加しました！」は2026-12-03 01:37〜01:42 JSTに追加され、01:53 JSTの読み取りで確認した。Drive証憑は2026-12-04に保存済み（20261129_7367JPY_ADAM_領収書.pdf）。注文番号はない。品目は未確認（AI CADツール Adam／adam.new の利用料と推定）。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795883072356319 。登録完了にはしていない。",
       "legacyStatus": "証憑なし",
       "auditNo": 38,
       "slackMemo": "あり",
       "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
       "slackEvidence": "なし",
       "slackState": "メモあり・証憑なし",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑なし／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T03:09:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "証憑取得：ADAM AI LABSの領収書（USD 45.16）を取得してSlackに添付（取得先は未確認）",
+      "driveCheckedAt": "2026-12-04T06:03:00+09:00",
+      "nextAction": "Slack添付：Driveの 20261129_7367JPY_ADAM_領収書.pdf（Adam AI Labs, Inc Receipt #1638-6176、USD 45.16）をスレッドに添付",
       "memoEvidence": [
         {
           "postedBy": "UPSIDER",
@@ -5343,7 +5366,16 @@
           "notice": "決済メモを追加しました！",
           "observedAt": "2026-12-03 01:53 JST"
         }
-      ]
+      ],
+      "driveFile": {
+        "name": "20261129_7367JPY_ADAM_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1VXphAHM_5l8vsMcGEcCtFQL5hrscDJW-/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "Adam AI Labs, IncのReceipt #1638-6176（USD 45.16、Auto-reload usage credits、支払日 2026-11-28 16:24:31 UTC（11/29 01:24:31 JST）、カード末尾1184、Stripe発行）。領収書にUSD表示のみで円額・T番号の記載なし。USD額と決済時刻でこの取引と突合。ユーザーが2026-12-04にDriveの_inboxへ保存した（元ファイル名 Your Adam AI Labs, Inc receipt #1638-6176.pdf）ものを、2026-12-04 06:03 JSTに証憑/2026-11へ改名して移動",
+      "issuer": "Adam AI Labs, Inc（米国、T番号なし）",
+      "evidenceType": "領収書",
+      "receiptNumber": "1638-6176"
     },
     {
       "id": "tx-20261129-0344-nejikuru-9171",
@@ -6360,10 +6392,10 @@
     "lastSuccessfulAcquisitionMeaning": "Amazon ¥1,022（適格請求書 20261129_1022JPY_Amazon_適格請求書.pdf、請求書番号JP6CYREIMAJGKI、内容 エレコム USB3-AMB10BK ×1、https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）をDriveへ保存し、2026-12-01 09:39 JSTにYoshihiro Shibataがスレッドへ本文なしで添付した。UPSIDER「領収証を添付しました」は09:39 JSTに確認した。同じ実行でAmazon ¥8,442（適格請求書 20261129_8442JPY_Amazon_適格請求書.pdf、請求書番号JP6CZBTQSAJGKI、内容 Polymaker HT-PLA Black ×3、https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）を2026-12-01 09:38 JSTごろ本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JSTごろ確認した。「決済メモを追加しました！」はない。メモ登録はしていない。楽天トラベル ¥18,180の領収書はIwasaki_BOが2026-11-30 10:51 JSTにSlackへ添付済みで、Drive証憑URLはない。",
     "previousLastSuccessfulAcquisitionAt": "2026-11-28 09:12 JST"
   },
-  "dataAcquiredAt": "2026-12-04T05:59:00+09:00",
-  "dataAcquiredAtLabel": "Driveの_inbox処理（モノタロウ領収証2件の移動と証憑台帳W124・W125の更新）は2026-12-04 05:59 JST（仕事用Google）。ブラウザで#bo_upsiderを読み取り確認した最新の時刻は2026-12-03 09:13 JST（今回は再読していない）。画面を更新した時刻やページを開いた時刻ではない。メモ登録・Slack投稿はしていない。",
-  "previousDataAcquiredAt": "2026-12-03T09:13:00+09:00",
-  "earlierDataAcquiredAt": "2026-12-03T03:30:00+09:00",
+  "dataAcquiredAt": "2026-12-04T06:03:00+09:00",
+  "dataAcquiredAtLabel": "Driveの_inbox処理（Adam領収書3件の移動と証憑台帳W119〜W121の更新）は2026-12-04 06:03 JST（仕事用Google）。ブラウザで#bo_upsiderを読み取り確認した最新の時刻は2026-12-03 09:13 JST（今回は再読していない）。画面を更新した時刻やページを開いた時刻ではない。メモ登録・Slack投稿はしていない。",
+  "previousDataAcquiredAt": "2026-12-04T05:59:00+09:00",
+  "earlierDataAcquiredAt": "2026-12-03T09:13:00+09:00",
   "slackReceiptAttachment": {
     "attempted": 3,
     "attached": 3,
@@ -7014,9 +7046,9 @@
       "tx-20261110-1051-github-47",
       "tx-20261111-1259-github-22"
     ],
-    "checkedAt": "2026-12-04 05:59 JST",
-    "routine": "Drive確認（2026-12-04 05:59 JST）：_inboxの新規証憑2件（モノタロウ領収証）を処理。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。",
-    "source": "Driveは2026-12-04 05:59 JSTに仕事用Googleで処理。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。メモ登録・Slack投稿はしていない。",
+    "checkedAt": "2026-12-04 06:03 JST",
+    "routine": "Drive確認（2026-12-04 06:03 JST）：_inboxの新規証憑3件（Adam領収書）を処理。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。",
+    "source": "Driveは2026-12-04 06:03 JSTに仕事用Googleで処理。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。メモ登録・Slack投稿はしていない。",
     "newTransactions": 0,
     "ledgerRows": 83,
     "registeredComplete": 56,
@@ -7057,7 +7089,8 @@
       "2026-12-03 03:21 JST：_inboxの証憑を処理。#25 ADAM ¥33,246を証憑ゲット済にした（領収書と請求書）",
       "2026-12-03 03:30 JST：5件（#1 Amazon ¥2,399、#8 Amazon ¥14,549、#27 DHL ¥4,500、#42 ミスミ ¥836、#25 ADAM ¥33,246）にSlackの証憑添付を確認し、メモあり・証憑なしからメモあり・証憑ありにした",
       "2026-12-03 09:13 JST：読み取りのみ。新しい投稿・返信・証憑はなく、対象外の追加もステータス変化もなし",
-      "2026-12-04 05:59 JST：_inboxのモノタロウ領収証2件を処理。#44 モノタロウ ¥5,716と#45 モノタロウ ¥4,396を証憑ゲット済にした"
+      "2026-12-04 05:59 JST：_inboxのモノタロウ領収証2件を処理。#44 モノタロウ ¥5,716と#45 モノタロウ ¥4,396を証憑ゲット済にした",
+      "2026-12-04 06:03 JST：_inboxのAdam領収書3件を処理。#36 ADAM ¥7,347・#37 ADAM ¥7,400・#38 ADAM ¥7,367を証憑ゲット済にした"
     ],
     "savedNotAttached": [],
     "memosCreated": 0,
@@ -10017,7 +10050,7 @@
   "statusModel": {
     "version": "4x2-2026-12-03",
     "slackCheckedAt": "2026-12-03T03:27:00+09:00",
-    "driveCheckedAt": "2026-12-04T05:59:00+09:00",
+    "driveCheckedAt": "2026-12-04T06:03:00+09:00",
     "slackStates": [
       "メモあり・証憑あり",
       "メモなし・証憑あり",
@@ -10052,12 +10085,12 @@
       {
         "slackState": "メモあり・証憑なし",
         "driveState": "証憑ゲット済",
-        "count": 2
+        "count": 5
       },
       {
         "slackState": "メモあり・証憑なし",
         "driveState": "証憑未ゲット",
-        "count": 12
+        "count": 9
       },
       {
         "slackState": "メモなし・証憑なし",
@@ -10077,14 +10110,14 @@
       "メモなし・証憑なし": 0
     },
     "driveCounts": {
-      "証憑ゲット済": 62,
-      "証憑未ゲット": 12
+      "証憑ゲット済": 65,
+      "証憑未ゲット": 9
     },
     "total": 74,
     "excluded": 9,
     "memoRule": "Slackのスレッドに、UPSIDERのbotが「決済メモを追加しました！」と返信していれば「メモあり」。この返信がなければ「メモなし」。ユーザーがスレッドにメモを返信していても、botの返信がなければメモなし（2026-12-03 01:45のシバタさん指示）。",
     "evidenceRule": "Slackの「証憑あり」は、UPSIDERのbotが「領収証を添付しました」と返信していること。Driveの「証憑ゲット済」は、証憑/2026-11または_inboxに、その決済の領収書・請求書（適格請求書を含む）のPDFがあること。納品書・出荷明細書・注文確認書・購入画面の印刷は証憑に数えない。Amazon ¥2,399・¥2,473・¥14,549はDriveが支払い明細書だけ（適格請求書ではない）なので、注記を付けて「証憑ゲット済」とした。",
-    "source": "Slack：2026-12-03 03:09 JSTにブラウザで#bo_upsiderの1〜47番のスレッドを読み取りのみで再確認（メモは、botの「決済メモを追加しました！」の返信だけをメモありに数える）。03:22〜03:27 JSTにブラウザで5スレッド（Amazon ¥2,399、Amazon ¥14,549、DHL ¥4,500、ミスミ ¥836、ADAM ¥33,246）へ領収書を添付し、UPSIDERの「領収証を添付しました」を各スレッドで確認した。48〜74番（登録完了）は00:39〜00:45 JSTの読み取りを継続使用し、再読していない。Drive：2026-12-03 03:21 JSTに_inboxのAdam領収書・請求書を証憑/2026-11へ移動（前回 03:12 JSTはミスミ・Amazonの保存、01:45 JSTはDHLの保存）。 Drive：2026-12-04 05:59 JSTに、ユーザーが_inboxへ保存したモノタロウの領収証2件（注文134323400048 ¥5,716、134323400049 ¥4,396）を証憑/2026-11へ改名して移動し、証憑台帳W124・W125に書いた。",
+    "source": "Slack：2026-12-03 03:09 JSTにブラウザで#bo_upsiderの1〜47番のスレッドを読み取りのみで再確認（メモは、botの「決済メモを追加しました！」の返信だけをメモありに数える）。03:22〜03:27 JSTにブラウザで5スレッド（Amazon ¥2,399、Amazon ¥14,549、DHL ¥4,500、ミスミ ¥836、ADAM ¥33,246）へ領収書を添付し、UPSIDERの「領収証を添付しました」を各スレッドで確認した。48〜74番（登録完了）は00:39〜00:45 JSTの読み取りを継続使用し、再読していない。Drive：2026-12-03 03:21 JSTに_inboxのAdam領収書・請求書を証憑/2026-11へ移動（前回 03:12 JSTはミスミ・Amazonの保存、01:45 JSTはDHLの保存）。 Drive：2026-12-04 05:59 JSTに、ユーザーが_inboxへ保存したモノタロウの領収証2件（注文134323400048 ¥5,716、134323400049 ¥4,396）を証憑/2026-11へ改名して移動し、証憑台帳W124・W125に書いた。 Drive：2026-12-04 06:03 JSTに、ユーザーが_inboxへ保存したAdam領収書3件（#1626-3519 USD 45.04→¥7,347、#1886-8716 USD 45.37→¥7,400、#1638-6176 USD 45.16→¥7,367）を証憑/2026-11へ改名して移動し、証憑台帳W119〜W121に書いた。¥8,156の2件の領収書は_inboxになかった。",
     "todoIds": [
       "tx-20261117-0001-jlcpcb-25017",
       "tx-20261118-2211-nejikuru-5782",
