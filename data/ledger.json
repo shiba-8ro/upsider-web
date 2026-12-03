@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-04T06:03:00+09:00",
+  "asOf": "2026-12-04T06:06:00+09:00",
   "title": "UPSIDERモニター",
   "summary": "AIハンド決済用カードのUPSIDERチェック結果ダッシュボード。Slackスレッドのメモ・証憑4区分と、Driveの証憑ゲット状況2区分の組み合わせで見ます。チェック実行のたびに更新します。",
-  "lead": "最新データ確認 2026-12-04 06:03 JST（Driveの_inbox処理。Slackは再読していない：最新の読み取りは2026-12-03 09:13 JST）。メモの数え方：UPSIDERのbotが「決済メモを追加しました！」と返信していればメモあり、なければメモなし（ユーザーがスレッドにメモを返信していてもbot返信がなければメモなし）。Slack：メモあり・証憑あり56件、メモなし・証憑あり4件、メモあり・証憑なし14件、メモなし・証憑なし0件。Drive：証憑ゲット済65件、証憑未ゲット9件。台帳83件（対象74件、除外9件：返金2、本人以外の課金4、確認決済¥0 3）。",
+  "lead": "最新データ確認 2026-12-04 06:06 JST（Driveの_inbox処理。Slackは再読していない：最新の読み取りは2026-12-03 09:13 JST）。メモの数え方：UPSIDERのbotが「決済メモを追加しました！」と返信していればメモあり、なければメモなし（ユーザーがスレッドにメモを返信していてもbot返信がなければメモなし）。Slack：メモあり・証憑あり56件、メモなし・証憑あり4件、メモあり・証憑なし14件、メモなし・証憑なし0件。Drive：証憑ゲット済69件、証憑未ゲット5件。台帳83件（対象74件、除外9件：返金2、本人以外の課金4、確認決済¥0 3）。",
   "callouts": [
     {
       "tone": "info",
@@ -11,7 +11,12 @@
     },
     {
       "tone": "info",
-      "lead": "今回のチェック（12/04 06:03）",
+      "lead": "今回のチェック（12/04 06:06）",
+      "body": "シバタさんがDriveの_inboxへ保存したネジクル（株式会社ツルガ）の納品書 兼 領収書を処理した（保留解除。Slackは再読していない）。金額と請求書番号の日付で突合した。#21 ¥5,782（EC261118-003952982）→ 20261118_5782JPY_ネジクル_領収書.pdf。#28 ¥27,379（EC261123-004790140）→ 20261123_27379JPY_ネジクル_領収書.pdf。#31 ¥3,300（EC261126-005510194）→ 20261126_3300JPY_ネジクル_領収書.pdf（同内容が2通あり、新しい方を採用。古い方は共有ファイルのためゴミ箱へ移せず_inboxに残っている）。#39 ¥9,171（EC261129-006080160）→ 20261129_9171JPY_ネジクル_領収書.pdf。いずれも登録番号T9122001004975、証憑/2026-11に保存、証憑台帳を更新。Slackへの添付は未実施。Drive：証憑ゲット済69件、証憑未ゲット5件（JLCPCB、ADAM ¥8,156×2、ミスミ ¥18,491、スマートEX）。"
+    },
+    {
+      "tone": "info",
+      "lead": "前回のチェック（12/04 06:03）",
       "body": "シバタさんがDriveの_inboxへ保存したAdam AI Labsの領収書3件を処理した（Slackは再読していない）。領収書はUSD表示のみで、USD額と決済時刻（UTC→JST）で突合した。①Receipt #1626-3519（USD 45.04、11/29 00:03 JST）→ #36 ¥7,347 → 20261129_7347JPY_ADAM_領収書.pdf。②Receipt #1886-8716（USD 45.37、11/29 00:29 JST）→ #37 ¥7,400 → 20261129_7400JPY_ADAM_領収書.pdf。③Receipt #1638-6176（USD 45.16、11/29 01:24 JST）→ #38 ¥7,367 → 20261129_7367JPY_ADAM_領収書.pdf。いずれも証憑/2026-11に保存し、証憑台帳W119〜W121を更新。T番号の記載はない（米国法人）。Slackへの添付は未実施。¥8,156の2件（#34・#35）の領収書は_inboxになく、証憑未ゲットのまま。Drive：証憑ゲット済65件、証憑未ゲット9件。"
     },
     {
@@ -3633,9 +3638,9 @@
       "amount": "¥5,782",
       "amountYen": 5782,
       "content": "花ボルト 黒 3×12（C0002F110030012003）×100",
-      "status": "メモあり・証憑なし／証憑未ゲット",
+      "status": "メモあり・証憑なし／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795007515.663979",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1SQIrf_Dge4BUu7XxwSib-CdPDECmXf9F/view",
       "memoKey": null,
       "detailSection": false,
       "upSiderTransactionId": "410abe0e-c611-469b-a370-6d0218586a7b",
@@ -3653,7 +3658,7 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-11-19 09:20 JST",
+      "statusUpdatedAt": "2026-12-04 06:06 JST",
       "ledgerId": "TX-20261118-TRG-001",
       "orderNumber": "EC261118-003952982",
       "items": [
@@ -3661,18 +3666,18 @@
       ],
       "deliveryStatus": "受付・未出荷",
       "slackThreadTs": "1795007515.663979",
-      "statusReason": "要処理（メモ未登録・証憑未取得、未出荷）。返信は0件。決済メモも領収証もない。注文EC261118-003952982。株式会社ツルガ「ネジクル」、登録番号T9122001004975。税込¥5,782（税抜¥5,256、消費税¥526）。受付・未出荷。",
+      "statusReason": "要処理（メモ未登録・証憑未取得、未出荷）。返信は0件。決済メモも領収証もない。注文EC261118-003952982。株式会社ツルガ「ネジクル」、登録番号T9122001004975。税込¥5,782（税抜¥5,256、消費税¥526）。受付・未出荷。 Drive証憑は2026-12-04に保存済み（20261118_5782JPY_ネジクル_領収書.pdf）。",
       "legacyStatus": "メモ・証憑なし",
       "auditNo": 21,
       "slackMemo": "あり",
       "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
       "slackEvidence": "なし",
       "slackState": "メモあり・証憑なし",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑なし／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T03:09:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "証憑取得：ネジクル（ツルガ）注文EC261118-003952982の領収書を取得し、Driveに保存してSlackに添付（出荷明細書は受領済み・納入は要確認）",
+      "driveCheckedAt": "2026-12-04T06:06:00+09:00",
+      "nextAction": "Slack添付：Driveの 20261118_5782JPY_ネジクル_領収書.pdf（ネジクル納品書 兼 領収書、注文EC261118-003952982、登録番号T9122001004975）をスレッドに添付",
       "memoEvidence": [
         {
           "postedBy": "UPSIDER",
@@ -3681,7 +3686,17 @@
           "notice": "決済メモを追加しました！",
           "observedAt": "2026-12-03 01:53 JST"
         }
-      ]
+      ],
+      "driveFile": {
+        "name": "20261118_5782JPY_ネジクル_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1SQIrf_Dge4BUu7XxwSib-CdPDECmXf9F/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "株式会社ツルガ(ネジクル)の納品書 兼 領収書（請求書番号EC261118-003952982、取引年月日2026-11-19、税込¥5,782（税抜¥5,256・消費税¥526）、登録番号T9122001004975、宛名 株式会社Algomatic Dynamics 柴田 善広様、GMOクレジットカード）。ユーザーが2026-12-04にDriveの_inboxへ保存した（元ファイル名 納品書 兼 領収書.pdf）ものを、2026-12-04 06:06 JSTに証憑/2026-11へ改名して移動。金額と請求書番号の日付で突合",
+      "issuer": "株式会社ツルガ（ネジクル）（登録番号T9122001004975）",
+      "qualifiedInvoiceNumber": "T9122001004975",
+      "evidenceType": "納品書 兼 領収書",
+      "receiptNumber": "EC261118-003952982"
     },
     {
       "id": "tx-20261118-2234-misumi-5984",
@@ -4334,9 +4349,9 @@
       "amount": "¥27,379",
       "amountYen": 27379,
       "content": "サンコータイト Pタイプ トラス 黒 2.3×8 ×8,000、十字穴付トラス小ねじ 黒 2.3×6 ×1,000",
-      "status": "メモあり・証憑なし／証憑未ゲット",
+      "status": "メモあり・証憑なし／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795373587.639099",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1UJo2i7vcyeDtLRXeJmOqqXs6WEzWOt4F/view",
       "memoKey": null,
       "detailSection": false,
       "memoStatus": "あり",
@@ -4353,7 +4368,7 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-11-23 09:24 JST",
+      "statusUpdatedAt": "2026-12-04 06:06 JST",
       "ledgerId": "TX-20261123-TRG-001",
       "orderNumber": "EC261123-004790140",
       "items": [
@@ -4363,18 +4378,18 @@
       "deliveryStatus": "出荷済（11/24ツルガ出荷明細書受領・納入未確認）",
       "slackThreadTs": "1795373587.639099",
       "slackReplyCount": 0,
-      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号EC261123-004790140。サンコータイト Pタイプ トラス 黒 2.3×8 ×8,000、十字穴付トラス小ねじ 黒 2.3×6 ×1,000。",
+      "statusReason": "要処理（メモ未登録・証憑未取得）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。注文番号EC261123-004790140。サンコータイト Pタイプ トラス 黒 2.3×8 ×8,000、十字穴付トラス小ねじ 黒 2.3×6 ×1,000。 Drive証憑は2026-12-04に保存済み（20261123_27379JPY_ネジクル_領収書.pdf）。",
       "legacyStatus": "メモ・証憑なし",
       "auditNo": 28,
       "slackMemo": "あり",
       "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
       "slackEvidence": "なし",
       "slackState": "メモあり・証憑なし",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑なし／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T03:09:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "証憑取得：ネジクル（ツルガ）注文EC261123-004790140の領収書を取得し、Driveに保存してSlackに添付（出荷明細書は受領済み・納入は要確認）",
+      "driveCheckedAt": "2026-12-04T06:06:00+09:00",
+      "nextAction": "Slack添付：Driveの 20261123_27379JPY_ネジクル_領収書.pdf（ネジクル納品書 兼 領収書、注文EC261123-004790140、登録番号T9122001004975）をスレッドに添付",
       "memoEvidence": [
         {
           "postedBy": "UPSIDER",
@@ -4383,7 +4398,17 @@
           "notice": "決済メモを追加しました！",
           "observedAt": "2026-12-03 01:53 JST"
         }
-      ]
+      ],
+      "driveFile": {
+        "name": "20261123_27379JPY_ネジクル_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1UJo2i7vcyeDtLRXeJmOqqXs6WEzWOt4F/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "株式会社ツルガ(ネジクル)の納品書 兼 領収書（請求書番号EC261123-004790140、取引年月日2026-11-24、税込¥27,379（税抜¥24,890・消費税¥2,489）、登録番号T9122001004975、宛名 株式会社Algomatic Dynamics 柴田 善広様、GMOクレジットカード）。ユーザーが2026-12-04にDriveの_inboxへ保存した（元ファイル名 納品書 兼 領収書1.pdf）ものを、2026-12-04 06:06 JSTに証憑/2026-11へ改名して移動。金額と請求書番号の日付で突合",
+      "issuer": "株式会社ツルガ（ネジクル）（登録番号T9122001004975）",
+      "qualifiedInvoiceNumber": "T9122001004975",
+      "evidenceType": "納品書 兼 領収書",
+      "receiptNumber": "EC261123-004790140"
     },
     {
       "id": "tx-20261124-1730-monotaro-27779",
@@ -4750,9 +4775,9 @@
       "amount": "¥3,300",
       "amountYen": 3300,
       "content": "サンコータイト Pタイプ 皿 黒 2.6×8 ×76 ほか計6品目",
-      "status": "メモあり・証憑なし／証憑未ゲット",
+      "status": "メモあり・証憑なし／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1795628307.043349",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1Jc5fOKmQvljxS8TH-jUVR2B3IAqxm5sj/view",
       "memoKey": null,
       "detailSection": false,
       "upSiderTransactionId": "91cef89e-f5c6-4c5d-b558-14c06945e572",
@@ -4770,7 +4795,7 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-11-26 09:25 JST",
+      "statusUpdatedAt": "2026-12-04 06:06 JST",
       "ledgerId": "TX-20261126-TRG-001",
       "orderNumber": "EC261126-005510194",
       "items": [
@@ -4784,18 +4809,18 @@
       "deliveryStatus": "出荷済（11/26出荷、ゆうパック144947082545）・納入待ち",
       "slackThreadTs": "1795628307.043349",
       "slackReplyCount": 0,
-      "statusReason": "要処理（メモ未登録・証憑未取得、未出荷）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。注文番号EC261126-005510194。サンコータイト Pタイプ 皿 黒 2.6×8 ×76 ほか計6品目。受付・未出荷。",
+      "statusReason": "要処理（メモ未登録・証憑未取得、未出荷）。返信は0件。決済メモも領収証もない。「決済メモを追加しました！」も「領収証を添付しました」もない。注文番号EC261126-005510194。サンコータイト Pタイプ 皿 黒 2.6×8 ×76 ほか計6品目。受付・未出荷。 Drive証憑は2026-12-04に保存済み（20261126_3300JPY_ネジクル_領収書.pdf）。",
       "legacyStatus": "メモ・証憑なし",
       "auditNo": 31,
       "slackMemo": "あり",
       "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
       "slackEvidence": "なし",
       "slackState": "メモあり・証憑なし",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑なし／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T03:09:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "証憑取得：ネジクル（ツルガ）注文EC261126-005510194の領収書を、納入確認後に取得し、Driveに保存してSlackに添付（11/26出荷・ゆうパック144947082545）",
+      "driveCheckedAt": "2026-12-04T06:06:00+09:00",
+      "nextAction": "Slack添付：Driveの 20261126_3300JPY_ネジクル_領収書.pdf（ネジクル納品書 兼 領収書、注文EC261126-005510194、登録番号T9122001004975）をスレッドに添付",
       "memoEvidence": [
         {
           "postedBy": "UPSIDER",
@@ -4804,7 +4829,17 @@
           "notice": "決済メモを追加しました！",
           "observedAt": "2026-12-03 01:53 JST"
         }
-      ]
+      ],
+      "driveFile": {
+        "name": "20261126_3300JPY_ネジクル_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1Jc5fOKmQvljxS8TH-jUVR2B3IAqxm5sj/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "株式会社ツルガ(ネジクル)の納品書 兼 領収書（請求書番号EC261126-005510194、取引年月日2026-11-26、税込¥3,300（税抜¥3,000・消費税¥300）、登録番号T9122001004975、宛名 株式会社Algomatic Dynamics 柴田 善広様、GMOクレジットカード）。ユーザーが2026-12-04にDriveの_inboxへ保存した（元ファイル名 納品書 兼 領収書3.pdf（同内容の納品書 兼 領収書2.pdfもあり。新しい3を採用））ものを、2026-12-04 06:06 JSTに証憑/2026-11へ改名して移動。金額と請求書番号の日付で突合",
+      "issuer": "株式会社ツルガ（ネジクル）（登録番号T9122001004975）",
+      "qualifiedInvoiceNumber": "T9122001004975",
+      "evidenceType": "納品書 兼 領収書",
+      "receiptNumber": "EC261126-005510194"
     },
     {
       "id": "tx-20261126-0340-monotaro-5498",
@@ -5385,9 +5420,9 @@
       "amount": "¥9,171",
       "amountYen": 9171,
       "content": "サンコータイト Pタイプ 皿 黒 2.6×8 ×300、2.6×12 ×500、2.6×16 ×300（注文EC261129-006080160）",
-      "status": "メモあり・証憑なし／証憑未ゲット",
+      "status": "メモあり・証憑なし／証憑ゲット済",
       "slack": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795891482862799",
-      "drive": "なし",
+      "drive": "https://drive.google.com/file/d/1QojdGZ9mlV1LV1urMiQ1B40B3GX4Uvmc/view",
       "memoKey": null,
       "detailSection": false,
       "upSiderTransactionId": "999ecf74-3faf-4b67-adb9-0716943425e1",
@@ -5406,9 +5441,9 @@
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
       "deliveryStatus": "受付（未出荷）",
-      "statusUpdatedAt": "2026-11-29 09:10 JST",
+      "statusUpdatedAt": "2026-12-04 06:06 JST",
       "ledgerId": "TX-20261129-TRG-001",
-      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Drive証憑はない。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795891482862799 。注文番号EC261129-006080160。サンコータイト Pタイプ 皿 黒 2.6×8 ×300、2.6×12 ×500、2.6×16 ×300。登録完了にはしていない。納入状況は受付（未出荷）。",
+      "statusReason": "要処理（メモ未登録・証憑未取得）。「決済メモを追加しました！」も「領収証を添付しました」もない。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1795891482862799 。注文番号EC261129-006080160。サンコータイト Pタイプ 皿 黒 2.6×8 ×300、2.6×12 ×500、2.6×16 ×300。登録完了にはしていない。納入状況は受付（未出荷）。 Drive証憑は2026-12-04に保存済み（20261129_9171JPY_ネジクル_領収書.pdf）。",
       "orderNumber": "EC261129-006080160",
       "items": [
         "サンコータイト Pタイプ 皿 黒 2.6×8 ×300",
@@ -5421,11 +5456,11 @@
       "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
       "slackEvidence": "なし",
       "slackState": "メモあり・証憑なし",
-      "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "driveState": "証憑ゲット済",
+      "combinedState": "メモあり・証憑なし／証憑ゲット済",
       "slackCheckedAt": "2026-12-03T03:09:00+09:00",
-      "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "証憑取得：ネジクル（ツルガ）注文EC261129-006080160の領収書を、納入確認後に取得し、Driveに保存してSlackに添付（台帳上は出荷済・納入待ち）",
+      "driveCheckedAt": "2026-12-04T06:06:00+09:00",
+      "nextAction": "Slack添付：Driveの 20261129_9171JPY_ネジクル_領収書.pdf（ネジクル納品書 兼 領収書、注文EC261129-006080160、登録番号T9122001004975）をスレッドに添付",
       "memoEvidence": [
         {
           "postedBy": "UPSIDER",
@@ -5434,7 +5469,17 @@
           "notice": "決済メモを追加しました！",
           "observedAt": "2026-12-03 01:53 JST"
         }
-      ]
+      ],
+      "driveFile": {
+        "name": "20261129_9171JPY_ネジクル_領収書.pdf",
+        "url": "https://drive.google.com/file/d/1QojdGZ9mlV1LV1urMiQ1B40B3GX4Uvmc/view",
+        "folder": "証憑/2026-11"
+      },
+      "driveNote": "株式会社ツルガ(ネジクル)の納品書 兼 領収書（請求書番号EC261129-006080160、取引年月日2026-11-30、税込¥9,171（税抜¥8,337・消費税¥834）、登録番号T9122001004975、宛名 株式会社Algomatic Dynamics 柴田 善広様、GMOクレジットカード）。ユーザーが2026-12-04にDriveの_inboxへ保存した（元ファイル名 納品書 兼 領収書4.pdf）ものを、2026-12-04 06:06 JSTに証憑/2026-11へ改名して移動。金額と請求書番号の日付で突合",
+      "issuer": "株式会社ツルガ（ネジクル）（登録番号T9122001004975）",
+      "qualifiedInvoiceNumber": "T9122001004975",
+      "evidenceType": "納品書 兼 領収書",
+      "receiptNumber": "EC261129-006080160"
     },
     {
       "id": "tx-20261129-0453-monotaro-2189",
@@ -6392,10 +6437,10 @@
     "lastSuccessfulAcquisitionMeaning": "Amazon ¥1,022（適格請求書 20261129_1022JPY_Amazon_適格請求書.pdf、請求書番号JP6CYREIMAJGKI、内容 エレコム USB3-AMB10BK ×1、https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）をDriveへ保存し、2026-12-01 09:39 JSTにYoshihiro Shibataがスレッドへ本文なしで添付した。UPSIDER「領収証を添付しました」は09:39 JSTに確認した。同じ実行でAmazon ¥8,442（適格請求書 20261129_8442JPY_Amazon_適格請求書.pdf、請求書番号JP6CZBTQSAJGKI、内容 Polymaker HT-PLA Black ×3、https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）を2026-12-01 09:38 JSTごろ本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JSTごろ確認した。「決済メモを追加しました！」はない。メモ登録はしていない。楽天トラベル ¥18,180の領収書はIwasaki_BOが2026-11-30 10:51 JSTにSlackへ添付済みで、Drive証憑URLはない。",
     "previousLastSuccessfulAcquisitionAt": "2026-11-28 09:12 JST"
   },
-  "dataAcquiredAt": "2026-12-04T06:03:00+09:00",
-  "dataAcquiredAtLabel": "Driveの_inbox処理（Adam領収書3件の移動と証憑台帳W119〜W121の更新）は2026-12-04 06:03 JST（仕事用Google）。ブラウザで#bo_upsiderを読み取り確認した最新の時刻は2026-12-03 09:13 JST（今回は再読していない）。画面を更新した時刻やページを開いた時刻ではない。メモ登録・Slack投稿はしていない。",
-  "previousDataAcquiredAt": "2026-12-04T05:59:00+09:00",
-  "earlierDataAcquiredAt": "2026-12-03T09:13:00+09:00",
+  "dataAcquiredAt": "2026-12-04T06:06:00+09:00",
+  "dataAcquiredAtLabel": "Driveの_inbox処理（ネジクル納品書 兼 領収書4件の移動と証憑台帳W94・W102・W111・W116の更新）は2026-12-04 06:06 JST（仕事用Google）。ブラウザで#bo_upsiderを読み取り確認した最新の時刻は2026-12-03 09:13 JST（今回は再読していない）。画面を更新した時刻やページを開いた時刻ではない。メモ登録・Slack投稿はしていない。",
+  "previousDataAcquiredAt": "2026-12-04T06:03:00+09:00",
+  "earlierDataAcquiredAt": "2026-12-04T05:59:00+09:00",
   "slackReceiptAttachment": {
     "attempted": 3,
     "attached": 3,
@@ -7046,9 +7091,9 @@
       "tx-20261110-1051-github-47",
       "tx-20261111-1259-github-22"
     ],
-    "checkedAt": "2026-12-04 06:03 JST",
-    "routine": "Drive確認（2026-12-04 06:03 JST）：_inboxの新規証憑3件（Adam領収書）を処理。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。",
-    "source": "Driveは2026-12-04 06:03 JSTに仕事用Googleで処理。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。メモ登録・Slack投稿はしていない。",
+    "checkedAt": "2026-12-04 06:06 JST",
+    "routine": "Drive確認（2026-12-04 06:06 JST）：_inboxの新規証憑4件（ネジクル納品書 兼 領収書）を処理。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。",
+    "source": "Driveは2026-12-04 06:06 JSTに仕事用Googleで処理。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。メモ登録・Slack投稿はしていない。",
     "newTransactions": 0,
     "ledgerRows": 83,
     "registeredComplete": 56,
@@ -7090,7 +7135,8 @@
       "2026-12-03 03:30 JST：5件（#1 Amazon ¥2,399、#8 Amazon ¥14,549、#27 DHL ¥4,500、#42 ミスミ ¥836、#25 ADAM ¥33,246）にSlackの証憑添付を確認し、メモあり・証憑なしからメモあり・証憑ありにした",
       "2026-12-03 09:13 JST：読み取りのみ。新しい投稿・返信・証憑はなく、対象外の追加もステータス変化もなし",
       "2026-12-04 05:59 JST：_inboxのモノタロウ領収証2件を処理。#44 モノタロウ ¥5,716と#45 モノタロウ ¥4,396を証憑ゲット済にした",
-      "2026-12-04 06:03 JST：_inboxのAdam領収書3件を処理。#36 ADAM ¥7,347・#37 ADAM ¥7,400・#38 ADAM ¥7,367を証憑ゲット済にした"
+      "2026-12-04 06:03 JST：_inboxのAdam領収書3件を処理。#36 ADAM ¥7,347・#37 ADAM ¥7,400・#38 ADAM ¥7,367を証憑ゲット済にした",
+      "2026-12-04 06:06 JST：_inboxのネジクル納品書 兼 領収書4件を処理。#21 ネジクル ¥5,782・#28 ¥27,379・#31 ¥3,300・#39 ¥9,171を証憑ゲット済にした（保留解除）"
     ],
     "savedNotAttached": [],
     "memosCreated": 0,
@@ -10050,7 +10096,7 @@
   "statusModel": {
     "version": "4x2-2026-12-03",
     "slackCheckedAt": "2026-12-03T03:27:00+09:00",
-    "driveCheckedAt": "2026-12-04T06:03:00+09:00",
+    "driveCheckedAt": "2026-12-04T06:06:00+09:00",
     "slackStates": [
       "メモあり・証憑あり",
       "メモなし・証憑あり",
@@ -10085,12 +10131,12 @@
       {
         "slackState": "メモあり・証憑なし",
         "driveState": "証憑ゲット済",
-        "count": 5
+        "count": 9
       },
       {
         "slackState": "メモあり・証憑なし",
         "driveState": "証憑未ゲット",
-        "count": 9
+        "count": 5
       },
       {
         "slackState": "メモなし・証憑なし",
@@ -10110,14 +10156,14 @@
       "メモなし・証憑なし": 0
     },
     "driveCounts": {
-      "証憑ゲット済": 65,
-      "証憑未ゲット": 9
+      "証憑ゲット済": 69,
+      "証憑未ゲット": 5
     },
     "total": 74,
     "excluded": 9,
     "memoRule": "Slackのスレッドに、UPSIDERのbotが「決済メモを追加しました！」と返信していれば「メモあり」。この返信がなければ「メモなし」。ユーザーがスレッドにメモを返信していても、botの返信がなければメモなし（2026-12-03 01:45のシバタさん指示）。",
     "evidenceRule": "Slackの「証憑あり」は、UPSIDERのbotが「領収証を添付しました」と返信していること。Driveの「証憑ゲット済」は、証憑/2026-11または_inboxに、その決済の領収書・請求書（適格請求書を含む）のPDFがあること。納品書・出荷明細書・注文確認書・購入画面の印刷は証憑に数えない。Amazon ¥2,399・¥2,473・¥14,549はDriveが支払い明細書だけ（適格請求書ではない）なので、注記を付けて「証憑ゲット済」とした。",
-    "source": "Slack：2026-12-03 03:09 JSTにブラウザで#bo_upsiderの1〜47番のスレッドを読み取りのみで再確認（メモは、botの「決済メモを追加しました！」の返信だけをメモありに数える）。03:22〜03:27 JSTにブラウザで5スレッド（Amazon ¥2,399、Amazon ¥14,549、DHL ¥4,500、ミスミ ¥836、ADAM ¥33,246）へ領収書を添付し、UPSIDERの「領収証を添付しました」を各スレッドで確認した。48〜74番（登録完了）は00:39〜00:45 JSTの読み取りを継続使用し、再読していない。Drive：2026-12-03 03:21 JSTに_inboxのAdam領収書・請求書を証憑/2026-11へ移動（前回 03:12 JSTはミスミ・Amazonの保存、01:45 JSTはDHLの保存）。 Drive：2026-12-04 05:59 JSTに、ユーザーが_inboxへ保存したモノタロウの領収証2件（注文134323400048 ¥5,716、134323400049 ¥4,396）を証憑/2026-11へ改名して移動し、証憑台帳W124・W125に書いた。 Drive：2026-12-04 06:03 JSTに、ユーザーが_inboxへ保存したAdam領収書3件（#1626-3519 USD 45.04→¥7,347、#1886-8716 USD 45.37→¥7,400、#1638-6176 USD 45.16→¥7,367）を証憑/2026-11へ改名して移動し、証憑台帳W119〜W121に書いた。¥8,156の2件の領収書は_inboxになかった。",
+    "source": "Slack：2026-12-03 03:09 JSTにブラウザで#bo_upsiderの1〜47番のスレッドを読み取りのみで再確認（メモは、botの「決済メモを追加しました！」の返信だけをメモありに数える）。03:22〜03:27 JSTにブラウザで5スレッド（Amazon ¥2,399、Amazon ¥14,549、DHL ¥4,500、ミスミ ¥836、ADAM ¥33,246）へ領収書を添付し、UPSIDERの「領収証を添付しました」を各スレッドで確認した。48〜74番（登録完了）は00:39〜00:45 JSTの読み取りを継続使用し、再読していない。Drive：2026-12-03 03:21 JSTに_inboxのAdam領収書・請求書を証憑/2026-11へ移動（前回 03:12 JSTはミスミ・Amazonの保存、01:45 JSTはDHLの保存）。 Drive：2026-12-04 05:59 JSTに、ユーザーが_inboxへ保存したモノタロウの領収証2件（注文134323400048 ¥5,716、134323400049 ¥4,396）を証憑/2026-11へ改名して移動し、証憑台帳W124・W125に書いた。 Drive：2026-12-04 06:03 JSTに、ユーザーが_inboxへ保存したAdam領収書3件（#1626-3519 USD 45.04→¥7,347、#1886-8716 USD 45.37→¥7,400、#1638-6176 USD 45.16→¥7,367）を証憑/2026-11へ改名して移動し、証憑台帳W119〜W121に書いた。¥8,156の2件の領収書は_inboxになかった。 Drive：2026-12-04 06:06 JSTに、ユーザーが_inboxへ保存したネジクルの納品書 兼 領収書4件（注文EC261118-003952982 ¥5,782、EC261123-004790140 ¥27,379、EC261126-005510194 ¥3,300、EC261129-006080160 ¥9,171）を証憑/2026-11へ改名して移動し、証憑台帳W94・W102・W111・W116に書いた（¥3,300は同内容が2通あり、新しい方を採用）。",
     "todoIds": [
       "tx-20261117-0001-jlcpcb-25017",
       "tx-20261118-2211-nejikuru-5782",
