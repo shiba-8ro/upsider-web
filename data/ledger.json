@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-04T09:20:00+09:00",
+  "asOf": "2026-12-05T05:08:00+09:00",
   "title": "UPSIDERモニター",
   "summary": "AIハンド決済用カードのUPSIDERチェック結果ダッシュボード。Slackスレッドのメモ・証憑4区分と、Driveの証憑ゲット状況2区分の組み合わせで見ます。チェック実行のたびに更新します。",
-  "lead": "最新データ確認 2026-12-04 09:20 JST（ブラウザで#bo_upsiderを読み取りのみ。12/4 06:27 JST以降、新しい決済カードなし。残件スレッド（ADAM AI LABS ¥8,156 ×2［11/28 21:37・21:38］、MISUMI ¥18,491［11/29 23:13］、JRC SHINKANSEN ¥14,320［11/30 17:38］）に新しい返信なし（いずれも決済メモあり・領収証添付なしのまま）。06:28のMONOTARO ¥4,396領収証添付は06:30更新分で反映済み。Driveに新規証憑なし。添付・メモ登録・Slack投稿はしておらず、ステータス変化なし）。メモの数え方：UPSIDERのbotが「決済メモを追加しました！」と返信していればメモあり、なければメモなし（ユーザーがスレッドにメモを返信していてもbot返信がなければメモなし）。Slack：メモあり・証憑あり66件、メモなし・証憑あり4件、メモあり・証憑なし4件、メモなし・証憑なし0件。Drive：証憑ゲット済70件、証憑未ゲット4件。台帳83件（対象74件、除外9件：返金2、本人以外の課金4、確認決済¥0 3）。",
+  "lead": "最新データ確認 2026-12-05 05:08 JST（ブラウザで#bo_upsiderを読み取り）。メモの数え方：UPSIDERのbotが「決済メモを追加しました！」と返信していればメモあり、なければメモなし（ユーザーがスレッドにメモを返信していてもbot返信がなければメモなし）。Slack：メモあり・証憑あり71件、メモなし・証憑あり0件、メモあり・証憑なし6件、メモなし・証憑なし0件。Drive：証憑ゲット済70件、証憑未ゲット7件。台帳88件（対象77件、除外11件：返金2、本人以外の課金6、確認決済¥0 3）。今回の変化：①メモなし・証憑ありだった4件（ミスミ ¥3,267、モノタロウ ¥17,151・¥2,198・¥2,109）をメモあり・証憑ありにした（12/3 03:17〜03:22のbotメモ。03:09判定の直後に登録され、その後の巡回では再確認していなかった）。②スマートEX ¥14,320（11/30）は12/4 13:01にIwasaki_BOがスマートEX.pdfをSlackへ直接添付（UPSIDER「領収証を添付しました」、東海旅客鉄道株式会社 T3180001031569）。Driveは未保存のため証憑未ゲットのまま。③新規（AIハンド決済用・柴田 善広）3件：JRC SHINKANSEN ¥28,640（12/4 12:42:59）、¥14,320（12/4 12:47:39）、AMAZON CO JP ¥338,040（12/5 01:33:35）。いずれもメモあり・証憑なし／証憑未ゲット。スレッドパーマリンクは未取得。④対象外2件：INTERNET TUHAN ¥0（12/5 00:17、イベント事業決済用・吉野 哲仁）、BIJINESUGOYUTAIKAIIN ¥2,339,941（月次リミット超過で決済失敗）。本人認証メールにあった12:31の¥28,640に対応するカードはSlackになかった。",
   "callouts": [
     {
       "tone": "info",
@@ -11,7 +11,12 @@
     },
     {
       "tone": "info",
-      "lead": "今回のチェック（12/04 09:20）",
+      "lead": "今回のチェック（12/05 05:08）",
+      "body": "2026-12-05 05:08 JSTにブラウザで#bo_upsiderを読み取り、次を反映した。①メモなし・証憑ありだった4件をメモあり・証憑ありにした。シバタさんの指摘どおり、12/3（木）にUPSIDER「決済メモを追加しました！」が付いていた：ミスミ ¥3,267（03:17、確定メモは用途 LEAP開発用フレーム資材購入／AIハンド／研究開発／試作用資材。02:51の初回投稿は製造用資材で、書き直し後の値が確定）、モノタロウ ¥17,151（03:17、YUBI製造ライン用工具購入／AIハンド／その他／備品）、モノタロウ ¥2,198（03:22、YUBI製造ライン用備品購入／AIハンド／その他／備品）、モノタロウ ¥2,109（03:18、デモ用ロボット常備工具購入／AIハンド／その他／備品）。原因：12/3 03:09 JSTの判定直後にメモが登録され、その後の巡回（12/4 06:30・09:20）は残り4件と新規カードしか読み直していなかった。②スマートEX ¥14,320（11/30 17:38）は、12/4 13:01にIwasaki_BOがスマートEX.pdfを添付し、UPSIDERが「領収証を添付しました」と返信（東海旅客鉄道株式会社 T3180001031569）。メモは12/3 01:42登録済み。Slackはメモあり・証憑あり。Driveにはファイルがなく、証憑未ゲットのまま（他の人がSlackへ直接添付、Drive未保存）。③新規カード（AIハンド決済用・柴田 善広）3件を追加。JRC SHINKANSEN ¥28,640（12/4 12:42:59、決済ID 1e6499bd-4328-4b73-a027-d9a2d7343b81、メモ12:47、お預かり番号2006、12/10 のぞみ48号 新大阪18:45→東京21:15 おとな2名）。JRC SHINKANSEN ¥14,320（12/4 12:47:39、決済ID 0c10b12e-6985-4ae4-9ec8-67d8cd622356、メモ12:48。予約詳細は未確認）。AMAZON CO JP ¥338,040（12/5 01:33:35、決済ID 7c66bee8-8efb-46c2-9f9b-27a09d747203、メモ01:46、META Quest 3S 128GB ×6、台帳TX-20261205-AMZ-001）。3件ともメモあり・証憑なし／証憑未ゲット。スレッドのパーマリンクは未取得のため、slack欄はチャンネルURLとした。仕事用Gmailの本人認証メールにあった12:31の¥28,640に対応するカードはSlackになかった。④対象外として行を追加：INTERNET TUHAN ¥0（12/5 00:17、イベント事業決済用・吉野 哲仁、確認決済¥0と推定、決済IDは未確認）、BIJINESUGOYUTAIKAIIN ¥2,339,941（月次リミット超過で決済失敗、決済ID 1a240772-d510-43ea-b519-5ff0bdeec347、決済時刻は未確認）。Slack：メモあり・証憑あり71件、メモなし・証憑あり0件、メモあり・証憑なし6件、メモなし・証憑なし0件。Drive：証憑ゲット済70件、証憑未ゲット7件。対象77件、除外11件（返金2、本人以外の課金6、確認決済¥0 3）。"
+    },
+    {
+      "tone": "info",
+      "lead": "前回のチェック（12/04 09:20）",
       "body": "2026-12-04 09:20 JSTにブラウザで#bo_upsiderを読み取りのみで確認した。12/4 06:27 JST以降、チャンネルに新しい決済カードはない。残件スレッドに新しい返信はなく、いずれも決済メモあり・領収証添付なしのまま：ADAM AI LABS ¥8,156 ×2（11/28 21:37・21:38）、MISUMI ¥18,491（11/29 23:13）、JRC SHINKANSEN ¥14,320（11/30 17:38）。06:28のMONOTARO ¥4,396領収証添付は06:30更新分で反映済み。Driveに新規証憑なし。添付・メモ登録・Slack投稿はしていない。取引データ・ステータス・件数・Drive証憑URLは変えていない。ステータス変化なし。"
     },
     {
@@ -2404,18 +2409,18 @@
       "amount": "¥3,267",
       "amountYen": 3267,
       "content": "HFSC5-2020-500 ×1、HFSB6-3060-1000-RTP ×1",
-      "status": "メモなし・証憑あり／証憑ゲット済",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794597997.191909",
       "drive": "https://drive.google.com/file/d/14_TTkidrivNihVuK-XlJ3AYKZ2SdGRDw/view",
       "memoKey": null,
       "detailSection": false,
-      "memoStatus": "未確認",
-      "memoPresent": false,
+      "memoStatus": "あり",
+      "memoPresent": true,
       "memoDefault": {
         "purpose": "LEAP開発用フレーム資材購入",
         "seg1": "AIハンド",
         "seg2": "研究開発",
-        "category": "製造用資材",
+        "category": "試作用資材",
         "content": "アルミフレーム、HFSC5-2020-500（20×20）×1、HFSB6-3060-1000-RTP（30×60 黒）×1"
       },
       "memoBasis": "お客様注文番号「LEAP DEV」。LEAPはKDDI総合研究所から見積依頼があった「LEAP V1 Kaizen」の案件名（R-LEAP-1）、DEVは開発の意味のため研究開発とした。装置の骨組み用アルミフレーム",
@@ -2433,11 +2438,11 @@
       "expectedShippingDate": "2026-11-17",
       "expectedDeliveryDate": "2026-11-18",
       "deliveryConfirmed": true,
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261114_3267JPY_ミスミ_領収書・ご注文明細書.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。決済メモの完了通知はまだないため登録完了にはしていない。",
-      "statusUpdatedAt": "2026-12-03 03:09 JST",
+      "statusReason": "Slackのメモあり・証憑あり。UPSIDER「決済メモを追加しました！」を2026-12-03 03:17 JSTに確認した（02:51の初回投稿は分類が製造用資材で、書き直し後の値が確定）。Driveは証憑ゲット済（20261114_3267JPY_ミスミ_領収書.pdf）。12/3 03:09 JSTにメモなしと判定した直後、03:17〜03:22 JSTにUPSIDERの「決済メモを追加しました！」が付いた。その後の巡回（12/4 06:30・09:20）は、残り4件と新規カードしか読み直さず、この4件は再確認していなかった。2026-12-05 05:08 JSTのブラウザ読み取りで、シバタさんの指摘どおりbot返信を確認した。",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
       "priorDeliveryStatus": "全数出荷済（11/17、SBS即配サポート 0417678056876・0417678071753）・納入待ち",
-      "priorStatus": "メモ・証憑なし",
-      "priorStatusReason": "要処理（メモ未登録・証憑未取得）。返信はない。用途は未確認。出荷予定は11/17、お届け予定は11/18。",
+      "priorStatus": "メモなし・証憑あり／証憑ゲット済",
+      "priorStatusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261114_3267JPY_ミスミ_領収書・ご注文明細書.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。決済メモの完了通知はまだないため登録完了にはしていない。",
       "evidenceType": "領収書・ご注文明細書",
       "receiptNumber": "AB25764G15",
       "issuer": "株式会社ミスミ",
@@ -2449,23 +2454,32 @@
       "slackAttachmentStatus": "添付済（2026-11-18 13:36 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 13:36 JST確認）",
       "evidenceCheck": "領収書・ご注文明細書 AB25764G15。発行事業者 株式会社ミスミ、登録番号 T9010601030898。税込¥3,267、消費税¥297。2026-11-18 13:36 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/14_TTkidrivNihVuK-XlJ3AYKZ2SdGRDw/view）。2026-11-18 13:40チェックで20261114_3267JPY_ミスミ_領収書・ご注文明細書.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
-      "legacyStatus": "メモなし",
+      "legacyStatus": "登録完了",
       "auditNo": 6,
-      "slackMemo": "なし",
-      "slackMemoBasis": "UPSIDERの「決済メモを追加しました！」の返信なし",
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり（2026-12-03 03:17 JST、2026-12-05 05:08 JSTのブラウザ読み取りで確認）",
       "slackEvidence": "あり",
-      "slackState": "メモなし・証憑あり",
+      "slackState": "メモあり・証憑あり",
       "driveState": "証憑ゲット済",
       "driveFile": {
         "name": "20261114_3267JPY_ミスミ_領収書.pdf",
         "url": "https://drive.google.com/file/d/14_TTkidrivNihVuK-XlJ3AYKZ2SdGRDw/view",
         "folder": "証憑/2026-11"
       },
-      "combinedState": "メモなし・証憑あり／証憑ゲット済",
-      "slackCheckedAt": "2026-12-03T03:09:00+09:00",
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00",
       "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿",
-      "anomaly": "UPSIDERのメモ入力案内のみで、「決済メモを追加しました！」の返信はない（メモ作成中の可能性・未確認）"
+      "nextAction": "対応不要",
+      "anomaly": "UPSIDERのメモ入力案内のみで、「決済メモを追加しました！」の返信はない（メモ作成中の可能性・未確認）",
+      "memoEvidence": [
+        {
+          "postedBy": "UPSIDER",
+          "postedAt": "2026-12-03 03:17 JST",
+          "ts": null,
+          "notice": "決済メモを追加しました！",
+          "observedAt": "2026-12-05 05:08 JST"
+        }
+      ]
     },
     {
       "id": "tx-20261115-2123-amazon-3080",
@@ -2832,13 +2846,13 @@
       "amount": "¥17,151",
       "amountYen": 17151,
       "content": "LOBSTER シャコ万力 B125V ×4",
-      "status": "メモなし・証憑あり／証憑ゲット済",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794749424.750489",
       "drive": "https://drive.google.com/file/d/1XIVDIGU0zWNbBGqs963Pk0w6p1kx25KU/view",
       "memoKey": null,
       "detailSection": false,
-      "memoStatus": "未確認",
-      "memoPresent": false,
+      "memoStatus": "あり",
+      "memoPresent": true,
       "memoDefault": {
         "purpose": "YUBI製造ライン用工具購入",
         "seg1": "AIハンド",
@@ -2852,7 +2866,7 @@
       "cardholder": "柴田 善広",
       "upSiderTransactionId": "9fa87e41-2f15-427b-9efd-12e968e8a504",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-12-03 03:09 JST",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
       "ledgerId": "TX-20261115-MNT-001",
       "receptionNumber": "202927990",
       "orderReference": "YUBI製造工具",
@@ -2860,9 +2874,9 @@
         "LOBSTER シャコ万力 B125V ×4"
       ],
       "deliveryStatus": "出荷済（11/17 出荷ご案内書を同梱受領、伝票1540293・問合せ055407470789-34845876。納入要確認）",
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261116_17151JPY_モノタロウ_領収書.pdfを2026-11-24 09:11 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:11 JSTに確認した。決済メモの完了通知はまだないため登録完了にはしていない。注文134323400036。受付202927990。参照はYUBI製造工具。",
-      "priorStatus": "メモ・証憑なし",
-      "priorStatusReason": "要処理（メモ未登録・証憑未取得、納入待ち）。返信はない。決済ステータスはOK。決済メモも領収証もない。用途は未確認。受付202927990。参照はYUBI製造工具。",
+      "statusReason": "Slackのメモあり・証憑あり。UPSIDER「決済メモを追加しました！」を2026-12-03 03:17 JSTに確認した。Driveは証憑ゲット済（20261116_17151JPY_モノタロウ_領収書.pdf）。12/3 03:09 JSTにメモなしと判定した直後、03:17〜03:22 JSTにUPSIDERの「決済メモを追加しました！」が付いた。その後の巡回（12/4 06:30・09:20）は、残り4件と新規カードしか読み直さず、この4件は再確認していなかった。2026-12-05 05:08 JSTのブラウザ読み取りで、シバタさんの指摘どおりbot返信を確認した。",
+      "priorStatus": "メモなし・証憑あり／証憑ゲット済",
+      "priorStatusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261116_17151JPY_モノタロウ_領収書.pdfを2026-11-24 09:11 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:11 JSTに確認した。決済メモの完了通知はまだないため登録完了にはしていない。注文134323400036。受付202927990。参照はYUBI製造工具。",
       "orderNumber": "134323400036",
       "evidenceType": "領収書",
       "issuer": "株式会社ＭｏｎｏｔａＲＯ",
@@ -2879,22 +2893,31 @@
       "slackReceiptObservedAt": "2026-11-24 09:15 JST",
       "slackReceiptThreadTs": "1794749424.750489",
       "evidenceCheck": "領収書。発行事業者 株式会社ＭｏｎｏｔａＲＯ、登録番号 T6140001054380。税込¥17,151。2026-11-24 09:11 JSTにDrive証憑（https://drive.google.com/file/d/1XIVDIGU0zWNbBGqs963Pk0w6p1kx25KU/view）をスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を2026-11-24 09:11 JSTに確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
-      "legacyStatus": "メモなし",
+      "legacyStatus": "登録完了",
       "auditNo": 10,
-      "slackMemo": "なし",
-      "slackMemoBasis": "UPSIDERの「決済メモを追加しました！」の返信なし",
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり（2026-12-03 03:17 JST、2026-12-05 05:08 JSTのブラウザ読み取りで確認）",
       "slackEvidence": "あり",
-      "slackState": "メモなし・証憑あり",
+      "slackState": "メモあり・証憑あり",
       "driveState": "証憑ゲット済",
       "driveFile": {
         "name": "20261116_17151JPY_モノタロウ_領収書.pdf",
         "url": "https://drive.google.com/file/d/1XIVDIGU0zWNbBGqs963Pk0w6p1kx25KU/view",
         "folder": "証憑/2026-11"
       },
-      "combinedState": "メモなし・証憑あり／証憑ゲット済",
-      "slackCheckedAt": "2026-12-03T03:09:00+09:00",
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00",
       "driveCheckedAt": "2026-12-03T01:10:00+09:00",
-      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
+      "nextAction": "対応不要",
+      "memoEvidence": [
+        {
+          "postedBy": "UPSIDER",
+          "postedAt": "2026-12-03 03:17 JST",
+          "ts": null,
+          "notice": "決済メモを追加しました！",
+          "observedAt": "2026-12-05 05:08 JST"
+        }
+      ]
     },
     {
       "id": "tx-20261115-2231-monotaro-2198",
@@ -2904,15 +2927,15 @@
       "amount": "¥2,198",
       "amountYen": 2198,
       "content": "タニタ でか見えタイマー TD429GY ×2",
-      "status": "メモなし・証憑あり／証憑ゲット済",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794749518.102389",
       "drive": "https://drive.google.com/file/d/1tRzMB7AQJ8hZ6rHMGxcyz74dtmdrUI51/view",
       "memoKey": null,
       "detailSection": false,
-      "memoStatus": "未確認",
-      "memoPresent": false,
+      "memoStatus": "あり",
+      "memoPresent": true,
       "memoDefault": {
-        "purpose": "YUBI製造ライン用工具購入",
+        "purpose": "YUBI製造ライン用備品購入",
         "seg1": "AIハンド",
         "seg2": "その他",
         "category": "備品",
@@ -2924,7 +2947,7 @@
       "cardholder": "柴田 善広",
       "upSiderTransactionId": "39de4707-3411-4a65-9809-de7d64bf648d",
       "deliveryConfirmed": true,
-      "statusUpdatedAt": "2026-12-03 03:09 JST",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
       "ledgerId": "TX-20261115-MNT-002",
       "receptionNumber": "202928013",
       "orderReference": "YUBI製造工具",
@@ -2932,9 +2955,9 @@
         "タニタ でか見えタイマー TD429GY ×2"
       ],
       "deliveryStatus": "納入済（2026-11-17 ScanSnap納品書134323400037-01受領）",
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261115_2198JPY_モノタロウ_領収証.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。決済メモの完了通知はまだないため登録完了にはしていない。",
-      "priorStatus": "証憑保存済・Slack未添付",
-      "priorStatusReason": "要処理（メモ未登録・証憑はDrive保存済、Slack未添付）。2026-11-17 18:09 JSTにブラウザで#bo_upsiderのスレッドを確認し、決済メモ完了通知・領収証添付通知ともなし。領収証 B8571216（税込¥2,198）をDriveへ保存済み。シバタさんが手動で添付する。登録完了にはしていない。",
+      "statusReason": "Slackのメモあり・証憑あり。UPSIDER「決済メモを追加しました！」を2026-12-03 03:22 JSTに確認した。Driveは証憑ゲット済（20261115_2198JPY_モノタロウ_領収証.pdf）。12/3 03:09 JSTにメモなしと判定した直後、03:17〜03:22 JSTにUPSIDERの「決済メモを追加しました！」が付いた。その後の巡回（12/4 06:30・09:20）は、残り4件と新規カードしか読み直さず、この4件は再確認していなかった。2026-12-05 05:08 JSTのブラウザ読み取りで、シバタさんの指摘どおりbot返信を確認した。",
+      "priorStatus": "メモなし・証憑あり／証憑ゲット済",
+      "priorStatusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261115_2198JPY_モノタロウ_領収証.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。決済メモの完了通知はまだないため登録完了にはしていない。",
       "evidenceType": "領収証",
       "receiptNumber": "B8571216",
       "issuer": "株式会社MonotaRO",
@@ -2946,22 +2969,31 @@
       "slackAttachmentStatus": "添付済（2026-11-18 09:12 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 09:12 JST確認）",
       "evidenceCheck": "領収証 B8571216。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥2,198、消費税¥200。宛名 株式会社Algomatic Dynamics。2026-11-17 16:12 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1tRzMB7AQJ8hZ6rHMGxcyz74dtmdrUI51/view）。Slackへは未添付。 2026-11-18 09:12チェックで20261115_2198JPY_モノタロウ_領収証.pdfを2026-11-18 09:12 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
-      "legacyStatus": "メモなし",
+      "legacyStatus": "登録完了",
       "auditNo": 11,
-      "slackMemo": "なし",
-      "slackMemoBasis": "UPSIDERの「決済メモを追加しました！」の返信なし",
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり（2026-12-03 03:22 JST、2026-12-05 05:08 JSTのブラウザ読み取りで確認）",
       "slackEvidence": "あり",
-      "slackState": "メモなし・証憑あり",
+      "slackState": "メモあり・証憑あり",
       "driveState": "証憑ゲット済",
       "driveFile": {
         "name": "20261115_2198JPY_モノタロウ_領収証.pdf",
         "url": "https://drive.google.com/file/d/1tRzMB7AQJ8hZ6rHMGxcyz74dtmdrUI51/view",
         "folder": "証憑/2026-11"
       },
-      "combinedState": "メモなし・証憑あり／証憑ゲット済",
-      "slackCheckedAt": "2026-12-03T03:09:00+09:00",
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00",
       "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
+      "nextAction": "対応不要",
+      "memoEvidence": [
+        {
+          "postedBy": "UPSIDER",
+          "postedAt": "2026-12-03 03:22 JST",
+          "ts": null,
+          "notice": "決済メモを追加しました！",
+          "observedAt": "2026-12-05 05:08 JST"
+        }
+      ]
     },
     {
       "id": "tx-20261116-0006-monotaro-1868",
@@ -3281,13 +3313,13 @@
       "amount": "¥2,109",
       "amountYen": 2109,
       "content": "シンワ測定 小型曲尺 平ステン 30×15cm 12325 ×3",
-      "status": "メモなし・証憑あり／証憑ゲット済",
+      "status": "メモあり・証憑あり／証憑ゲット済",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1794828652.010539",
       "drive": "https://drive.google.com/file/d/1C9fkIqkyZusE-U80UvHXNBP-Qwrap2z8/view",
       "memoKey": null,
       "detailSection": false,
-      "memoStatus": "未確認",
-      "memoPresent": false,
+      "memoStatus": "あり",
+      "memoPresent": true,
       "memoDefault": {
         "purpose": "デモ用ロボット常備工具購入",
         "seg1": "AIハンド",
@@ -3300,7 +3332,7 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": true,
-      "statusUpdatedAt": "2026-12-03 03:09 JST",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
       "ledgerId": "TX-20261116-MNT-003",
       "orderNumber": "134323400040",
       "receptionNumber": "203018603",
@@ -3310,10 +3342,10 @@
       ],
       "deliveryStatus": "納入済（2026-11-18 ScanSnap納品書134323400040-01受領）",
       "slackThreadTs": "1794828652.010539",
-      "statusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261116_2109JPY_モノタロウ_領収証.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。決済メモの完了通知はまだないため登録完了にはしていない。",
+      "statusReason": "Slackのメモあり・証憑あり。UPSIDER「決済メモを追加しました！」を2026-12-03 03:18 JSTに確認した。Driveは証憑ゲット済（20261116_2109JPY_モノタロウ_領収証.pdf）。12/3 03:09 JSTにメモなしと判定した直後、03:17〜03:22 JSTにUPSIDERの「決済メモを追加しました！」が付いた。その後の巡回（12/4 06:30・09:20）は、残り4件と新規カードしか読み直さず、この4件は再確認していなかった。2026-12-05 05:08 JSTのブラウザ読み取りで、シバタさんの指摘どおりbot返信を確認した。",
       "priorDeliveryStatus": "出荷済（11/17、ヤマト664365065081）・納入待ち",
-      "priorStatus": "メモ・証憑なし",
-      "priorStatusReason": "要処理（メモ未登録・証憑未取得、納入待ち）。返信は0件。決済メモも領収証もない。注文書番号134323400040。受付203018603。税込¥2,109（消費税¥192）。",
+      "priorStatus": "メモなし・証憑あり／証憑ゲット済",
+      "priorStatusReason": "要処理（メモ未登録）。証憑はSlack添付済み。20261116_2109JPY_モノタロウ_領収証.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。決済メモの完了通知はまだないため登録完了にはしていない。",
       "evidenceType": "領収証",
       "receiptNumber": "B8577714",
       "issuer": "株式会社MonotaRO",
@@ -3325,22 +3357,31 @@
       "slackAttachmentStatus": "添付済（2026-11-18 13:36 JST、UPSIDER「領収証を添付しました」確認）",
       "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-11-18 13:36 JST確認）",
       "evidenceCheck": "領収証 B8577714。発行事業者 株式会社MonotaRO、登録番号 T6140001054380。税込¥2,109、消費税¥192。宛名 株式会社Algomatic Dynamics。2026-11-18 13:36 JSTにDrive証憑フォルダへ保存（https://drive.google.com/file/d/1C9fkIqkyZusE-U80UvHXNBP-Qwrap2z8/view）。2026-11-18 13:40チェックで20261116_2109JPY_モノタロウ_領収証.pdfを2026-11-18 13:36 JSTにスレッドへ本文なしで添付し、UPSIDER「領収証を添付しました」を確認した。登録完了にはしていない。メモの完了通知はなく、未登録のまま。",
-      "legacyStatus": "メモなし",
+      "legacyStatus": "登録完了",
       "auditNo": 16,
-      "slackMemo": "なし",
-      "slackMemoBasis": "UPSIDERの「決済メモを追加しました！」の返信なし",
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり（2026-12-03 03:18 JST、2026-12-05 05:08 JSTのブラウザ読み取りで確認）",
       "slackEvidence": "あり",
-      "slackState": "メモなし・証憑あり",
+      "slackState": "メモあり・証憑あり",
       "driveState": "証憑ゲット済",
       "driveFile": {
         "name": "20261116_2109JPY_モノタロウ_領収証.pdf",
         "url": "https://drive.google.com/file/d/1C9fkIqkyZusE-U80UvHXNBP-Qwrap2z8/view",
         "folder": "証憑/2026-11"
       },
-      "combinedState": "メモなし・証憑あり／証憑ゲット済",
-      "slackCheckedAt": "2026-12-03T03:09:00+09:00",
+      "combinedState": "メモあり・証憑あり／証憑ゲット済",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00",
       "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "メモ投稿：Slackのスレッドに5項目メモ（下の「メモ作成」）を投稿"
+      "nextAction": "対応不要",
+      "memoEvidence": [
+        {
+          "postedBy": "UPSIDER",
+          "postedAt": "2026-12-03 03:18 JST",
+          "ts": null,
+          "notice": "決済メモを追加しました！",
+          "observedAt": "2026-12-05 05:08 JST"
+        }
+      ]
     },
     {
       "id": "tx-20261117-0001-jlcpcb-25017",
@@ -6234,7 +6275,7 @@
       "amount": "¥14,320",
       "amountYen": 14320,
       "content": "新幹線 スマートEX 東京→新大阪 のぞみ243号 12/1 普通車指定席 おとな1名",
-      "status": "メモあり・証憑なし／証憑未ゲット",
+      "status": "メモあり・証憑あり／証憑未ゲット",
       "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY/thread/C0BG07UF1EY-1796027895.531739",
       "drive": "なし",
       "memoKey": null,
@@ -6253,13 +6294,13 @@
       "cardName": "AIハンド決済用",
       "cardholder": "柴田 善広",
       "deliveryConfirmed": false,
-      "statusUpdatedAt": "2026-12-03 01:53 JST",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
       "ledgerId": "TX-20261130-JRC-001",
       "items": [
         "新幹線 スマートEX 東京→新大阪 のぞみ243号 12/1 普通車指定席 おとな1名"
       ],
       "slackReplyCount": 0,
-      "statusReason": "要処理（Slackに証憑未添付）。2026-12-01 09:55 JSTにスレッドを確認し、返信は0件。「領収証を添付しました」はない。UPSIDERの「決済メモを追加しました！」は2026-12-03 01:37〜01:42 JSTに追加され、01:53 JSTの読み取りで確認した。Drive証憑はない。内容は仕事用GmailのスマートEX予約メールで確定（お預かり番号2004、12/1 東京09:00発のぞみ243号、新大阪11:30着、普通車指定席 5号車8番D席、おとな1名、領収額14,320円）。カード表示 JRC SHINKANSEN。決済2026-11-30 17:38 JST。カードはAIハンド決済用、カード利用者は柴田 善広。支払ID 710824cf-0d0e-4225-8008-3995fa460aa5。台帳TX-20261130-JRC-001。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739 。登録完了にはしていない。",
+      "statusReason": "Slackのメモあり・証憑あり。メモは2026-12-03 01:42 JSTに登録済み（01:53 JSTの読み取りで確認）。2026-12-04 13:01 JSTにIwasaki_BOがスマートEX.pdfをスレッドへ直接添付し、UPSIDERが「領収証を添付しました」と返信した（事業者 東海旅客鉄道株式会社、登録番号 T3180001031569）。2026-12-05 05:08 JSTのブラウザ読み取りで確認。Drive証憑はない（他の人がSlackへ直接添付、Drive未保存）。登録完了にはしていない。",
       "slackPermalink": "https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739",
       "upSiderTransactionId": "710824cf-0d0e-4225-8008-3995fa460aa5",
       "eventDate": "2026-12-01 のぞみ243号 東京09:00→新大阪11:30",
@@ -6268,13 +6309,13 @@
       "auditNo": 47,
       "slackMemo": "あり",
       "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
-      "slackEvidence": "なし",
-      "slackState": "メモあり・証憑なし",
+      "slackEvidence": "あり",
+      "slackState": "メモあり・証憑あり",
       "driveState": "証憑未ゲット",
-      "combinedState": "メモあり・証憑なし／証憑未ゲット",
-      "slackCheckedAt": "2026-12-03T03:09:00+09:00",
+      "combinedState": "メモあり・証憑あり／証憑未ゲット",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00",
       "driveCheckedAt": "2026-12-03T00:51:00+09:00",
-      "nextAction": "証憑取得：スマートEX（お預かり番号2004、12/1 のぞみ243号）の領収書を取得し、Driveに保存してSlackに添付（取得経路は未確認）",
+      "nextAction": "Drive保存：Iwasaki_BOがSlackへ直接添付したスマートEX.pdf（UPSIDER「領収証を添付しました」2026-12-04 13:01確認、東海旅客鉄道株式会社 T3180001031569）を証憑フォルダへ保存",
       "memoEvidence": [
         {
           "postedBy": "UPSIDER",
@@ -6283,7 +6324,266 @@
           "notice": "決済メモを追加しました！",
           "observedAt": "2026-12-03 01:53 JST"
         }
-      ]
+      ],
+      "priorStatus": "メモあり・証憑なし／証憑未ゲット",
+      "priorStatusReason": "要処理（Slackに証憑未添付）。2026-12-01 09:55 JSTにスレッドを確認し、返信は0件。「領収証を添付しました」はない。UPSIDERの「決済メモを追加しました！」は2026-12-03 01:37〜01:42 JSTに追加され、01:53 JSTの読み取りで確認した。Drive証憑はない。内容は仕事用GmailのスマートEX予約メールで確定（お預かり番号2004、12/1 東京09:00発のぞみ243号、新大阪11:30着、普通車指定席 5号車8番D席、おとな1名、領収額14,320円）。カード表示 JRC SHINKANSEN。決済2026-11-30 17:38 JST。カードはAIハンド決済用、カード利用者は柴田 善広。支払ID 710824cf-0d0e-4225-8008-3995fa460aa5。台帳TX-20261130-JRC-001。Slackスレッドは https://algomaticdynamics.slack.com/archives/C0BG07UF1EY/p1796027895531739 。登録完了にはしていない。",
+      "issuer": "東海旅客鉄道株式会社（登録番号T3180001031569）",
+      "qualifiedInvoiceNumber": "T3180001031569",
+      "evidenceType": "領収書",
+      "slackReceiptIssuerReadable": true,
+      "slackReceiptFile": "スマートEX.pdf",
+      "slackReceiptPostedAt": "2026-12-04 13:01 JST（Iwasaki_BOがSlackへ直接添付）",
+      "slackReceiptNotice": "領収証を添付しました",
+      "slackReceiptNoticeAt": "2026-12-04 13:01 JST（秒は未記録）",
+      "slackReceiptPoster": "UPSIDER",
+      "slackReceiptIssuer": "東海旅客鉄道株式会社",
+      "slackReceiptQualifiedInvoiceNumber": "T3180001031569",
+      "slackReceiptObservedAt": "2026-12-05 05:08 JST",
+      "slackReceiptThreadTs": "1796027895.531739",
+      "slackAttachmentStatus": "添付済（2026-12-04 13:01 JST、Iwasaki_BOがスマートEX.pdfを直接添付、UPSIDER「領収証を添付しました」確認。2026-12-05 05:08 JSTのブラウザ読み取り）",
+      "upSiderReceiptRegistrationStatus": "登録済（UPSIDER「領収証を添付しました」2026-12-04 13:01 JST確認。事業者 東海旅客鉄道株式会社、登録番号 T3180001031569）",
+      "driveNote": "他の人がSlackへ直接添付、Drive未保存（ファイル名 スマートEX.pdf）。証憑/フォルダにはこの決済のPDFはない。"
+    },
+    {
+      "memoKey": null,
+      "detailSection": false,
+      "deliveryConfirmed": false,
+      "cardName": "AIハンド決済用",
+      "cardholder": "柴田 善広",
+      "status": "メモあり・証憑なし／証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "memoStatus": "あり",
+      "memoPresent": true,
+      "legacyStatus": "証憑なし",
+      "drive": "なし",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00",
+      "driveCheckedAt": "2026-12-05T05:08:00+09:00",
+      "id": "tx-20261204-1242-jrc-28640",
+      "datetime": "12/04 12:42",
+      "merchant": "スマートEX",
+      "slackMerchant": "JRC SHINKANSEN",
+      "amount": "¥28,640",
+      "amountYen": 28640,
+      "content": "新幹線 スマートEX お預かり番号2006、12/10 のぞみ48号 新大阪18:45→東京21:15、おとな2名（池滝、柴田）",
+      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY",
+      "slackPermalink": "未取得（スレッドのパーマリンクは未取得。slack欄はチャンネルURL）",
+      "upSiderTransactionId": "1e6499bd-4328-4b73-a027-d9a2d7343b81",
+      "memoDefault": {
+        "purpose": "SI2026交通費",
+        "seg1": "AIハンド",
+        "seg2": "その他",
+        "category": "大阪SI2026 企業展示 出張交通費（池滝、柴田 新幹線）",
+        "content": "大阪SI2026 企業展示 出張交通費（池滝、柴田 新幹線）"
+      },
+      "memoBasis": "2026-12-05 05:08 JSTのブラウザ読み取り。決済カード JRC SHINKANSEN ¥28,640（2026-12-04 12:42:59、AIハンド決済用・柴田 善広、決済ID 1e6499bd-4328-4b73-a027-d9a2d7343b81）。UPSIDER「決済メモを追加しました！」は2026-12-04 12:47 JST。確定メモは用途 SI2026交通費、セグメント1 AIハンド、セグメント2 その他、分類 大阪SI2026 企業展示 出張交通費（池滝、柴田 新幹線）。領収証の添付はない。予約はお預かり番号2006、12/10 のぞみ48号、新大阪18:45→東京21:15、おとな2名。スレッドのパーマリンクは未取得。仕事用Gmailの本人認証メールにあった12:31の¥28,640に対応するカードはSlackになかった（未確認：12:31の試行が失敗し、12:42が本決済か）。",
+      "paidAt": "2026-12-04 12:42:59 JST",
+      "ledgerId": "TX-20261204-JRC-001",
+      "items": [
+        "新幹線 スマートEX お預かり番号2006、12/10 のぞみ48号 新大阪18:45→東京21:15、おとな2名"
+      ],
+      "eventDate": "2026-12-10 のぞみ48号 新大阪18:45→東京21:15",
+      "auditNo": 48,
+      "memoEvidence": [
+        {
+          "postedBy": "UPSIDER",
+          "postedAt": "2026-12-04 12:47 JST",
+          "ts": null,
+          "notice": "決済メモを追加しました！",
+          "observedAt": "2026-12-05 05:08 JST"
+        }
+      ],
+      "nextAction": "証憑取得：スマートEX（お預かり番号2006、12/10 のぞみ48号）の領収書を取得し、Driveに保存してSlackに添付（取得経路は未確認）",
+      "statusReason": "要処理（Slackに証憑未添付）。2026-12-05 05:08 JSTのブラウザ読み取り。UPSIDERの「決済メモを追加しました！」は2026-12-04 12:47 JST。「領収証を添付しました」はない。Drive証憑はない。お預かり番号2006、12/10 のぞみ48号、新大阪18:45→東京21:15、おとな2名。決済ID 1e6499bd-4328-4b73-a027-d9a2d7343b81。スレッドのパーマリンクは未取得。登録完了にはしていない。"
+    },
+    {
+      "memoKey": null,
+      "detailSection": false,
+      "deliveryConfirmed": false,
+      "cardName": "AIハンド決済用",
+      "cardholder": "柴田 善広",
+      "status": "メモあり・証憑なし／証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "memoStatus": "あり",
+      "memoPresent": true,
+      "legacyStatus": "証憑なし",
+      "drive": "なし",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00",
+      "driveCheckedAt": "2026-12-05T05:08:00+09:00",
+      "id": "tx-20261204-1247-jrc-14320",
+      "datetime": "12/04 12:47",
+      "merchant": "スマートEX",
+      "slackMerchant": "JRC SHINKANSEN",
+      "amount": "¥14,320",
+      "amountYen": 14320,
+      "content": "新幹線 スマートEX 大阪SI2026 企業展示 出張交通費（池滝、新幹線）。予約の詳細（お預かり番号・列車）は未確認",
+      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY",
+      "slackPermalink": "未取得（スレッドのパーマリンクは未取得。slack欄はチャンネルURL）",
+      "upSiderTransactionId": "0c10b12e-6985-4ae4-9ec8-67d8cd622356",
+      "memoDefault": {
+        "purpose": "SI2026交通費",
+        "seg1": "AIハンド",
+        "seg2": "その他",
+        "category": "大阪SI2026 企業展示 出張交通費（池滝、新幹線）",
+        "content": "大阪SI2026 企業展示 出張交通費（池滝、新幹線）"
+      },
+      "memoBasis": "2026-12-05 05:08 JSTのブラウザ読み取り。決済カード JRC SHINKANSEN ¥14,320（2026-12-04 12:47:39、AIハンド決済用・柴田 善広、決済ID 0c10b12e-6985-4ae4-9ec8-67d8cd622356）。UPSIDER「決済メモを追加しました！」は2026-12-04 12:48 JST。確定メモは用途 SI2026交通費、セグメント1 AIハンド、セグメント2 その他、分類 大阪SI2026 企業展示 出張交通費（池滝、新幹線）。領収証の添付はない。予約の詳細（お預かり番号・列車・座席）は未確認。スレッドのパーマリンクは未取得。11/30のスマートEX ¥14,320（お預かり番号2004、TX-20261130-JRC-001）とは別決済。",
+      "paidAt": "2026-12-04 12:47:39 JST",
+      "ledgerId": "TX-20261204-JRC-002",
+      "items": [
+        "新幹線 スマートEX 大阪SI2026 企業展示 出張交通費（池滝、新幹線）"
+      ],
+      "auditNo": 49,
+      "memoEvidence": [
+        {
+          "postedBy": "UPSIDER",
+          "postedAt": "2026-12-04 12:48 JST",
+          "ts": null,
+          "notice": "決済メモを追加しました！",
+          "observedAt": "2026-12-05 05:08 JST"
+        }
+      ],
+      "nextAction": "証憑取得：スマートEX（12/4 12:47の¥14,320、予約詳細は未確認）の領収書を取得し、Driveに保存してSlackに添付（取得経路は未確認）",
+      "statusReason": "要処理（Slackに証憑未添付）。2026-12-05 05:08 JSTのブラウザ読み取り。UPSIDERの「決済メモを追加しました！」は2026-12-04 12:48 JST。「領収証を添付しました」はない。Drive証憑はない。決済ID 0c10b12e-6985-4ae4-9ec8-67d8cd622356。予約の詳細は未確認。スレッドのパーマリンクは未取得。登録完了にはしていない。"
+    },
+    {
+      "memoKey": null,
+      "detailSection": false,
+      "deliveryConfirmed": false,
+      "cardName": "AIハンド決済用",
+      "cardholder": "柴田 善広",
+      "status": "メモあり・証憑なし／証憑未ゲット",
+      "combinedState": "メモあり・証憑なし／証憑未ゲット",
+      "slackState": "メモあり・証憑なし",
+      "driveState": "証憑未ゲット",
+      "slackMemo": "あり",
+      "slackMemoBasis": "UPSIDER「決済メモを追加しました！」あり",
+      "slackEvidence": "なし",
+      "memoStatus": "あり",
+      "memoPresent": true,
+      "legacyStatus": "証憑なし",
+      "drive": "なし",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00",
+      "driveCheckedAt": "2026-12-05T05:08:00+09:00",
+      "id": "tx-20261205-0133-amazon-338040",
+      "datetime": "12/05 01:33",
+      "merchant": "Amazon",
+      "slackMerchant": "AMAZON CO JP",
+      "amount": "¥338,040",
+      "amountYen": 338040,
+      "content": "META Quest 3S 128GB ×6セット（発注番号 YUBIGB製造資材、注文250-2413025-3502261）",
+      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY",
+      "slackPermalink": "未取得（スレッドのパーマリンクは未取得。slack欄はチャンネルURL）",
+      "upSiderTransactionId": "7c66bee8-8efb-46c2-9f9b-27a09d747203",
+      "memoDefault": {
+        "purpose": "AD YUBI Glove製造用資材",
+        "seg1": "AIハンド",
+        "seg2": "プロダクト販売",
+        "category": "製造用資材",
+        "content": "META Quest 3S 128GB x6セット"
+      },
+      "memoBasis": "2026-12-05 05:08 JSTのブラウザ読み取り。決済カード AMAZON CO JP ¥338,040（2026-12-05 01:33:35、AIハンド決済用・柴田 善広、決済ID 7c66bee8-8efb-46c2-9f9b-27a09d747203）。UPSIDER「決済メモを追加しました！」は2026-12-05 01:46 JST。確定メモは用途 AD YUBI Glove製造用資材、セグメント1 AIハンド、セグメント2 プロダクト販売、分類 製造用資材、内容 META Quest 3S 128GB x6セット。領収証の添付はない。台帳132行 TX-20261205-AMZ-001（注文250-2413025-3502261）に対応。スレッドのパーマリンクは未取得。",
+      "paidAt": "2026-12-05 01:33:35 JST",
+      "ledgerId": "TX-20261205-AMZ-001",
+      "orderNumber": "250-2413025-3502261",
+      "items": [
+        "META Quest 3S 128GB ×6セット"
+      ],
+      "auditNo": 50,
+      "memoEvidence": [
+        {
+          "postedBy": "UPSIDER",
+          "postedAt": "2026-12-05 01:46 JST",
+          "ts": null,
+          "notice": "決済メモを追加しました！",
+          "observedAt": "2026-12-05 05:08 JST"
+        }
+      ],
+      "nextAction": "証憑取得：Amazon注文250-2413025-3502261（META Quest 3S 128GB ×6、¥338,040）の領収書または適格請求書を取得し、Driveに保存してSlackに添付（未発送・到着予定12/8、取得時期は未確認）",
+      "statusReason": "要処理（Slackに証憑未添付）。2026-12-05 05:08 JSTのブラウザ読み取り。UPSIDERの「決済メモを追加しました！」は2026-12-05 01:46 JST。「領収証を添付しました」はない。Drive証憑はない。決済ID 7c66bee8-8efb-46c2-9f9b-27a09d747203。台帳TX-20261205-AMZ-001（注文250-2413025-3502261）。スレッドのパーマリンクは未取得。未発送（到着予定12/8）。登録完了にはしていない。"
+    },
+    {
+      "id": "tx-20261205-0017-internettuhan-0",
+      "datetime": "12/05 00:17",
+      "merchant": "INTERNET TUHAN",
+      "slackMerchant": "INTERNET TUHAN",
+      "amount": "¥0",
+      "amountYen": 0,
+      "content": "本人以外の課金（確認決済¥0）。イベント事業決済用・吉野 哲仁",
+      "status": "本人以外の課金（イベント事業決済用・吉野 哲仁、確認決済¥0）",
+      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY",
+      "slackPermalink": "未取得（スレッドのパーマリンクは未取得。slack欄はチャンネルURL）",
+      "drive": "なし",
+      "memoKey": null,
+      "detailSection": false,
+      "memoStatus": "未確認",
+      "memoPresent": false,
+      "memoDefault": {
+        "purpose": "本人以外の課金（対象外）",
+        "seg1": "対象外",
+        "seg2": "対象外",
+        "category": "対象外",
+        "content": "INTERNET TUHAN ¥0（イベント事業決済用・吉野 哲仁、確認決済）"
+      },
+      "memoBasis": "2026-12-05 05:08 JSTのブラウザ読み取り。カードはイベント事業決済用、利用者は吉野 哲仁。柴田 善広のAIハンド決済用ではない。¥0のため確認決済と推定。スレッドのパーマリンクは未取得。決済IDは未確認。",
+      "paidAt": "2026-12-05 00:17 JST",
+      "cardName": "イベント事業決済用",
+      "cardholder": "吉野 哲仁",
+      "classification": "本人以外の課金",
+      "purpose": "要処理対象外",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
+      "statusReason": "本人以外の課金のため要処理から除外。イベント事業決済用・吉野 哲仁。¥0の確認決済と推定。スレッドのパーマリンクは未取得。決済IDは未確認。行は削除しない。",
+      "slackState": "対象外",
+      "driveState": "対象外",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00"
+    },
+    {
+      "id": "tx-20261205-bijinesu-2339941",
+      "datetime": "12/05",
+      "merchant": "BIJINESUGOYUTAIKAIIN",
+      "slackMerchant": "BIJINESUGOYUTAIKAIIN",
+      "amount": "¥2,339,941",
+      "amountYen": 2339941,
+      "content": "本人以外の課金（月次リミット超過で決済失敗）。イベント事業決済用・吉野 哲仁",
+      "status": "本人以外の課金（イベント事業決済用・吉野 哲仁、月次リミット超過で決済失敗）",
+      "slack": "https://app.slack.com/client/T0AS9K3390T/C0BG07UF1EY",
+      "slackPermalink": "未取得（スレッドのパーマリンクは未取得。slack欄はチャンネルURL）",
+      "drive": "なし",
+      "memoKey": null,
+      "detailSection": false,
+      "upSiderTransactionId": "1a240772-d510-43ea-b519-5ff0bdeec347",
+      "memoStatus": "未確認",
+      "memoPresent": false,
+      "memoDefault": {
+        "purpose": "本人以外の課金（対象外）",
+        "seg1": "対象外",
+        "seg2": "対象外",
+        "category": "対象外",
+        "content": "BIJINESUGOYUTAIKAIIN ¥2,339,941（イベント事業決済用・吉野 哲仁、月次リミット超過で決済失敗）"
+      },
+      "memoBasis": "2026-12-05 05:08 JSTのブラウザ読み取り。カードはイベント事業決済用、利用者は吉野 哲仁。柴田 善広のAIハンド決済用ではない。月次リミット超過で決済失敗。決済ID 1a240772-d510-43ea-b519-5ff0bdeec347。決済の正確な時刻は未確認（日付は2026-12-05）。スレッドのパーマリンクは未取得。",
+      "paidAt": "未確認（2026-12-05、月次リミット超過で決済失敗）",
+      "cardName": "イベント事業決済用",
+      "cardholder": "吉野 哲仁",
+      "classification": "本人以外の課金",
+      "purpose": "要処理対象外",
+      "statusUpdatedAt": "2026-12-05 05:08 JST",
+      "statusReason": "本人以外の課金のため要処理から除外。イベント事業決済用・吉野 哲仁。月次リミット超過で決済失敗。決済ID 1a240772-d510-43ea-b519-5ff0bdeec347。決済時刻は未確認。スレッドのパーマリンクは未取得。行は削除しない。",
+      "slackState": "対象外",
+      "driveState": "対象外",
+      "slackCheckedAt": "2026-12-05T05:08:00+09:00"
     }
   ],
   "details": [],
@@ -6561,10 +6861,10 @@
     "lastSuccessfulAcquisitionMeaning": "Amazon ¥1,022（適格請求書 20261129_1022JPY_Amazon_適格請求書.pdf、請求書番号JP6CYREIMAJGKI、内容 エレコム USB3-AMB10BK ×1、https://drive.google.com/file/d/1OsJxQJMzuLS-rJ2s6qKmzV_ZNTcAWf9f/view）をDriveへ保存し、2026-12-01 09:39 JSTにYoshihiro Shibataがスレッドへ本文なしで添付した。UPSIDER「領収証を添付しました」は09:39 JSTに確認した。同じ実行でAmazon ¥8,442（適格請求書 20261129_8442JPY_Amazon_適格請求書.pdf、請求書番号JP6CZBTQSAJGKI、内容 Polymaker HT-PLA Black ×3、https://drive.google.com/file/d/1O_iiMCI5hJf45VdcUBeyqwTdzr_GVs8T/view）を2026-12-01 09:38 JSTごろ本文なしで添付し、UPSIDER「領収証を添付しました」を09:38 JSTごろ確認した。「決済メモを追加しました！」はない。メモ登録はしていない。楽天トラベル ¥18,180の領収書はIwasaki_BOが2026-11-30 10:51 JSTにSlackへ添付済みで、Drive証憑URLはない。",
     "previousLastSuccessfulAcquisitionAt": "2026-11-28 09:12 JST"
   },
-  "dataAcquiredAt": "2026-12-04T09:20:00+09:00",
-  "dataAcquiredAtLabel": "ブラウザで#bo_upsiderを読み取りのみで確認した時刻は2026-12-04 09:20 JST。12/4 06:27 JST以降、新しい決済カードはない。残件スレッド（ADAM AI LABS ¥8,156 ×2［11/28 21:37・21:38］、MISUMI ¥18,491［11/29 23:13］、JRC SHINKANSEN ¥14,320［11/30 17:38］）に新しい返信はなく、いずれも決済メモあり・領収証添付なしのまま。06:28のMONOTARO ¥4,396領収証添付は06:30更新分で反映済み。Driveに新規証憑なし。ステータス変化なし。画面を更新した時刻やページを開いた時刻ではない。添付・メモ登録・Slackへのメッセージ投稿はしていない。",
-  "previousDataAcquiredAt": "2026-12-04T06:30:00+09:00",
-  "earlierDataAcquiredAt": "2026-12-04T06:08:00+09:00",
+  "dataAcquiredAt": "2026-12-05T05:08:00+09:00",
+  "dataAcquiredAtLabel": "ブラウザで#bo_upsiderを読み取り確認した時刻は2026-12-05 05:08 JST。画面を更新した時刻やページを開いた時刻ではない。メモ登録・Slack投稿はこのチェックではしていない。Driveへの新規保存もしていない。スレッドのパーマリンク（12/4〜12/5の新規カード）は未取得。",
+  "previousDataAcquiredAt": "2026-12-04T09:20:00+09:00",
+  "earlierDataAcquiredAt": "2026-12-04T06:30:00+09:00",
   "slackReceiptAttachment": {
     "attempted": 3,
     "attached": 3,
@@ -7347,30 +7647,31 @@
       "tx-20261102-2053-earth-23960",
       "tx-20261104-0923-danballace-23960"
     ],
-    "notOwnerExcluded": 4,
+    "notOwnerExcluded": 6,
     "notOwnerExcludedIds": [
       "tx-20261109-1754-github-392",
       "tx-20261109-1755-github-783",
       "tx-20261110-1051-github-47",
-      "tx-20261111-1259-github-22"
+      "tx-20261111-1259-github-22",
+      "tx-20261205-0017-internettuhan-0",
+      "tx-20261205-bijinesu-2339941"
     ],
-    "checkedAt": "2026-12-04 09:20 JST",
-    "routine": "ブラウザで#bo_upsiderを読み取りのみ（2026-12-04 09:20 JST）。06:27以降の新しい決済カードなし。残件スレッドに新しい返信なし。Driveに新規証憑なし。ステータス変化なし。添付・メモ登録・Slack投稿はしていない。",
-    "source": "Slackは2026-12-04 09:20 JSTのブラウザ読み取りのみ。Driveに新規証憑なしを確認。添付・メモ登録・Slackへのメッセージ投稿はしていない。",
-    "newTransactions": 0,
-    "ledgerRows": 83,
-    "registeredComplete": 66,
-    "needsAction": 8,
-    "excluded": 9,
+    "checkedAt": "2026-12-05 05:08 JST",
+    "routine": "ブラウザで#bo_upsiderを読み取り（2026-12-05 05:08 JST）。メモなし・証憑ありだった4件のbotメモ返信を確認。スマートEX ¥14,320（11/30）のSlack証憑添付を確認。新規カード3件を追加。対象外2件を追加。Driveは再走査していない（スマートEX ¥14,320はDrive未保存）。",
+    "source": "Slackは2026-12-05 05:08 JSTのブラウザ読み取り。Driveの新規保存はこのチェックではしていない。メモ登録・Slack投稿はしていない。",
+    "newTransactions": 3,
+    "ledgerRows": 88,
+    "registeredComplete": 70,
+    "needsAction": 7,
+    "excluded": 11,
     "needsActionIds": [
-      "tx-20261114-0426-misumi-3267",
-      "tx-20261115-2230-monotaro-17151",
-      "tx-20261115-2231-monotaro-2198",
-      "tx-20261116-2030-monotaro-2109",
       "tx-20261128-2137-adam-8156",
       "tx-20261128-2138-adam-8156",
       "tx-20261129-2313-misumi-18491",
-      "tx-20261130-1738-jrc-14320"
+      "tx-20261130-1738-jrc-14320",
+      "tx-20261204-1242-jrc-28640",
+      "tx-20261204-1247-jrc-14320",
+      "tx-20261205-0133-amazon-338040"
     ],
     "excludedOutOfScope": [
       "対象外（行は追加しない）：IVRY INC ¥5,489（2026-12-02 10:26、SaaS決済用、返信なし）。柴田 善広のAIハンド決済用ではない。",
@@ -7378,7 +7679,9 @@
       "対象外（行は追加しない）：AMAZON CO JP ¥3,564（2026-12-02 16:15、イベント事業決済用、吉野 哲仁。メモと領収証は登録済み）。柴田 善広のAIハンド決済用ではない。",
       "対象外（行は追加しない）：GITHUB ¥4,633（2026-12-02 16:19、SaaS決済用）。柴田 善広のAIハンド決済用ではない。",
       "対象外（行は追加しない）：TSUTAYA ¥2（2026-12-02 21:03、南里さん決済用）。柴田 善広のAIハンド決済用ではない。",
-      "対象外（行は追加しない）：TSUTAYA ¥2,524（2026-12-02 22:13、南里さん決済用）。柴田 善広のAIハンド決済用ではない。"
+      "対象外（行は追加しない）：TSUTAYA ¥2,524（2026-12-02 22:13、南里さん決済用）。柴田 善広のAIハンド決済用ではない。",
+      "対象外（行を追加）：INTERNET TUHAN ¥0（2026-12-05 00:17、イベント事業決済用、吉野 哲仁。確認決済¥0と推定。決済IDは未確認。スレッドパーマリンク未取得）。柴田 善広のAIハンド決済用ではない。",
+      "対象外（行を追加）：BIJINESUGOYUTAIKAIIN ¥2,339,941（月次リミット超過で決済失敗、イベント事業決済用、吉野 哲仁、決済ID 1a240772-d510-43ea-b519-5ff0bdeec347。決済時刻は未確認。スレッドパーマリンク未取得）。柴田 善広のAIハンド決済用ではない。"
     ],
     "statusChanges": [
       "ステータス体系をSlack 4区分×Drive 2区分に変更（全74件）",
@@ -7392,7 +7695,8 @@
       "2026-12-04 06:06 JST：_inboxのネジクル納品書 兼 領収書4件を処理。#21 ネジクル ¥5,782・#28 ¥27,379・#31 ¥3,300・#39 ¥9,171を証憑ゲット済にした（保留解除）",
       "2026-12-04 06:08 JST：_inboxのJLCPCB請求書を処理。#17 JLCPCB ¥25,017を証憑ゲット済にした",
       "2026-12-04 06:30 JST：Slack添付10件（#21、#28、#31、#39、#17、#36、#37、#38、#44、#45）のUPSIDER「領収証を添付しました」をシバタさんの報告で確認し、メモあり・証憑なし／証憑ゲット済からメモあり・証憑あり／証憑ゲット済にした",
-      "2026-12-04 09:20 JST：読み取りのみ。12/4 06:27以降の新しい決済カードはなく、残件スレッドに新しい返信もなく、Driveに新規証憑もなく、ステータス変化なし"
+      "2026-12-04 09:20 JST：読み取りのみ。12/4 06:27以降の新しい決済カードはなく、残件スレッドに新しい返信もなく、Driveに新規証憑もなく、ステータス変化なし",
+      "2026-12-05 05:08 JST：ブラウザ読み取り。①メモなし・証憑ありだった4件（#6、#10、#11、#16）をメモあり・証憑あり／証憑ゲット済にした（12/3 03:17〜03:22のbotメモを、03:09判定の直後に登録されたものを事後確認。12/4 06:30・09:20では再確認していなかった）。②#47 スマートEX ¥14,320をメモあり・証憑あり／証憑未ゲットにした（12/4 13:01 Iwasaki_BOがスマートEX.pdfを直接添付、Drive未保存）。③新規3件を追加（#48 JRC ¥28,640、#49 JRC ¥14,320、#50 Amazon ¥338,040：いずれもメモあり・証憑なし／証憑未ゲット）。④対象外2件を追加（INTERNET TUHAN ¥0、BIJINESUGOYUTAIKAIIN ¥2,339,941 決済失敗）。本人認証メールの12:31 ¥28,640に対応するカードはSlackになかった。"
     ],
     "savedNotAttached": [],
     "memosCreated": 0,
@@ -10279,8 +10583,8 @@
       }
     },
     "previousCheck": {
-      "checkedAt": "2026-12-04 06:30 JST",
-      "routine": "シバタさんの報告（2026-12-04 06:17〜06:27 JST）を反映：Slackに領収書を添付した10件でUPSIDER「領収証を添付しました」を確認。Slackは再読していない（最新の読み取りは2026-12-03 09:13 JST）。",
+      "checkedAt": "2026-12-04 09:20 JST",
+      "routine": "ブラウザで#bo_upsiderを読み取りのみ（2026-12-04 09:20 JST）。06:27以降の新しい決済カードなし。残件スレッドに新しい返信なし。Driveに新規証憑なし。ステータス変化なし。添付・メモ登録・Slack投稿はしていない。",
       "ledgerRows": 83,
       "registeredComplete": 66,
       "needsAction": 8
@@ -10297,14 +10601,14 @@
       "tx-20261120-1654-paypal-0"
     ],
     "slackCounts": {
-      "メモあり・証憑あり": 66,
-      "メモなし・証憑あり": 4,
-      "メモあり・証憑なし": 4,
+      "メモあり・証憑あり": 71,
+      "メモなし・証憑あり": 0,
+      "メモあり・証憑なし": 6,
       "メモなし・証憑なし": 0
     },
     "driveCounts": {
-      "証憑ゲット済": 62,
-      "証憑未ゲット": 12
+      "証憑ゲット済": 70,
+      "証憑未ゲット": 7
     },
     "matrix": [
       {
@@ -10351,8 +10655,8 @@
   },
   "statusModel": {
     "version": "4x2-2026-12-03",
-    "slackCheckedAt": "2026-12-04T06:27:00+09:00",
-    "driveCheckedAt": "2026-12-04T06:08:00+09:00",
+    "slackCheckedAt": "2026-12-05T05:08:00+09:00",
+    "driveCheckedAt": "2026-12-05T05:08:00+09:00",
     "slackStates": [
       "メモあり・証憑あり",
       "メモなし・証憑あり",
@@ -10367,17 +10671,17 @@
       {
         "slackState": "メモあり・証憑あり",
         "driveState": "証憑ゲット済",
-        "count": 66
+        "count": 70
       },
       {
         "slackState": "メモあり・証憑あり",
         "driveState": "証憑未ゲット",
-        "count": 0
+        "count": 1
       },
       {
         "slackState": "メモなし・証憑あり",
         "driveState": "証憑ゲット済",
-        "count": 4
+        "count": 0
       },
       {
         "slackState": "メモなし・証憑あり",
@@ -10392,7 +10696,7 @@
       {
         "slackState": "メモあり・証憑なし",
         "driveState": "証憑未ゲット",
-        "count": 4
+        "count": 6
       },
       {
         "slackState": "メモなし・証憑なし",
@@ -10406,25 +10710,27 @@
       }
     ],
     "slackCounts": {
-      "メモあり・証憑あり": 66,
-      "メモなし・証憑あり": 4,
-      "メモあり・証憑なし": 4,
+      "メモあり・証憑あり": 71,
+      "メモなし・証憑あり": 0,
+      "メモあり・証憑なし": 6,
       "メモなし・証憑なし": 0
     },
     "driveCounts": {
       "証憑ゲット済": 70,
-      "証憑未ゲット": 4
+      "証憑未ゲット": 7
     },
-    "total": 74,
-    "excluded": 9,
+    "total": 77,
+    "excluded": 11,
     "memoRule": "Slackのスレッドに、UPSIDERのbotが「決済メモを追加しました！」と返信していれば「メモあり」。この返信がなければ「メモなし」。ユーザーがスレッドにメモを返信していても、botの返信がなければメモなし（2026-12-03 01:45のシバタさん指示）。",
     "evidenceRule": "Slackの「証憑あり」は、UPSIDERのbotが「領収証を添付しました」と返信していること。Driveの「証憑ゲット済」は、証憑/2026-11または_inboxに、その決済の領収書・請求書（適格請求書を含む）のPDFがあること。納品書・出荷明細書・注文確認書・購入画面の印刷は証憑に数えない。Amazon ¥2,399・¥2,473・¥14,549はDriveが支払い明細書だけ（適格請求書ではない）なので、注記を付けて「証憑ゲット済」とした。",
-    "source": "Slack：2026-12-03 03:09 JSTにブラウザで#bo_upsiderの1〜47番のスレッドを読み取りのみで再確認（メモは、botの「決済メモを追加しました！」の返信だけをメモありに数える）。03:22〜03:27 JSTにブラウザで5スレッド（Amazon ¥2,399、Amazon ¥14,549、DHL ¥4,500、ミスミ ¥836、ADAM ¥33,246）へ領収書を添付し、UPSIDERの「領収証を添付しました」を各スレッドで確認した。48〜74番（登録完了）は00:39〜00:45 JSTの読み取りを継続使用し、再読していない。Drive：2026-12-03 03:21 JSTに_inboxのAdam領収書・請求書を証憑/2026-11へ移動（前回 03:12 JSTはミスミ・Amazonの保存、01:45 JSTはDHLの保存）。 Drive：2026-12-04 05:59 JSTに、ユーザーが_inboxへ保存したモノタロウの領収証2件（注文134323400048 ¥5,716、134323400049 ¥4,396）を証憑/2026-11へ改名して移動し、証憑台帳W124・W125に書いた。 Drive：2026-12-04 06:03 JSTに、ユーザーが_inboxへ保存したAdam領収書3件（#1626-3519 USD 45.04→¥7,347、#1886-8716 USD 45.37→¥7,400、#1638-6176 USD 45.16→¥7,367）を証憑/2026-11へ改名して移動し、証憑台帳W119〜W121に書いた。¥8,156の2件の領収書は_inboxになかった。 Drive：2026-12-04 06:06 JSTに、ユーザーが_inboxへ保存したネジクルの納品書 兼 領収書4件（注文EC261118-003952982 ¥5,782、EC261123-004790140 ¥27,379、EC261126-005510194 ¥3,300、EC261129-006080160 ¥9,171）を証憑/2026-11へ改名して移動し、証憑台帳W94・W102・W111・W116に書いた（¥3,300は同内容が2通あり、新しい方を採用）。 Drive：2026-12-04 06:08 JSTに、ユーザーが_inboxへ保存したJLCPCB請求書（注文W2026111623018994、USD 152.79、UPSIDER ¥25,017）を証憑/2026-11へ改名して移動し、証憑台帳W100に追記した。 Slack：2026-12-04 06:17〜06:27 JSTに、シバタさんがブラウザで10スレッド（ネジクル4・JLCPCB・ADAM3・モノタロウ2）へ領収書を添付し、UPSIDERの「領収証を添付しました」を確認したと報告（私は再読していない）。",
+    "source": "Slack：2026-12-03 03:09 JSTにブラウザで#bo_upsiderの1〜47番のスレッドを読み取りのみで再確認（メモは、botの「決済メモを追加しました！」の返信だけをメモありに数える）。03:22〜03:27 JSTにブラウザで5スレッド（Amazon ¥2,399、Amazon ¥14,549、DHL ¥4,500、ミスミ ¥836、ADAM ¥33,246）へ領収書を添付し、UPSIDERの「領収証を添付しました」を各スレッドで確認した。48〜74番（登録完了）は00:39〜00:45 JSTの読み取りを継続使用し、再読していない。Drive：2026-12-03 03:21 JSTに_inboxのAdam領収書・請求書を証憑/2026-11へ移動（前回 03:12 JSTはミスミ・Amazonの保存、01:45 JSTはDHLの保存）。 Drive：2026-12-04 05:59 JSTに、ユーザーが_inboxへ保存したモノタロウの領収証2件（注文134323400048 ¥5,716、134323400049 ¥4,396）を証憑/2026-11へ改名して移動し、証憑台帳W124・W125に書いた。 Drive：2026-12-04 06:03 JSTに、ユーザーが_inboxへ保存したAdam領収書3件（#1626-3519 USD 45.04→¥7,347、#1886-8716 USD 45.37→¥7,400、#1638-6176 USD 45.16→¥7,367）を証憑/2026-11へ改名して移動し、証憑台帳W119〜W121に書いた。¥8,156の2件の領収書は_inboxになかった。 Drive：2026-12-04 06:06 JSTに、ユーザーが_inboxへ保存したネジクルの納品書 兼 領収書4件（注文EC261118-003952982 ¥5,782、EC261123-004790140 ¥27,379、EC261126-005510194 ¥3,300、EC261129-006080160 ¥9,171）を証憑/2026-11へ改名して移動し、証憑台帳W94・W102・W111・W116に書いた（¥3,300は同内容が2通あり、新しい方を採用）。 Drive：2026-12-04 06:08 JSTに、ユーザーが_inboxへ保存したJLCPCB請求書（注文W2026111623018994、USD 152.79、UPSIDER ¥25,017）を証憑/2026-11へ改名して移動し、証憑台帳W100に追記した。 Slack：2026-12-04 06:17〜06:27 JSTに、シバタさんがブラウザで10スレッド（ネジクル4・JLCPCB・ADAM3・モノタロウ2）へ領収書を添付し、UPSIDERの「領収証を添付しました」を確認したと報告（私は再読していない）。 Slack：2026-12-05 05:08 JSTにブラウザで#bo_upsiderを読み取り。メモなし・証憑ありだった4件（ミスミ ¥3,267、モノタロウ ¥17,151・¥2,198・¥2,109）で、12/3 03:17〜03:22のUPSIDER「決済メモを追加しました！」を確認し、メモあり・証憑ありにした。スマートEX ¥14,320（11/30）は12/4 13:01にIwasaki_BOがスマートEX.pdfを添付しUPSIDER「領収証を添付しました」（東海旅客鉄道株式会社 T3180001031569）。Driveは未保存のまま。新規カード（AIハンド決済用・柴田 善広）3件を追加：JRC SHINKANSEN ¥28,640（12/4 12:42:59）、¥14,320（12/4 12:47:39）、AMAZON CO JP ¥338,040（12/5 01:33:35）。いずれもメモあり・証憑なし／証憑未ゲット。スレッドパーマリンクは未取得。本人認証メールの12:31 ¥28,640に対応するカードはSlackになかった。対象外2件を行として追加：INTERNET TUHAN ¥0（12/5 00:17、イベント事業決済用・吉野 哲仁）、BIJINESUGOYUTAIKAIIN ¥2,339,941（月次リミット超過で決済失敗、決済ID 1a240772-d510-43ea-b519-5ff0bdeec347）。",
     "todoIds": [
       "tx-20261128-2137-adam-8156",
       "tx-20261128-2138-adam-8156",
       "tx-20261129-2313-misumi-18491",
-      "tx-20261130-1738-jrc-14320"
+      "tx-20261204-1242-jrc-28640",
+      "tx-20261204-1247-jrc-14320",
+      "tx-20261205-0133-amazon-338040"
     ]
   }
 }
