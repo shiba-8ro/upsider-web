@@ -61,11 +61,60 @@ check(!ledgerText.includes('"raw"'), "published ledger has no raw slack log");
 const present = ledger.transactions.filter((tx) => tx.memoPresent === true);
 const unconfirmed = ledger.transactions.filter((tx) => tx.memoStatus === "未確認");
 const exempt = ledger.transactions.filter((tx) => tx.memoStatus === "不要");
-check(present.length === 24, `memo present ${present.length}`);
+check(present.length === 78, `memo present ${present.length}`);
 const priorUnconfirmed = ["tx-20261109-1754-github-392", "tx-20261109-1755-github-783", "tx-20261110-1051-github-47"];
 const github22Id = "tx-20261111-1259-github-22";
 const stillUnconfirmed = [
   "tx-20261111-1553-amazon-0",
+  "tx-20261115-2140-google-0",
+  "tx-20261120-1654-paypal-0",
+  "tx-20261205-0017-internettuhan-0",
+  "tx-20261205-bijinesu-2339941",
+];
+check(unconfirmed.length === 9, `unconfirmed memo ${unconfirmed.length}`);
+check(JSON.stringify(unconfirmed.map((tx) => tx.id)) === JSON.stringify([...priorUnconfirmed, github22Id, ...stillUnconfirmed]), "unconfirmed threads have no memo completion");
+check(unconfirmed.every((tx) => tx.memoPresent !== true && (tx.memoEvidence == null || (tx.id === "tx-20261120-1655-seeed-691525" && tx.memoEvidence.every((item) => item.notice !== "決済メモを追加しました！")))), "unconfirmed rows have no invented notice");
+check(priorUnconfirmed.every((id) => ledger.transactions.find((tx) => tx.id === id)?.status === "本人以外の課金（シバタさん回答 2026-11-10）"), "prior github rows stay not-owner");
+const github22 = ledger.transactions.find((tx) => tx.id === github22Id);
+check(github22?.memoStatus === "未確認" && github22?.status === "本人以外の課金（シバタさん回答 2026-11-11）", "github 22 stays unconfirmed and is not-owner");
+check(ledger.transactions.find((tx) => tx.id === "tx-20261111-1940-misumi-44189")?.memoStatus === "あり" && ledger.transactions.find((tx) => tx.id === "tx-20261111-2343-amazon-2399")?.status === "メモあり・証憑あり／証憑ゲット済" && ledger.transactions.find((tx) => tx.id === "tx-20261111-2343-amazon-2399")?.memoStatus === "あり", "misumi memo is present and amazon 2399 is memo-registered");
+check(ledger.transactions.find((tx) => tx.id === "tx-20261113-0053-monotaro-18678")?.memoStatus === "あり" && ledger.transactions.find((tx) => tx.id === "tx-20261113-0053-monotaro-18678")?.memoPresent === true, "monotaro 18678 has a completion notice");
+check(["tx-20261111-1404-monotaro-30017", "tx-20261111-1546-monotaro-4065"].every((id) => {
+  const tx = ledger.transactions.find((row) => row.id === id);
+  return tx?.memoStatus === "あり" && tx?.memoPresent === true;
+}), "monotaro rows gained a completion notice");
+check(!ledgerText.includes("d16e28d2-5189-4b49-abec-738db26c8a5f"), "published ledger has no saas card user id");
+const danballace = ledger.transactions.find((tx) => tx.id === "tx-20261106-1553-danballace-7160");
+check(danballace.memoStatus === "あり" && danballace.memoPresent === true, "DANBALLACE 7160 memo confirmed");
+check(exempt.length === 1 && exempt[0].status === "返金（メモ・証憑不要）" && exempt[0].memoPresent == null, "refund is exempt");
+for (const tx of present) {
+  check(tx.memoStatus === "あり" && tx.memoEvidence.length > 0, `evidence for ${tx.id}`);
+  const messages = tx.memoEvidence.map((item) => ({
+    botId: item.botId,
+    body: item.notice,
+    author: item.postedBy === "UPSIDER" ? "upsider" : undefined,
+  }));
+  check(memoPresence(messages) === "メモあり", `notice confirms ${tx.id}`);
+  const completionNotice = (item) => item.notice === "決済メモを追加しました！" && (
+    item.botId === UPSIDER_BOT_ID
+    || (tx.id === "tx-20261106-1553-danballace-7160" && item.noticeBy === "UPSIDER アプリ" && item.slackUiTime === "2026-11-08 00:59 JST" && !item.botId && !item.ts)
+    || (item.postedBy === "UPSIDER" && typeof item.postedAt === "string" && item.ts === null && !item.botId)
+  );
+  const seeedContext = tx.id === "tx-20261120-1655-seeed-691525"
+    && tx.memoEvidence.some(completionNotice);
+  check(seeedContext || tx.memoEvidence.every(completionNotice), `notice text ${tx.id}`);
+  if (seeedContext) {
+    check(tx.memoEvidence.every((item) => completionNotice(item) || (typeof item.note === "string" && item.note.includes("決済メモ完了通知ではない"))), `notice text ${tx.id} context`);
+  }
+}
+check(danballace.memoEvidence.length === 2 && danballace.status === "メモあり・証憑あり／証憑ゲット済", "extra Slack UI observation stays after registration");
+check(present.filter((tx) => tx.memoEvidence.some((item) => !item.botId)).map((tx) => tx.id).join() === [
+  "tx-20261106-1553-danballace-7160",
+  "tx-20261111-1404-monotaro-30017",
+  "tx-20261111-1546-monotaro-4065",
+  "tx-20261111-1940-misumi-44189",
+  "tx-20261111-2343-amazon-2399",
+  "tx-20261113-0053-monotaro-18678",
   "tx-20261113-1023-monotaro-1318",
   "tx-20261113-2255-wilco-20900",
   "tx-20261114-0123-monotaro-439",
@@ -73,7 +122,7 @@ const stillUnconfirmed = [
   "tx-20261114-0426-misumi-3267",
   "tx-20261115-2123-amazon-3080",
   "tx-20261115-2134-amazon-14549",
-  "tx-20261115-2140-google-0",
+  "tx-20261115-2140-eventpay-9000",
   "tx-20261115-2152-switchscience-3560",
   "tx-20261115-2230-monotaro-17151",
   "tx-20261115-2231-monotaro-2198",
@@ -91,7 +140,6 @@ const stillUnconfirmed = [
   "tx-20261119-1514-misumi-8745",
   "tx-20261119-2351-jtbamarys-8000",
   "tx-20261120-0345-adam-33246",
-  "tx-20261120-1654-paypal-0",
   "tx-20261120-1655-seeed-691525",
   "tx-20261122-1841-dhl-4500",
   "tx-20261122-2126-monotaro-23857",
@@ -113,46 +161,15 @@ const stillUnconfirmed = [
   "tx-20261129-0453-monotaro-2189",
   "tx-20261129-0503-amazon-1022",
   "tx-20261129-0552-amazon-8442",
-];
-check(unconfirmed.length === 52, `unconfirmed memo ${unconfirmed.length}`);
-check(JSON.stringify(unconfirmed.map((tx) => tx.id)) === JSON.stringify([...priorUnconfirmed, github22Id, ...stillUnconfirmed]), "unconfirmed threads have no memo completion");
-check(unconfirmed.every((tx) => tx.memoPresent !== true && (tx.memoEvidence == null || (tx.id === "tx-20261120-1655-seeed-691525" && tx.memoEvidence.every((item) => item.notice !== "決済メモを追加しました！")))), "unconfirmed rows have no invented notice");
-check(priorUnconfirmed.every((id) => ledger.transactions.find((tx) => tx.id === id)?.status === "本人以外の課金（シバタさん回答 2026-11-10）"), "prior github rows stay not-owner");
-const github22 = ledger.transactions.find((tx) => tx.id === github22Id);
-check(github22?.memoStatus === "未確認" && github22?.status === "本人以外の課金（シバタさん回答 2026-11-11）", "github 22 stays unconfirmed and is not-owner");
-check(ledger.transactions.find((tx) => tx.id === "tx-20261111-1940-misumi-44189")?.memoStatus === "あり" && ledger.transactions.find((tx) => tx.id === "tx-20261111-2343-amazon-2399")?.status === "証憑なし" && ledger.transactions.find((tx) => tx.id === "tx-20261111-2343-amazon-2399")?.memoStatus === "あり", "misumi memo is present and amazon 2399 is memo-registered without a receipt");
-check(ledger.transactions.find((tx) => tx.id === "tx-20261113-0053-monotaro-18678")?.memoStatus === "あり" && ledger.transactions.find((tx) => tx.id === "tx-20261113-0053-monotaro-18678")?.memoPresent === true, "monotaro 18678 has a completion notice");
-check(["tx-20261111-1404-monotaro-30017", "tx-20261111-1546-monotaro-4065"].every((id) => {
-  const tx = ledger.transactions.find((row) => row.id === id);
-  return tx?.memoStatus === "あり" && tx?.memoPresent === true;
-}), "monotaro rows gained a completion notice");
-check(!ledgerText.includes("d16e28d2-5189-4b49-abec-738db26c8a5f"), "published ledger has no saas card user id");
-const danballace = ledger.transactions.find((tx) => tx.id === "tx-20261106-1553-danballace-7160");
-check(danballace.memoStatus === "あり" && danballace.memoPresent === true, "DANBALLACE 7160 memo confirmed");
-check(exempt.length === 1 && exempt[0].status === "返金（メモ・証憑不要）" && exempt[0].memoPresent == null, "refund is exempt");
-for (const tx of present) {
-  check(tx.memoStatus === "あり" && tx.memoEvidence.length > 0, `evidence for ${tx.id}`);
-  const messages = tx.memoEvidence.map((item) => ({
-    botId: item.botId,
-    body: item.notice,
-    author: item.postedBy === "UPSIDER" ? "upsider" : undefined,
-  }));
-  check(memoPresence(messages) === "メモあり", `notice confirms ${tx.id}`);
-  check(tx.memoEvidence.every((item) => item.notice === "決済メモを追加しました！" && (
-    item.botId === UPSIDER_BOT_ID
-    || (tx.id === "tx-20261106-1553-danballace-7160" && item.noticeBy === "UPSIDER アプリ" && item.slackUiTime === "2026-11-08 00:59 JST" && !item.botId && !item.ts)
-    || (item.postedBy === "UPSIDER" && typeof item.postedAt === "string" && item.ts === null && !item.botId)
-  )), `notice text ${tx.id}`);
-}
-check(danballace.memoEvidence.length === 2 && danballace.status === "登録完了", "extra Slack UI observation stays after registration");
-check(present.filter((tx) => tx.memoEvidence.some((item) => !item.botId)).map((tx) => tx.id).join() === [
-  "tx-20261106-1553-danballace-7160",
-  "tx-20261111-1404-monotaro-30017",
-  "tx-20261111-1546-monotaro-4065",
-  "tx-20261111-1940-misumi-44189",
-  "tx-20261111-2343-amazon-2399",
-  "tx-20261113-0053-monotaro-18678",
-  "tx-20261115-2140-eventpay-9000",
+  "tx-20261129-2113-misumi-836",
+  "tx-20261129-2313-misumi-18491",
+  "tx-20261130-0321-monotaro-5716",
+  "tx-20261130-0332-monotaro-4396",
+  "tx-20261130-1046-rakutentravel-18180",
+  "tx-20261130-1738-jrc-14320",
+  "tx-20261204-1242-jrc-28640",
+  "tx-20261204-1247-jrc-14320",
+  "tx-20261205-0133-amazon-338040",
 ].join(), "notices without a captured bot id stay limited");
 check(memoPresence([]) === "未確認", "empty evidence stays unconfirmed");
 const pageSource = fs.readFileSync(path.join(root, "js/app.js"), "utf8");
